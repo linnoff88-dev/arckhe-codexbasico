@@ -1,55 +1,55 @@
 # Como usar o Codex CLI para iniciantes
 
-> Tópico 14 · 7 mensagens úteis de 19 totais
+> TÃ³pico 14 Â· 7 mensagens Ãºteis de 19 totais
 
 ---
 
-**INEMA** · 2025-10-09
+**ARCKHÉ** Â· 2025-10-09
 
 https://www.youtube.com/watch?v=KpZYZwaHBc0
 Midia: MessageMediaWebPage
 
 ---
 
-**INEMA** · 2025-10-09
+**ARCKHÉ** Â· 2025-10-09
 
-Resumo completo e estruturado do vídeo “Como usar o Codex CLI para iniciantes”
-
----
-
-1. Introdução
-   O Codeex CLI é o agente de codificação da OpenAI que rivaliza com o Claude Code, mas com a vantagem de rodar agentes em nuvem. Isso permite delegar tarefas de programação remotamente (até do celular) e receber pull requests prontos.
+Resumo completo e estruturado do vÃ­deo â€œComo usar o Codex CLI para iniciantesâ€
 
 ---
 
-2. Instalação e início
-
-* O comando de instalação está no site oficial (link na descrição do vídeo).
-* Após instalar, usa-se `codeex` no terminal para iniciar.
-* O comando `/` mostra as opções disponíveis.
-* É possível escolher o modelo GPT-5 Codeex (versões “low” e “high”).
-* Contas gratuitas têm limitações; planos Plus e Pro ampliam a capacidade.
-* O modo “full access” permite execução sem pedir permissões.
+1. IntroduÃ§Ã£o
+   O Codeex CLI Ã© o agente de codificaÃ§Ã£o da OpenAI que rivaliza com o Claude Code, mas com a vantagem de rodar agentes em nuvem. Isso permite delegar tarefas de programaÃ§Ã£o remotamente (atÃ© do celular) e receber pull requests prontos.
 
 ---
 
-3. Funções principais
+2. InstalaÃ§Ã£o e inÃ­cio
 
-* Compact: reduz automaticamente o contexto quando o limite é atingido.
+* O comando de instalaÃ§Ã£o estÃ¡ no site oficial (link na descriÃ§Ã£o do vÃ­deo).
+* ApÃ³s instalar, usa-se `codeex` no terminal para iniciar.
+* O comando `/` mostra as opÃ§Ãµes disponÃ­veis.
+* Ã‰ possÃ­vel escolher o modelo GPT-5 Codeex (versÃµes â€œlowâ€ e â€œhighâ€).
+* Contas gratuitas tÃªm limitaÃ§Ãµes; planos Plus e Pro ampliam a capacidade.
+* O modo â€œfull accessâ€ permite execuÃ§Ã£o sem pedir permissÃµes.
+
+---
+
+3. FunÃ§Ãµes principais
+
+* Compact: reduz automaticamente o contexto quando o limite Ã© atingido.
 * Codeex possui contexto de 274K tokens (maior que o Claude Code).
 * Task lists: organizam o trabalho por etapas.
-* Ao sair, exibe uso de tokens e comando para retomar sessão.
-* Flag “dangerously-bypass-approvals-and-sandbox” remove todas as confirmações (semelhante ao “dangerously-skip-permissions” do Claude).
-* Há extensão do Codeex para editor (como Cursor), oferecendo interface visual e controle de agentes.
+* Ao sair, exibe uso de tokens e comando para retomar sessÃ£o.
+* Flag â€œdangerously-bypass-approvals-and-sandboxâ€ remove todas as confirmaÃ§Ãµes (semelhante ao â€œdangerously-skip-permissionsâ€ do Claude).
+* HÃ¡ extensÃ£o do Codeex para editor (como Cursor), oferecendo interface visual e controle de agentes.
 
 ---
 
-4. Configuração de servidores MCP
+4. ConfiguraÃ§Ã£o de servidores MCP
 
-* As configurações ficam no menu de settings do Codeex.
+* As configuraÃ§Ãµes ficam no menu de settings do Codeex.
 * Para adicionar MCPs, pode-se usar IA:
 
-  * Acessa o repositório do GitHub substituindo por “git-ingest”.
+  * Acessa o repositÃ³rio do GitHub substituindo por â€œgit-ingestâ€.
   * Filtra apenas arquivos `.md` (reduz o tamanho).
   * Copia o texto para o ChatGPT e pede o formato `config.toml`.
   * Depois adiciona manualmente no editor.
@@ -59,59 +59,59 @@ Resumo completo e estruturado do vídeo “Como usar o Codex CLI para iniciantes
 5. Arquivo agents.md
 
 * Comando `init` cria o arquivo `agents.md`.
-* O Codeex analisa o repositório e preenche o arquivo com estrutura, instruções de build e teste.
-* Pode-se adicionar preferências (ex: usar apenas componentes shadcn).
-* Permite definir o comportamento do agente em projetos específicos.
+* O Codeex analisa o repositÃ³rio e preenche o arquivo com estrutura, instruÃ§Ãµes de build e teste.
+* Pode-se adicionar preferÃªncias (ex: usar apenas componentes shadcn).
+* Permite definir o comportamento do agente em projetos especÃ­ficos.
 
 ---
 
 6. Agentes especializados
 
-* Possível criar múltiplos `agent.md` com papéis distintos (ex: marketing, backend, design).
-* Embora o Codeex ainda não injete markdowns automaticamente como o Claude, pode-se referenciá-los manualmente.
-* O repositório inclui templates compatíveis com ambos (Claude e Codeex).
+* PossÃ­vel criar mÃºltiplos `agent.md` com papÃ©is distintos (ex: marketing, backend, design).
+* Embora o Codeex ainda nÃ£o injete markdowns automaticamente como o Claude, pode-se referenciÃ¡-los manualmente.
+* O repositÃ³rio inclui templates compatÃ­veis com ambos (Claude e Codeex).
 
 ---
 
-7. Método BMAD (agent-driven development)
+7. MÃ©todo BMAD (agent-driven development)
 
 * Baseado em PRD (Product Requirement Document).
-* Divide o projeto em histórias e tarefas.
+* Divide o projeto em histÃ³rias e tarefas.
 * O agente Dev executa e o agente QA testa.
-* Minimiza erros e alucinações.
-* Atualmente, o método é aplicado via comandos “app”.
+* Minimiza erros e alucinaÃ§Ãµes.
+* Atualmente, o mÃ©todo Ã© aplicado via comandos â€œappâ€.
 
 ---
 
-8. Execução em nuvem e integração com GitHub
+8. ExecuÃ§Ã£o em nuvem e integraÃ§Ã£o com GitHub
 
 * Codeex pode operar localmente ou na nuvem.
-* É possível conectar múltiplos repositórios GitHub.
+* Ã‰ possÃ­vel conectar mÃºltiplos repositÃ³rios GitHub.
 * Agentes podem codificar sozinhos, abrir branches e criar PRs automaticamente.
-* Também acessível por celular via app do ChatGPT.
+* TambÃ©m acessÃ­vel por celular via app do ChatGPT.
 
 ---
 
-9. Demonstração prática
+9. DemonstraÃ§Ã£o prÃ¡tica
 
 * O agente implementa dark e light mode num app Next.js.
-* Depois cria uma página de configurações em outro branch, faz commit, push e PR automaticamente.
-* O PR inclui resumo e preview das mudanças.
+* Depois cria uma pÃ¡gina de configuraÃ§Ãµes em outro branch, faz commit, push e PR automaticamente.
+* O PR inclui resumo e preview das mudanÃ§as.
 
 ---
 
-10. Conclusão
-    Codeex CLI é uma evolução do desenvolvimento assistido por IA, permitindo:
+10. ConclusÃ£o
+    Codeex CLI Ã© uma evoluÃ§Ã£o do desenvolvimento assistido por IA, permitindo:
 
-* Automação completa de tarefas de código.
-* Execução local ou em nuvem.
-* Criação de agentes especializados.
-* Integração total com GitHub e interface gráfica.
-  O vídeo encerra convidando o público a apoiar o canal.
+* AutomaÃ§Ã£o completa de tarefas de cÃ³digo.
+* ExecuÃ§Ã£o local ou em nuvem.
+* CriaÃ§Ã£o de agentes especializados.
+* IntegraÃ§Ã£o total com GitHub e interface grÃ¡fica.
+  O vÃ­deo encerra convidando o pÃºblico a apoiar o canal.
 
 ---
 
-**INEMA** · 2025-10-09
+**ARCKHÉ** Â· 2025-10-09
 
 https://github.com/openai/codex
 https://gitingest.com/openai/codex
@@ -119,29 +119,29 @@ Midia: MessageMediaWebPage
 
 ---
 
-**INEMA** · 2025-10-09
+**ARCKHÉ** Â· 2025-10-09
 
 https://gitingest.com/wshobson/agents
 Midia: MessageMediaWebPage
 
 ---
 
-**INEMA** · 2025-10-09
+**ARCKHÉ** Â· 2025-10-09
 
 Links:
-Página de Instalação do Codex: [https://openai.com/codex/](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbUlFLUplU2pkU2dEOTRtQnlrUk04SFF2VFVSd3xBQ3Jtc0trMmxRTmUxYmtCcjNyT0c4d2lxV1NFWmtRY3FNMEt2T0Jqd1ZaTncxWGZiQzVKX3VjVDJWTmQ1dGdVUWlwLXN0bFNnVzhDNURySTlEN1dXbXpMYlZXeTlKb3hlRmJkMDJrVXJreUY1YWF1VDZ2UWcyMA&q=https%3A%2F%2Fopenai.com%2Fcodex%2F&v=KpZYZwaHBc0)
-Repositório de Agentes: [https://github.com/wshobson/agents](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbFpmZTZKaTdwaXNsaVhnaWtDaWJ3eHdxOXhXd3xBQ3Jtc0trLTNDV1ZNMldWN211dWVoMkRHSEpFeGw2ME9xQmR0OVZ4YzNYWXhOSy1vZkl6SjVRN0lra0c2TW9Ya2RMaG9yamlWa0dzM2VOak5KWDQtTmFfdnRhajgxLVlCelFrRGRaR1poYjh0T0I1cWxxQ29aYw&q=https%3A%2F%2Fgithub.com%2Fwshobson%2Fagents&v=KpZYZwaHBc0)
+PÃ¡gina de InstalaÃ§Ã£o do Codex: [https://openai.com/codex/](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbUlFLUplU2pkU2dEOTRtQnlrUk04SFF2VFVSd3xBQ3Jtc0trMmxRTmUxYmtCcjNyT0c4d2lxV1NFWmtRY3FNMEt2T0Jqd1ZaTncxWGZiQzVKX3VjVDJWTmQ1dGdVUWlwLXN0bFNnVzhDNURySTlEN1dXbXpMYlZXeTlKb3hlRmJkMDJrVXJreUY1YWF1VDZ2UWcyMA&q=https%3A%2F%2Fopenai.com%2Fcodex%2F&v=KpZYZwaHBc0)
+RepositÃ³rio de Agentes: [https://github.com/wshobson/agents](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbFpmZTZKaTdwaXNsaVhnaWtDaWJ3eHdxOXhXd3xBQ3Jtc0trLTNDV1ZNMldWN211dWVoMkRHSEpFeGw2ME9xQmR0OVZ4YzNYWXhOSy1vZkl6SjVRN0lra0c2TW9Ya2RMaG9yamlWa0dzM2VOak5KWDQtTmFfdnRhajgxLVlCelFrRGRaR1poYjh0T0I1cWxxQ29aYw&q=https%3A%2F%2Fgithub.com%2Fwshobson%2Fagents&v=KpZYZwaHBc0)
 Midia: MessageMediaWebPage
 
 ---
 
-**INEMA** · 2025-10-09
+**ARCKHÉ** Â· 2025-10-09
 
 **Como usar o Codex CLI para iniciantes**
 
 ---
 
-**INEMA** · 2025-10-09
+**ARCKHÉ** Â· 2025-10-09
 
 https://chatgpt.com/c/68e83eef-c760-832f-a8d0-361f8741bc87
 Midia: MessageMediaWebPage

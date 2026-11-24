@@ -1,22 +1,22 @@
 # Instala o BMAD no Codex
 
-> Tópico 193 · 1 mensagens úteis de 7 totais
+> TÃ³pico 193 Â· 1 mensagens Ãºteis de 7 totais
 
 ---
 
-**INEMA** · 2025-10-18
+**ARCKHÉ** Â· 2025-10-18
 
-Aqui está o **passo a passo completo e atualizado** para instalar o **BMAD Method** localmente e integrá-lo ao **Codex (CLI ou Web)** — direto, funcional e conforme o documento oficial:
+Aqui estÃ¡ o **passo a passo completo e atualizado** para instalar o **BMAD Method** localmente e integrÃ¡-lo ao **Codex (CLI ou Web)** â€” direto, funcional e conforme o documento oficial:
 
 ---
 
-## 1. Vá até o diretório do projeto
+## 1. VÃ¡ atÃ© o diretÃ³rio do projeto
 
 ```cd C:\Users\neima\projetosCX\liah```
 
 ---
 
-## 2. Crie um `package.json` (caso não exista)
+## 2. Crie um `package.json` (caso nÃ£o exista)
 
 ```npm init -y```
 
@@ -38,7 +38,7 @@ Aqui está o **passo a passo completo e atualizado** para instalar o **BMAD Meth
 
 Escolha **apenas um dos modos**:
 
-### Modo local (para uso só no seu PC)
+### Modo local (para uso sÃ³ no seu PC)
 
 ```npx bmad-method install -f -i codex -d .```
 
@@ -48,11 +48,11 @@ Escolha **apenas um dos modos**:
 
 ---
 
-## 6. Verifique se a instalação está correta
+## 6. Verifique se a instalaÃ§Ã£o estÃ¡ correta
 
 ```npx bmad-method status```
 
-Você deve ver algo como:
+VocÃª deve ver algo como:
 
 ```BMad Installation Status:
   Directory:  C:\Users\neima\projetosCX\liah
@@ -62,7 +62,7 @@ Você deve ver algo como:
 
 ---
 
-## 7. Teste rápido
+## 7. Teste rÃ¡pido
 
 Abra o Codex (CLI ou Web) e execute:
 
@@ -75,7 +75,7 @@ ou use os agentes diretamente:
 
 ---
 
-## 8. Atualização futura (opcional)
+## 8. AtualizaÃ§Ã£o futura (opcional)
 
 Quando quiser atualizar os agentes:
 

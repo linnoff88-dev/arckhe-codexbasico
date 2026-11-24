@@ -1,39 +1,39 @@
 # Criando e Atualizando GITHUB
 
-> Tópico 118 · 1 mensagens úteis de 9 totais
+> TÃ³pico 118 Â· 1 mensagens Ãºteis de 9 totais
 
 ---
 
-**INEMA** · 2025-10-12
+**ARCKHÉ** Â· 2025-10-12
 
-Se você estiver usando o **Codex (OpenAI Codex CLI)**, o processo é praticamente o mesmo do Claude Code, mas com **alguns ajustes no terminal do Codex**, pois ele já vem integrado ao GitHub em muitos casos.
-Aqui vai o passo a passo específico para **atualizar um projeto Codex no GitHub**:
+Se vocÃª estiver usando o **Codex (OpenAI Codex CLI)**, o processo Ã© praticamente o mesmo do Claude Code, mas com **alguns ajustes no terminal do Codex**, pois ele jÃ¡ vem integrado ao GitHub em muitos casos.
+Aqui vai o passo a passo especÃ­fico para **atualizar um projeto Codex no GitHub**:
 
 ---
 
-## 🧭 Passo a passo para atualizar um repositório no GitHub pelo Codex
+## ðŸ§­ Passo a passo para atualizar um repositÃ³rio no GitHub pelo Codex
 
 ### 1. Abrir o terminal no Codex
 
-No canto inferior da tela, clique em **“Terminal”** ou pressione
+No canto inferior da tela, clique em **â€œTerminalâ€** ou pressione
 `Ctrl + ~` (Windows) ou `Cmd + ~` (Mac).
 
 ---
 
-### 2. Verificar se o repositório Git está conectado
+### 2. Verificar se o repositÃ³rio Git estÃ¡ conectado
 
 Digite:
 
 ```git remote -v```
 
-* Se aparecer algo como `origin https://github.com/...`, o repositório já está vinculado.
-* Se **não aparecer nada**, adicione o repositório do GitHub:
+* Se aparecer algo como `origin https://github.com/...`, o repositÃ³rio jÃ¡ estÃ¡ vinculado.
+* Se **nÃ£o aparecer nada**, adicione o repositÃ³rio do GitHub:
 
 ```git remote add origin https://github.com/seu_usuario/seu_repositorio.git```
 
 ---
 
-### 3. Adicionar as alterações
+### 3. Adicionar as alteraÃ§Ãµes
 
 ```git add .```
 
@@ -41,9 +41,9 @@ Digite:
 
 ### 4. Criar o commit
 
-```git commit -m "Atualização do projeto Codex"```
+```git commit -m "AtualizaÃ§Ã£o do projeto Codex"```
 
-Se for o primeiro commit e o Git avisar que não há autor configurado, defina com:
+Se for o primeiro commit e o Git avisar que nÃ£o hÃ¡ autor configurado, defina com:
 
 ```git config --global user.name "Seu Nome"
 git config --global user.email "seu_email@exemplo.com"```
@@ -59,16 +59,16 @@ Se for o **primeiro envio (push)**:
 ```git branch -M main
 git push -u origin main```
 
-Se já existir o repositório e branch configurados:
+Se jÃ¡ existir o repositÃ³rio e branch configurados:
 
 ```git push```
 
 ---
 
-### 6. (Opcional) Autenticação
+### 6. (Opcional) AutenticaÃ§Ã£o
 
 O Codex normalmente abre uma janela pedindo login no GitHub.
-Se não abrir automaticamente, autentique manualmente com:
+Se nÃ£o abrir automaticamente, autentique manualmente com:
 
 ```gh auth login```
 
@@ -76,22 +76,22 @@ Escolha:
 
 * **GitHub.com**
 * **HTTPS**
-* E confirme a autenticação pelo navegador.
+* E confirme a autenticaÃ§Ã£o pelo navegador.
 
 ---
 
-### 7. Atualizações futuras
+### 7. AtualizaÃ§Ãµes futuras
 
-Da próxima vez que quiser enviar suas alterações, basta usar:
+Da prÃ³xima vez que quiser enviar suas alteraÃ§Ãµes, basta usar:
 
 ```git add .
-git commit -m "melhorias no código"
+git commit -m "melhorias no cÃ³digo"
 git push```
 
 ---
 
 ### 8. Conferir no GitHub
 
-Depois do `git push`, acesse seu repositório em
+Depois do `git push`, acesse seu repositÃ³rio em
 `https://github.com/seu_usuario/seu_repositorio`
 e confirme se os arquivos foram atualizados.

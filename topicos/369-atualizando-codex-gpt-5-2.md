@@ -1,9 +1,9 @@
 # Atualizando Codex GPT 5.2
 
-> Tópico 369 · 1 mensagens úteis de 6 totais
+> TÃ³pico 369 Â· 1 mensagens Ãºteis de 6 totais
 
 ---
 
-**INEMA** · 2025-12-12
+**ARCKHÉ** Â· 2025-12-12
 
 Atualizando Codex GPT 5.2
