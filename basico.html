@@ -4,13 +4,13 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Codex BÃ¡sico â€” Do Zero ao AvanÃ§ado | ARCKHÉ AI</title>
-<meta content="Manual completo do Codex CLI â€” do bÃ¡sico ao avanÃ§ado. InstalaÃ§Ã£o, comandos, skills, subagentes e projetos reais." name="description"/>
-<meta content="codexbasico" name="ARCKHÉ-course"/>
+<title>Codex BêÂ¡sico ê¢â¬â Do Zero ao AvanêÂ§ado | ARCKHê AI</title>
+<meta content="Manual completo do Codex CLI ê¢â¬â do bêÂ¡sico ao avanêÂ§ado. InstalaêÂ§êÂ£o, comandos, skills, subagentes e projetos reais." name="description"/>
+<meta content="codexbasico" name="ARCKHê-course"/>
 <!-- ANTI-FOUC: PRIMEIRO no head, antes de tudo -->
 <script>
     try {
-      var p = JSON.parse(localStorage.getItem('ARCKHÉ.prefs') || '{}');
+      var p = JSON.parse(localStorage.getItem('ARCKHê.prefs') || '{}');
       if (p.dark === false) document.documentElement.classList.remove('dark');
       else document.documentElement.classList.add('dark');
       if (p.theme) document.documentElement.setAttribute('data-theme', p.theme);
@@ -34,7 +34,7 @@
     }
   </script>
 <style>
-    /* â”€â”€ Light mode overrides â”€â”€ */
+    /* ê¢ââ¬ê¢ââ¬ Light mode overrides ê¢ââ¬ê¢ââ¬ */
     html:not(.dark) body { background-color: #f8fafc; }
     html:not(.dark) .bg-dark-900 { background-color: #ffffff; }
     html:not(.dark) .bg-dark-800 { background-color: #f9fafb; }
@@ -79,22 +79,22 @@
     [id] { scroll-margin-top: 72px; }
   </style>
 <link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="basico.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="en/basico.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="es/basico.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
-<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="basico.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="en/basico.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="es/basico.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<!-- ê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Â
      NAV
-â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+ê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Â -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex items-center justify-between gap-4">
 <div class="flex items-center gap-3 min-w-0">
-<span class="text-primary font-black text-xl tracking-tight">Codex BÃ¡sico</span>
+<span class="text-primary font-black text-xl tracking-tight">Codex BêÂ¡sico</span>
 <span class="text-dark-600 hidden sm:inline">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
 </div>
 <div class="flex items-center gap-2">
 <span class="text-xs text-neutral-400 hidden md:inline">Codex CLI</span>
-<a class="text-xs px-3 py-1.5 rounded-lg bg-amber-500/20 text-amber-400 border border-amber-500/30 hover:bg-amber-500/30 transition font-medium" href="#basico">BÃ¡sico</a>
-<a class="text-xs px-3 py-1.5 rounded-lg bg-dark-700 text-neutral-300 hover:bg-dark-600 transition" href="#intermediario">IntermediÃ¡rio</a>
-<a class="text-xs px-3 py-1.5 rounded-lg bg-dark-700 text-neutral-300 hover:bg-dark-600 transition hidden sm:inline" href="#avancado">AvanÃ§ado</a>
+<a class="text-xs px-3 py-1.5 rounded-lg bg-amber-500/20 text-amber-400 border border-amber-500/30 hover:bg-amber-500/30 transition font-medium" href="#basico">BêÂ¡sico</a>
+<a class="text-xs px-3 py-1.5 rounded-lg bg-dark-700 text-neutral-300 hover:bg-dark-600 transition" href="#intermediario">IntermediêÂ¡rio</a>
+<a class="text-xs px-3 py-1.5 rounded-lg bg-dark-700 text-neutral-300 hover:bg-dark-600 transition hidden sm:inline" href="#avancado">AvanêÂ§ado</a>
 <!-- Theme toggle -->
 <button aria-label="Alternar tema" class="w-8 h-8 rounded-lg bg-dark-700 hover:bg-dark-600 flex items-center justify-center transition text-neutral-400 hover:text-neutral-200" onclick="toggleTheme()">
 <svg class="w-4 h-4 hidden" fill="currentColor" id="icon-sun" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd"></path></svg>
@@ -103,9 +103,9 @@
 </div>
 </div>
 </nav>
-<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+<!-- ê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Â
      HERO
-â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+ê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Â -->
 <section class="relative py-16 px-4 overflow-hidden">
 <div class="absolute inset-0 bg-gradient-to-br from-amber-900/20 via-dark-900 to-dark-900 pointer-events-none"></div>
 <div class="max-w-6xl mx-auto relative">
@@ -113,21 +113,21 @@
 <div>
 <div class="lvl-pill bg-amber-500/20 text-amber-400 border border-amber-500/30 mb-4">
 <svg class="w-3 h-3" fill="currentColor" viewbox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
-          10 MÃ³dulos Â· BÃ¡sico ao AvanÃ§ado
+          10 MêÂ³dulos êÂ· BêÂ¡sico ao AvanêÂ§ado
         </div>
 <h1 class="text-4xl sm:text-5xl font-black tracking-tight mb-4">
-<span class="text-primary">Codex</span> BÃ¡sico
+<span class="text-primary">Codex</span> BêÂ¡sico
         </h1>
-<p class="text-xl text-neutral-300 mb-2">Do zero ao avanÃ§ado com o agente de codificaÃ§Ã£o da OpenAI.</p>
-<p class="text-sm text-neutral-400 mb-8">ConteÃºdo extraÃ­do do canal ARCKHÉ.Codex Â· Atualizado em maio 2026</p>
+<p class="text-xl text-neutral-300 mb-2">Do zero ao avanêÂ§ado com o agente de codificaêÂ§êÂ£o da OpenAI.</p>
+<p class="text-sm text-neutral-400 mb-8">ConteêÂºdo extraêÂ­do do canal ARCKHê.Codex êÂ· Atualizado em maio 2026</p>
 <div class="flex flex-wrap gap-3">
-<a class="px-5 py-2.5 rounded-xl bg-primary text-dark-900 font-bold text-sm hover:bg-yellow-300 transition" href="#basico">ComeÃ§ar agora â†’</a>
+<a class="px-5 py-2.5 rounded-xl bg-primary text-dark-900 font-bold text-sm hover:bg-yellow-300 transition" href="#basico">ComeêÂ§ar agora ê¢â â</a>
 <a class="px-5 py-2.5 rounded-xl bg-dark-700 text-neutral-300 font-medium text-sm hover:bg-dark-600 transition border border-dark-600" href="https://t.me/c/3053650449/2" target="_blank">Canal Telegram</a>
 </div>
 </div>
 <!-- SVG Hero: fan-out agentes -->
 <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-4 overflow-hidden">
-<svg aria-label="Diagrama: Codex orquestrando agentes em paralelo â€” instalaÃ§Ã£o, skills, subagentes e automaÃ§Ã£o" class="w-full h-auto" font-family="Inter,sans-serif" role="img" viewbox="0 0 520 300" xmlns="http://www.w3.org/2000/svg">
+<svg aria-label="Diagrama: Codex orquestrando agentes em paralelo ê¢â¬â instalaêÂ§êÂ£o, skills, subagentes e automaêÂ§êÂ£o" class="w-full h-auto" font-family="Inter,sans-serif" role="img" viewbox="0 0 520 300" xmlns="http://www.w3.org/2000/svg">
 <defs>
 <lineargradient id="h-grad" x1="0" x2="1" y1="0" y2="1">
 <stop offset="0" stop-color="#fbbf24"></stop><stop offset="1" stop-color="#f59e0b"></stop>
@@ -151,9 +151,9 @@
 </defs>
 <!-- grid de fundo -->
 <rect fill="url(#h-grid)" height="300" width="520"></rect>
-<!-- nÃ³ central: Codex -->
+<!-- nêÂ³ central: Codex -->
 <rect fill="url(#h-grad)" filter="url(#h-glow)" height="52" rx="10" width="130" x="195" y="115"></rect>
-<text fill="#1c1917" font-size="11" font-weight="700" text-anchor="middle" x="260" y="136">âš¡ CODEX CLI</text>
+<text fill="#1c1917" font-size="11" font-weight="700" text-anchor="middle" x="260" y="136">ê¢Å¡Â¡ CODEX CLI</text>
 <text fill="#78350f" font-size="9" text-anchor="middle" x="260" y="152">Orquestrador central</text>
 <!-- conectores fan-out -->
 <line class="wf-a" marker-end="url(#h-ah)" opacity="0.5" stroke="#fbbf24" stroke-width="1.8" x1="195" x2="125" y1="130" y2="70"></line>
@@ -162,74 +162,74 @@
 <line class="wf-a" marker-end="url(#h-ahc)" opacity="0.5" stroke="#38bdf8" stroke-width="1.8" x1="325" x2="395" y1="130" y2="70"></line>
 <line class="wf-a" marker-end="url(#h-ahc)" opacity="0.5" stroke="#38bdf8" stroke-width="1.8" x1="325" x2="440" y1="141" y2="150"></line>
 <line class="wf-a" marker-end="url(#h-ahc)" opacity="0.5" stroke="#38bdf8" stroke-width="1.8" x1="325" x2="395" y1="152" y2="230"></line>
-<!-- nÃ³s filhos esquerda (amarelo) -->
+<!-- nêÂ³s filhos esquerda (amarelo) -->
 <rect fill="#1e293b" height="38" opacity="0.9" rx="8" stroke="#fbbf24" stroke-width="1.8" width="100" x="50" y="42"></rect>
-<text fill="#fbbf24" font-size="9" font-weight="600" text-anchor="middle" x="100" y="58">ðŸ“¦ InstalaÃ§Ã£o</text>
+<text fill="#fbbf24" font-size="9" font-weight="600" text-anchor="middle" x="100" y="58">ê°Å¸âÂ¦ InstalaêÂ§êÂ£o</text>
 <text fill="#94a3b8" font-size="8" text-anchor="middle" x="100" y="72">npm + login</text>
 <rect fill="#1e293b" height="38" opacity="0.9" rx="8" stroke="#fbbf24" stroke-width="1.8" width="90" x="20" y="128"></rect>
-<text fill="#fbbf24" font-size="9" font-weight="600" text-anchor="middle" x="65" y="144">âš™ï¸ Config</text>
+<text fill="#fbbf24" font-size="9" font-weight="600" text-anchor="middle" x="65" y="144">ê¢Å¡â¢ê¯Â¸Â Config</text>
 <text fill="#94a3b8" font-size="8" text-anchor="middle" x="65" y="158">flags + .toml</text>
 <rect fill="#1e293b" height="38" opacity="0.9" rx="8" stroke="#fbbf24" stroke-width="1.8" width="100" x="50" y="208"></rect>
-<text fill="#fbbf24" font-size="9" font-weight="600" text-anchor="middle" x="100" y="224">ðŸŽ¯ Skills</text>
+<text fill="#fbbf24" font-size="9" font-weight="600" text-anchor="middle" x="100" y="224">ê°Å¸Å½Â¯ Skills</text>
 <text fill="#94a3b8" font-size="8" text-anchor="middle" x="100" y="238">SKILL.md + invoke</text>
-<!-- nÃ³s filhos direita (ciano) -->
+<!-- nêÂ³s filhos direita (ciano) -->
 <rect fill="#1e293b" height="38" opacity="0.9" rx="8" stroke="#38bdf8" stroke-width="1.8" width="100" x="370" y="42"></rect>
-<text fill="#38bdf8" font-size="9" font-weight="600" text-anchor="middle" x="420" y="58">ðŸ¤– Subagentes</text>
+<text fill="#38bdf8" font-size="9" font-weight="600" text-anchor="middle" x="420" y="58">ê°Å¸Â¤â Subagentes</text>
 <text fill="#94a3b8" font-size="8" text-anchor="middle" x="420" y="72">paralelo</text>
 <rect fill="#1e293b" height="38" opacity="0.9" rx="8" stroke="#38bdf8" stroke-width="1.8" width="100" x="410" y="128"></rect>
-<text fill="#38bdf8" font-size="9" font-weight="600" text-anchor="middle" x="460" y="144">ðŸŒ¿ Worktrees</text>
+<text fill="#38bdf8" font-size="9" font-weight="600" text-anchor="middle" x="460" y="144">ê°Å¸ÅÂ¿ Worktrees</text>
 <text fill="#94a3b8" font-size="8" text-anchor="middle" x="460" y="158">git paralelo</text>
 <rect fill="#1e293b" height="38" opacity="0.9" rx="8" stroke="#38bdf8" stroke-width="1.8" width="100" x="370" y="208"></rect>
-<text fill="#38bdf8" font-size="9" font-weight="600" text-anchor="middle" x="420" y="224">ðŸ”„ AutomaÃ§Ãµes</text>
+<text fill="#38bdf8" font-size="9" font-weight="600" text-anchor="middle" x="420" y="224">ê°Å¸ââ AutomaêÂ§êÂµes</text>
 <text fill="#94a3b8" font-size="8" text-anchor="middle" x="420" y="238">CI/CD + agenda</text>
-<!-- label nÃ­vel -->
-<text fill="#475569" font-size="9" text-anchor="middle" x="260" y="285">NÃ­vel BÃ¡sico â†’ IntermediÃ¡rio â†’ AvanÃ§ado</text>
+<!-- label nêÂ­vel -->
+<text fill="#475569" font-size="9" text-anchor="middle" x="260" y="285">NêÂ­vel BêÂ¡sico ê¢â â IntermediêÂ¡rio ê¢â â AvanêÂ§ado</text>
 </svg>
 </div>
 </div>
 </div>
 </section>
-<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
-     NÃVEL 1 â€” BÃSICO
-â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<!-- ê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Â
+     NêÂVEL 1 ê¢â¬â BêÂSICO
+ê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Â -->
 <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" id="basico">
 <div class="flex items-center gap-4 mb-8">
 <div class="lvl-pill bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 text-sm">
-      NÃ­vel 1 â€” BÃ¡sico
+      NêÂ­vel 1 ê¢â¬â BêÂ¡sico
     </div>
 <div class="flex-1 h-px bg-dark-700"></div>
-<span class="text-sm text-neutral-500">3 mÃ³dulos</span>
+<span class="text-sm text-neutral-500">3 mêÂ³dulos</span>
 </div>
-<!-- MÃ³dulo 1: O que Ã© o Codex -->
+<!-- MêÂ³dulo 1: O que êÂ© o Codex -->
 <div class="mb-6 rounded-2xl border border-dark-600 bg-dark-800 overflow-hidden" id="modulo-1">
 <button aria-controls="exp-mod1" aria-expanded="false" class="w-full flex justify-start items-center gap-4 p-5 hover:bg-dark-700 transition text-left" onclick="toggleTopic(this)">
 <span class="w-8 h-8 rounded-full bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 flex items-center justify-center text-sm font-bold flex-shrink-0">1</span>
 <div class="flex-1 min-w-0">
-<h2 class="text-xl font-bold text-neutral-100">O que Ã© o Codex</h2>
-<p class="text-sm text-neutral-400 mt-0.5">CLI Â· App Â· Web Â· quando usar cada versÃ£o</p>
+<h2 class="text-xl font-bold text-neutral-100">O que êÂ© o Codex</h2>
+<p class="text-sm text-neutral-400 mt-0.5">CLI êÂ· App êÂ· Web êÂ· quando usar cada versêÂ£o</p>
 </div>
 <svg class="w-5 h-5 text-neutral-400 flex-shrink-0 transition-transform" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M19 9l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
 </button>
 <div class="topic-explanation px-5 pb-6" id="exp-mod1">
 <div class="border-t border-dark-600 pt-5 space-y-6">
-<!-- O que Ã© -->
+<!-- O que êÂ© -->
 <div>
-<h3 class="text-base font-semibold text-emerald-400 mb-2">ðŸŸ¢ O que Ã©</h3>
-<p class="text-neutral-300 text-sm leading-relaxed">O <strong class="text-neutral-100">Codex</strong> Ã© o agente de codificaÃ§Ã£o da OpenAI â€” rival direto do Claude Code. Diferencial principal: roda agentes <strong>na nuvem</strong>, permitindo delegar tarefas de programaÃ§Ã£o remotamente (atÃ© pelo celular) e receber pull requests prontos sem manter o terminal aberto.</p>
+<h3 class="text-base font-semibold text-emerald-400 mb-2">ê°Å¸Å¸Â¢ O que êÂ©</h3>
+<p class="text-neutral-300 text-sm leading-relaxed">O <strong class="text-neutral-100">Codex</strong> êÂ© o agente de codificaêÂ§êÂ£o da OpenAI ê¢â¬â rival direto do Claude Code. Diferencial principal: roda agentes <strong>na nuvem</strong>, permitindo delegar tarefas de programaêÂ§êÂ£o remotamente (atêÂ© pelo celular) e receber pull requests prontos sem manter o terminal aberto.</p>
 </div>
 <!-- Por que aprender -->
 <div>
-<h3 class="text-base font-semibold text-emerald-400 mb-2">ðŸ’¡ Por que aprender</h3>
-<p class="text-neutral-300 text-sm leading-relaxed mb-3">O Codex tem contexto de <strong class="text-neutral-100">274K tokens</strong> (maior que o Claude Code), suporte nativo a worktrees para execuÃ§Ã£o em paralelo e integraÃ§Ã£o direta com GitHub Actions. Para quem jÃ¡ usa Claude Code, Ã© um complemento natural para tarefas longas em nuvem.</p>
+<h3 class="text-base font-semibold text-emerald-400 mb-2">ê°Å¸âÂ¡ Por que aprender</h3>
+<p class="text-neutral-300 text-sm leading-relaxed mb-3">O Codex tem contexto de <strong class="text-neutral-100">274K tokens</strong> (maior que o Claude Code), suporte nativo a worktrees para execuêÂ§êÂ£o em paralelo e integraêÂ§êÂ£o direta com GitHub Actions. Para quem jêÂ¡ usa Claude Code, êÂ© um complemento natural para tarefas longas em nuvem.</p>
 </div>
-<!-- Conceitos-chave: tabela de versÃµes -->
+<!-- Conceitos-chave: tabela de versêÂµes -->
 <div>
-<h3 class="text-base font-semibold text-emerald-400 mb-3">ðŸ”‘ Conceitos-chave: as 3 versÃµes</h3>
+<h3 class="text-base font-semibold text-emerald-400 mb-3">ê°Å¸ââ Conceitos-chave: as 3 versêÂµes</h3>
 <div class="overflow-x-auto rounded-xl border border-dark-600">
 <table class="w-full text-sm">
 <thead class="bg-dark-700">
 <tr>
-<th class="text-left px-4 py-3 text-neutral-300 font-semibold">VersÃ£o</th>
+<th class="text-left px-4 py-3 text-neutral-300 font-semibold">VersêÂ£o</th>
 <th class="text-left px-4 py-3 text-neutral-300 font-semibold">Melhor para</th>
 <th class="text-left px-4 py-3 text-neutral-300 font-semibold">Detalhe</th>
 </tr>
@@ -238,81 +238,81 @@
 <tr class="hover:bg-dark-700/50">
 <td class="px-4 py-3 text-emerald-400 font-mono font-semibold">CLI (terminal)</td>
 <td class="px-4 py-3 text-neutral-300">Velocidade + controle local</td>
-<td class="px-4 py-3 text-neutral-400">macOS, Windows, Linux. IntegraÃ§Ã£o direta com comandos, testes e repositÃ³rios</td>
+<td class="px-4 py-3 text-neutral-400">macOS, Windows, Linux. IntegraêÂ§êÂ£o direta com comandos, testes e repositêÂ³rios</td>
 </tr>
 <tr class="hover:bg-dark-700/50">
 <td class="px-4 py-3 text-sky-400 font-mono font-semibold">App (Windows)</td>
 <td class="px-4 py-3 text-neutral-300">Interface visual completa</td>
-<td class="px-4 py-3 text-neutral-400">Skills, plugins, navegador interno, previews, vÃ¡rias threads paralelas, automaÃ§Ãµes</td>
+<td class="px-4 py-3 text-neutral-400">Skills, plugins, navegador interno, previews, vêÂ¡rias threads paralelas, automaêÂ§êÂµes</td>
 </tr>
 <tr class="hover:bg-dark-700/50">
 <td class="px-4 py-3 text-amber-400 font-mono font-semibold">Web (ChatGPT)</td>
 <td class="px-4 py-3 text-neutral-300">Delegar em nuvem</td>
-<td class="px-4 py-3 text-neutral-400">Conecta repositÃ³rios GitHub, roda agentes sem PC ligado, acessÃ­vel pelo app do ChatGPT</td>
+<td class="px-4 py-3 text-neutral-400">Conecta repositêÂ³rios GitHub, roda agentes sem PC ligado, acessêÂ­vel pelo app do ChatGPT</td>
 </tr>
 </tbody>
 </table>
 </div>
 </div>
-<!-- ComparaÃ§Ã£o com Claude Code -->
+<!-- ComparaêÂ§êÂ£o com Claude Code -->
 <div class="grid sm:grid-cols-2 gap-4">
 <div class="rounded-xl bg-emerald-500/5 border border-emerald-500/20 p-4">
-<div class="text-xs font-bold text-emerald-400 mb-2 uppercase tracking-wider">âœ… Pontos fortes</div>
+<div class="text-xs font-bold text-emerald-400 mb-2 uppercase tracking-wider">ê¢Åâ¦ Pontos fortes</div>
 <ul class="text-sm text-neutral-300 space-y-1">
-<li>â€¢ 274K de contexto (mais que Claude Code)</li>
-<li>â€¢ ExecuÃ§Ã£o em nuvem (sem PC ligado)</li>
-<li>â€¢ Threads paralelas nativas</li>
-<li>â€¢ GitHub Actions integrado</li>
-<li>â€¢ Skills reutilizÃ¡veis por projeto</li>
+<li>ê¢â¬Â¢ 274K de contexto (mais que Claude Code)</li>
+<li>ê¢â¬Â¢ ExecuêÂ§êÂ£o em nuvem (sem PC ligado)</li>
+<li>ê¢â¬Â¢ Threads paralelas nativas</li>
+<li>ê¢â¬Â¢ GitHub Actions integrado</li>
+<li>ê¢â¬Â¢ Skills reutilizêÂ¡veis por projeto</li>
 </ul>
 </div>
 <div class="rounded-xl bg-dark-700/40 border border-dark-600 p-4">
-<div class="text-xs font-bold text-neutral-400 mb-2 uppercase tracking-wider">â„¹ï¸ Contexto</div>
+<div class="text-xs font-bold text-neutral-400 mb-2 uppercase tracking-wider">ê¢âÂ¹ê¯Â¸Â Contexto</div>
 <ul class="text-sm text-neutral-300 space-y-1">
-<li>â€¢ Requer conta OpenAI (Plus/Pro melhores)</li>
-<li>â€¢ Contas gratuitas tÃªm limitaÃ§Ãµes</li>
-<li>â€¢ Equivalente ao agents.md do Claude</li>
-<li>â€¢ Usa modelos GPT-5 (low e high)</li>
+<li>ê¢â¬Â¢ Requer conta OpenAI (Plus/Pro melhores)</li>
+<li>ê¢â¬Â¢ Contas gratuitas têÂªm limitaêÂ§êÂµes</li>
+<li>ê¢â¬Â¢ Equivalente ao agents.md do Claude</li>
+<li>ê¢â¬Â¢ Usa modelos GPT-5 (low e high)</li>
 </ul>
 </div>
 </div>
 </div>
 </div>
 </div>
-<!-- MÃ³dulo 2: InstalaÃ§Ã£o -->
+<!-- MêÂ³dulo 2: InstalaêÂ§êÂ£o -->
 <div class="mb-6 rounded-2xl border border-dark-600 bg-dark-800 overflow-hidden" id="modulo-2">
 <button aria-controls="exp-mod2" aria-expanded="false" class="w-full flex justify-start items-center gap-4 p-5 hover:bg-dark-700 transition text-left" onclick="toggleTopic(this)">
 <span class="w-8 h-8 rounded-full bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 flex items-center justify-center text-sm font-bold flex-shrink-0">2</span>
 <div class="flex-1 min-w-0">
-<h2 class="text-xl font-bold text-neutral-100">InstalaÃ§Ã£o e Login</h2>
-<p class="text-sm text-neutral-400 mt-0.5">Node.js Â· npm install Â· device auth Â· Windows + Linux</p>
+<h2 class="text-xl font-bold text-neutral-100">InstalaêÂ§êÂ£o e Login</h2>
+<p class="text-sm text-neutral-400 mt-0.5">Node.js êÂ· npm install êÂ· device auth êÂ· Windows + Linux</p>
 </div>
 <svg class="w-5 h-5 text-neutral-400 flex-shrink-0 transition-transform" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M19 9l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
 </button>
 <div class="topic-explanation px-5 pb-6" id="exp-mod2">
 <div class="border-t border-dark-600 pt-5 space-y-6">
 <div>
-<h3 class="text-base font-semibold text-emerald-400 mb-2">ðŸŸ¢ O que Ã©</h3>
-<p class="text-neutral-300 text-sm leading-relaxed">O Codex CLI Ã© instalado via <code class="bg-dark-700 px-1.5 py-0.5 rounded text-amber-400 text-xs font-mono">npm</code>. PrÃ©-requisito: Node.js (que jÃ¡ inclui o npm). ApÃ³s instalar, o login usa <em>device auth</em> â€” vocÃª abre um link no browser e cola um cÃ³digo.</p>
+<h3 class="text-base font-semibold text-emerald-400 mb-2">ê°Å¸Å¸Â¢ O que êÂ©</h3>
+<p class="text-neutral-300 text-sm leading-relaxed">O Codex CLI êÂ© instalado via <code class="bg-dark-700 px-1.5 py-0.5 rounded text-amber-400 text-xs font-mono">npm</code>. PrêÂ©-requisito: Node.js (que jêÂ¡ inclui o npm). ApêÂ³s instalar, o login usa <em>device auth</em> ê¢â¬â vocêÂª abre um link no browser e cola um cêÂ³digo.</p>
 </div>
 <div>
-<h3 class="text-base font-semibold text-emerald-400 mb-2">ðŸ’¡ Por que aprender</h3>
-<p class="text-neutral-300 text-sm leading-relaxed">A instalaÃ§Ã£o Ã© simples mas tem armadilhas: versÃ£o do Node.js desatualizada causa erros. O login por device auth Ã© mais seguro que API key â€” funciona mesmo em containers Docker.</p>
+<h3 class="text-base font-semibold text-emerald-400 mb-2">ê°Å¸âÂ¡ Por que aprender</h3>
+<p class="text-neutral-300 text-sm leading-relaxed">A instalaêÂ§êÂ£o êÂ© simples mas tem armadilhas: versêÂ£o do Node.js desatualizada causa erros. O login por device auth êÂ© mais seguro que API key ê¢â¬â funciona mesmo em containers Docker.</p>
 </div>
 <div>
-<h3 class="text-base font-semibold text-emerald-400 mb-3">ðŸ”‘ Passo a passo</h3>
+<h3 class="text-base font-semibold text-emerald-400 mb-3">ê°Å¸ââ Passo a passo</h3>
 <div class="space-y-4">
 <!-- Passo 1 -->
 <div class="rounded-xl bg-dark-700/40 border border-dark-600 p-4">
-<div class="text-xs font-bold text-neutral-400 mb-3 uppercase tracking-wider">Passo 1 â€” Instalar Node.js</div>
+<div class="text-xs font-bold text-neutral-400 mb-3 uppercase tracking-wider">Passo 1 ê¢â¬â Instalar Node.js</div>
 <div class="grid sm:grid-cols-2 gap-3">
 <div>
-<div class="text-xs text-neutral-500 mb-1">ðŸŸ© Windows</div>
+<div class="text-xs text-neutral-500 mb-1">ê°Å¸Å¸Â© Windows</div>
 <pre class="bg-dark-900 rounded-lg p-3 text-xs text-amber-300 overflow-x-auto font-mono">winget install --id Git.Git -e --source winget
 # depois instale Node.js em nodejs.org</pre>
 </div>
 <div>
-<div class="text-xs text-neutral-500 mb-1">ðŸŸ¦ Linux (Ubuntu/Debian)</div>
+<div class="text-xs text-neutral-500 mb-1">ê°Å¸Å¸Â¦ Linux (Ubuntu/Debian)</div>
 <pre class="bg-dark-900 rounded-lg p-3 text-xs text-amber-300 overflow-x-auto font-mono">curl -fsSL https://deb.nodesource.com/setup_20.x | sudo -E bash -
 sudo apt-get install -y nodejs</pre>
 </div>
@@ -320,32 +320,32 @@ sudo apt-get install -y nodejs</pre>
 </div>
 <!-- Passo 2 -->
 <div class="rounded-xl bg-dark-700/40 border border-dark-600 p-4">
-<div class="text-xs font-bold text-neutral-400 mb-2 uppercase tracking-wider">Passo 2 â€” Verificar npm</div>
+<div class="text-xs font-bold text-neutral-400 mb-2 uppercase tracking-wider">Passo 2 ê¢â¬â Verificar npm</div>
 <pre class="bg-dark-900 rounded-lg p-3 text-xs text-amber-300 overflow-x-auto font-mono">npm -v
 # Deve retornar algo como: 10.x.x</pre>
 </div>
 <!-- Passo 3 -->
 <div class="rounded-xl bg-dark-700/40 border border-dark-600 p-4">
-<div class="text-xs font-bold text-neutral-400 mb-2 uppercase tracking-wider">Passo 3 â€” Instalar Codex</div>
+<div class="text-xs font-bold text-neutral-400 mb-2 uppercase tracking-wider">Passo 3 ê¢â¬â Instalar Codex</div>
 <pre class="bg-dark-900 rounded-lg p-3 text-xs text-amber-300 overflow-x-auto font-mono">npm install -g @openai/codex</pre>
 </div>
 <!-- Passo 4: Login -->
 <div class="rounded-xl bg-amber-500/5 border border-amber-500/30 p-4">
-<div class="text-xs font-bold text-amber-400 mb-2 uppercase tracking-wider">Passo 4 â€” Login (device auth)</div>
+<div class="text-xs font-bold text-amber-400 mb-2 uppercase tracking-wider">Passo 4 ê¢â¬â Login (device auth)</div>
 <pre class="bg-dark-900 rounded-lg p-3 text-xs text-amber-300 overflow-x-auto font-mono">codex login --device-auth
 
-# SaÃ­da esperada:
+# SaêÂ­da esperada:
 # 1. Abra o link no browser: https://auth.openai.com/codex/device
-# 2. Digite o cÃ³digo: OJER-V4KD (expira em 15 min)
-# Device codes sÃ£o alvo de phishing. NUNCA compartilhe.
-# Successfully logged in âœ“</pre>
-<p class="text-xs text-amber-300/70 mt-2">âš ï¸ O cÃ³digo expira em 15 minutos. Abra o link imediatamente apÃ³s rodar o comando.</p>
+# 2. Digite o cêÂ³digo: OJER-V4KD (expira em 15 min)
+# Device codes sêÂ£o alvo de phishing. NUNCA compartilhe.
+# Successfully logged in ê¢Åâ</pre>
+<p class="text-xs text-amber-300/70 mt-2">ê¢Å¡Â ê¯Â¸Â O cêÂ³digo expira em 15 minutos. Abra o link imediatamente apêÂ³s rodar o comando.</p>
 </div>
 </div>
 </div>
 <!-- Docker tip -->
 <div class="rounded-xl bg-sky-500/5 border border-sky-500/20 p-4">
-<div class="text-xs font-bold text-sky-400 mb-2">ðŸ’¡ Usando em Docker</div>
+<div class="text-xs font-bold text-sky-400 mb-2">ê°Å¸âÂ¡ Usando em Docker</div>
 <pre class="bg-dark-900 rounded-lg p-3 text-xs text-sky-300 overflow-x-auto font-mono">docker run --rm -it \
   -v paperclip-codex-home:/codex-home \
   -v "$PWD:/app" -w /app \
@@ -356,59 +356,59 @@ codex login --device-auth</pre>
 </div>
 </div>
 </div>
-<!-- MÃ³dulo 3: Primeiros Comandos -->
+<!-- MêÂ³dulo 3: Primeiros Comandos -->
 <div class="mb-6 rounded-2xl border border-dark-600 bg-dark-800 overflow-hidden" id="modulo-3">
 <button aria-controls="exp-mod3" aria-expanded="false" class="w-full flex justify-start items-center gap-4 p-5 hover:bg-dark-700 transition text-left" onclick="toggleTopic(this)">
 <span class="w-8 h-8 rounded-full bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 flex items-center justify-center text-sm font-bold flex-shrink-0">3</span>
 <div class="flex-1 min-w-0">
 <h2 class="text-xl font-bold text-neutral-100">Primeiros Comandos</h2>
-<p class="text-sm text-neutral-400 mt-0.5">/ comandos Â· @ referÃªncias Â· agents.md Â· contexto do projeto</p>
+<p class="text-sm text-neutral-400 mt-0.5">/ comandos êÂ· @ referêÂªncias êÂ· agents.md êÂ· contexto do projeto</p>
 </div>
 <svg class="w-5 h-5 text-neutral-400 flex-shrink-0 transition-transform" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M19 9l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
 </button>
 <div class="topic-explanation px-5 pb-6" id="exp-mod3">
 <div class="border-t border-dark-600 pt-5 space-y-6">
 <div>
-<h3 class="text-base font-semibold text-emerald-400 mb-2">ðŸŸ¢ O que Ã©</h3>
-<p class="text-neutral-300 text-sm leading-relaxed">ApÃ³s instalar, vocÃª roda <code class="bg-dark-700 px-1.5 py-0.5 rounded text-amber-400 text-xs font-mono">codex</code> no terminal para abrir o modo interativo. Dentro dele, <code class="bg-dark-700 px-1.5 py-0.5 rounded text-amber-400 text-xs font-mono">/</code> acessa comandos internos e <code class="bg-dark-700 px-1.5 py-0.5 rounded text-amber-400 text-xs font-mono">@</code> referencia arquivos do projeto.</p>
+<h3 class="text-base font-semibold text-emerald-400 mb-2">ê°Å¸Å¸Â¢ O que êÂ©</h3>
+<p class="text-neutral-300 text-sm leading-relaxed">ApêÂ³s instalar, vocêÂª roda <code class="bg-dark-700 px-1.5 py-0.5 rounded text-amber-400 text-xs font-mono">codex</code> no terminal para abrir o modo interativo. Dentro dele, <code class="bg-dark-700 px-1.5 py-0.5 rounded text-amber-400 text-xs font-mono">/</code> acessa comandos internos e <code class="bg-dark-700 px-1.5 py-0.5 rounded text-amber-400 text-xs font-mono">@</code> referencia arquivos do projeto.</p>
 </div>
 <div>
-<h3 class="text-base font-semibold text-emerald-400 mb-2">ðŸ’¡ Por que aprender</h3>
-<p class="text-neutral-300 text-sm leading-relaxed">O arquivo <strong class="text-neutral-100">agents.md</strong> Ã© o equivalente ao CLAUDE.md â€” define contexto permanente, objetivos do projeto e instruÃ§Ãµes que o Codex lembra entre sessÃµes. Sem ele, o Codex parte do zero em cada chat.</p>
+<h3 class="text-base font-semibold text-emerald-400 mb-2">ê°Å¸âÂ¡ Por que aprender</h3>
+<p class="text-neutral-300 text-sm leading-relaxed">O arquivo <strong class="text-neutral-100">agents.md</strong> êÂ© o equivalente ao CLAUDE.md ê¢â¬â define contexto permanente, objetivos do projeto e instruêÂ§êÂµes que o Codex lembra entre sessêÂµes. Sem ele, o Codex parte do zero em cada chat.</p>
 </div>
 <div>
-<h3 class="text-base font-semibold text-emerald-400 mb-3">ðŸ”‘ Conceitos-chave</h3>
+<h3 class="text-base font-semibold text-emerald-400 mb-3">ê°Å¸ââ Conceitos-chave</h3>
 <div class="space-y-3">
 <pre class="bg-dark-900 rounded-lg p-3 text-xs text-amber-300 overflow-x-auto font-mono">codex                    # abre modo interativo
 codex "crie uma API"     # prompt direto
 codex chat               # modo conversa
-codex --full-auto "..."  # executa sem pedir confirmaÃ§Ã£o</pre>
+codex --full-auto "..."  # executa sem pedir confirmaêÂ§êÂ£o</pre>
 <div class="rounded-xl bg-dark-700/40 border border-dark-600 p-4">
 <div class="text-xs font-bold text-neutral-400 mb-2 uppercase tracking-wider">Comandos / internos</div>
 <div class="grid sm:grid-cols-2 gap-2 text-sm">
-<div class="flex items-start gap-2"><code class="text-amber-400 font-mono text-xs">/plan mode</code><span class="text-neutral-400 text-xs">â€” ativa modo planejamento</span></div>
-<div class="flex items-start gap-2"><code class="text-amber-400 font-mono text-xs">/model</code><span class="text-neutral-400 text-xs">â€” trocar modelo (low/high)</span></div>
-<div class="flex items-start gap-2"><code class="text-amber-400 font-mono text-xs">/reasoning</code><span class="text-neutral-400 text-xs">â€” ajustar raciocÃ­nio</span></div>
-<div class="flex items-start gap-2"><code class="text-amber-400 font-mono text-xs">/browser use</code><span class="text-neutral-400 text-xs">â€” ativar navegador</span></div>
-<div class="flex items-start gap-2"><code class="text-amber-400 font-mono text-xs">/skill creator</code><span class="text-neutral-400 text-xs">â€” criar skill</span></div>
-<div class="flex items-start gap-2"><code class="text-amber-400 font-mono text-xs">/personality</code><span class="text-neutral-400 text-xs">â€” ajustar personalidade</span></div>
+<div class="flex items-start gap-2"><code class="text-amber-400 font-mono text-xs">/plan mode</code><span class="text-neutral-400 text-xs">ê¢â¬â ativa modo planejamento</span></div>
+<div class="flex items-start gap-2"><code class="text-amber-400 font-mono text-xs">/model</code><span class="text-neutral-400 text-xs">ê¢â¬â trocar modelo (low/high)</span></div>
+<div class="flex items-start gap-2"><code class="text-amber-400 font-mono text-xs">/reasoning</code><span class="text-neutral-400 text-xs">ê¢â¬â ajustar raciocêÂ­nio</span></div>
+<div class="flex items-start gap-2"><code class="text-amber-400 font-mono text-xs">/browser use</code><span class="text-neutral-400 text-xs">ê¢â¬â ativar navegador</span></div>
+<div class="flex items-start gap-2"><code class="text-amber-400 font-mono text-xs">/skill creator</code><span class="text-neutral-400 text-xs">ê¢â¬â criar skill</span></div>
+<div class="flex items-start gap-2"><code class="text-amber-400 font-mono text-xs">/personality</code><span class="text-neutral-400 text-xs">ê¢â¬â ajustar personalidade</span></div>
 </div>
 </div>
 <div class="rounded-xl bg-emerald-500/5 border border-emerald-500/20 p-4">
-<div class="text-xs font-bold text-emerald-400 mb-2 uppercase tracking-wider">ðŸ“„ agents.md â€” o arquivo de contexto</div>
+<div class="text-xs font-bold text-emerald-400 mb-2 uppercase tracking-wider">ê°Å¸ââ agents.md ê¢â¬â o arquivo de contexto</div>
 <p class="text-xs text-neutral-400 mb-2">Crie com <code class="text-amber-400">codex init</code> ou manualmente. Funciona como onboarding permanente para o agente.</p>
 <pre class="bg-dark-900 rounded-lg p-3 text-xs text-neutral-300 overflow-x-auto font-mono"># agents.md
 ## Sobre o projeto
-- App de gestÃ£o de portfÃ³lio de aÃ§Ãµes
+- App de gestêÂ£o de portfêÂ³lio de aêÂ§êÂµes
 - Stack: Next.js + Convex + Alpha Vantage API
 
-## DecisÃµes jÃ¡ tomadas
+## DecisêÂµes jêÂ¡ tomadas
 - Usar shadcn/ui para componentes
-- Banco de dados: Convex (nÃ£o Supabase)
+- Banco de dados: Convex (nêÂ£o Supabase)
 
-## InstruÃ§Ãµes para o Codex
+## InstruêÂ§êÂµes para o Codex
 - Sempre rodar testes antes de commit
-- NÃ£o fazer deploy sem minha aprovaÃ§Ã£o</pre>
+- NêÂ£o fazer deploy sem minha aprovaêÂ§êÂ£o</pre>
 </div>
 </div>
 </div>
@@ -416,39 +416,39 @@ codex --full-auto "..."  # executa sem pedir confirmaÃ§Ã£o</pre>
 </div>
 </div>
 </section>
-<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
-     NÃVEL 2 â€” INTERMEDIÃRIO
-â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<!-- ê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Â
+     NêÂVEL 2 ê¢â¬â INTERMEDIêÂRIO
+ê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Â -->
 <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 border-t border-dark-700" id="intermediario">
 <div class="flex items-center gap-4 mb-8">
 <div class="lvl-pill bg-blue-500/20 text-blue-400 border border-blue-500/30 text-sm">
-      NÃ­vel 2 â€” IntermediÃ¡rio
+      NêÂ­vel 2 ê¢â¬â IntermediêÂ¡rio
     </div>
 <div class="flex-1 h-px bg-dark-700"></div>
-<span class="text-sm text-neutral-500">3 mÃ³dulos</span>
+<span class="text-sm text-neutral-500">3 mêÂ³dulos</span>
 </div>
-<!-- MÃ³dulo 4: Modos de AprovaÃ§Ã£o -->
+<!-- MêÂ³dulo 4: Modos de AprovaêÂ§êÂ£o -->
 <div class="mb-6 rounded-2xl border border-dark-600 bg-dark-800 overflow-hidden" id="modulo-4">
 <button aria-controls="exp-mod4" aria-expanded="false" class="w-full flex justify-start items-center gap-4 p-5 hover:bg-dark-700 transition text-left" onclick="toggleTopic(this)">
 <span class="w-8 h-8 rounded-full bg-blue-500/20 text-blue-400 border border-blue-500/30 flex items-center justify-center text-sm font-bold flex-shrink-0">4</span>
 <div class="flex-1 min-w-0">
-<h2 class="text-xl font-bold text-neutral-100">Modos de AprovaÃ§Ã£o e Config</h2>
-<p class="text-sm text-neutral-400 mt-0.5">flags Â· --full-auto Â· config.toml Â· sandbox modes</p>
+<h2 class="text-xl font-bold text-neutral-100">Modos de AprovaêÂ§êÂ£o e Config</h2>
+<p class="text-sm text-neutral-400 mt-0.5">flags êÂ· --full-auto êÂ· config.toml êÂ· sandbox modes</p>
 </div>
 <svg class="w-5 h-5 text-neutral-400 flex-shrink-0 transition-transform" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M19 9l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
 </button>
 <div class="topic-explanation px-5 pb-6" id="exp-mod4">
 <div class="border-t border-dark-600 pt-5 space-y-6">
 <div>
-<h3 class="text-base font-semibold text-blue-400 mb-2">ðŸŸ¢ O que Ã©</h3>
-<p class="text-neutral-300 text-sm leading-relaxed">O Codex pede confirmaÃ§Ã£o para cada aÃ§Ã£o por padrÃ£o. As <em>approval policies</em> controlam quando e se ele pede aprovaÃ§Ã£o â€” desde sempre perguntar atÃ© nunca perguntar nada.</p>
+<h3 class="text-base font-semibold text-blue-400 mb-2">ê°Å¸Å¸Â¢ O que êÂ©</h3>
+<p class="text-neutral-300 text-sm leading-relaxed">O Codex pede confirmaêÂ§êÂ£o para cada aêÂ§êÂ£o por padrêÂ£o. As <em>approval policies</em> controlam quando e se ele pede aprovaêÂ§êÂ£o ê¢â¬â desde sempre perguntar atêÂ© nunca perguntar nada.</p>
 </div>
 <div>
-<h3 class="text-base font-semibold text-blue-400 mb-2">ðŸ’¡ Por que aprender</h3>
-<p class="text-neutral-300 text-sm leading-relaxed">Se vocÃª estÃ¡ em um ambiente seguro (container, VM isolada), desativar confirmaÃ§Ãµes elimina atrito e acelera muito o ciclo. Para produÃ§Ã£o ou sistemas crÃ­ticos, mantenha as confirmaÃ§Ãµes.</p>
+<h3 class="text-base font-semibold text-blue-400 mb-2">ê°Å¸âÂ¡ Por que aprender</h3>
+<p class="text-neutral-300 text-sm leading-relaxed">Se vocêÂª estêÂ¡ em um ambiente seguro (container, VM isolada), desativar confirmaêÂ§êÂµes elimina atrito e acelera muito o ciclo. Para produêÂ§êÂ£o ou sistemas crêÂ­ticos, mantenha as confirmaêÂ§êÂµes.</p>
 </div>
 <div>
-<h3 class="text-base font-semibold text-blue-400 mb-3">ðŸ”‘ Flags de aprovaÃ§Ã£o</h3>
+<h3 class="text-base font-semibold text-blue-400 mb-3">ê°Å¸ââ Flags de aprovaêÂ§êÂ£o</h3>
 <div class="overflow-x-auto rounded-xl border border-dark-600 mb-4">
 <table class="w-full text-sm">
 <thead class="bg-dark-700">
@@ -466,31 +466,31 @@ codex --full-auto "..."  # executa sem pedir confirmaÃ§Ã£o</pre>
 </tr>
 <tr class="hover:bg-dark-700/50">
 <td class="px-4 py-3 font-mono text-xs text-amber-400">-a never</td>
-<td class="px-4 py-3 text-neutral-300 text-xs">Nunca pede aprovaÃ§Ã£o</td>
-<td class="px-4 py-3"><span class="text-amber-400 text-xs">MÃ©dio</span></td>
+<td class="px-4 py-3 text-neutral-300 text-xs">Nunca pede aprovaêÂ§êÂ£o</td>
+<td class="px-4 py-3"><span class="text-amber-400 text-xs">MêÂ©dio</span></td>
 </tr>
 <tr class="hover:bg-dark-700/50">
 <td class="px-4 py-3 font-mono text-xs text-amber-400">--full-auto</td>
 <td class="px-4 py-3 text-neutral-300 text-xs">Atalho: on-request + sandbox write</td>
-<td class="px-4 py-3"><span class="text-amber-400 text-xs">MÃ©dio</span></td>
+<td class="px-4 py-3"><span class="text-amber-400 text-xs">MêÂ©dio</span></td>
 </tr>
 <tr class="hover:bg-dark-700/50">
 <td class="px-4 py-3 font-mono text-xs text-red-400">--dangerously-bypass-approvals-and-sandbox</td>
-<td class="px-4 py-3 text-neutral-300 text-xs">Zero confirmaÃ§Ãµes, zero sandbox</td>
-<td class="px-4 py-3"><span class="text-red-400 text-xs">Alto âš ï¸</span></td>
+<td class="px-4 py-3 text-neutral-300 text-xs">Zero confirmaêÂ§êÂµes, zero sandbox</td>
+<td class="px-4 py-3"><span class="text-red-400 text-xs">Alto ê¢Å¡Â ê¯Â¸Â</span></td>
 </tr>
 </tbody>
 </table>
 </div>
 <div class="rounded-xl bg-dark-700/40 border border-dark-600 p-4">
-<div class="text-xs font-bold text-neutral-400 mb-2 uppercase tracking-wider">config.toml â€” persistir preferÃªncias</div>
+<div class="text-xs font-bold text-neutral-400 mb-2 uppercase tracking-wider">config.toml ê¢â¬â persistir preferêÂªncias</div>
 <pre class="bg-dark-900 rounded-lg p-3 text-xs text-amber-300 overflow-x-auto font-mono"># ~/.codex/config.toml
 
-# ConfiguraÃ§Ã£o equilibrada (recomendada em containers)
+# ConfiguraêÂ§êÂ£o equilibrada (recomendada em containers)
 approval_policy = "never"
 sandbox_mode = "workspace-write"
 
-# ConfiguraÃ§Ã£o mais agressiva (sÃ³ em ambientes isolados)
+# ConfiguraêÂ§êÂ£o mais agressiva (sêÂ³ em ambientes isolados)
 # approval_policy = "never"
 # sandbox_mode = "danger-full-access"</pre>
 </div>
@@ -498,28 +498,28 @@ sandbox_mode = "workspace-write"
 </div>
 </div>
 </div>
-<!-- MÃ³dulo 5: Skills -->
+<!-- MêÂ³dulo 5: Skills -->
 <div class="mb-6 rounded-2xl border border-dark-600 bg-dark-800 overflow-hidden" id="modulo-5">
 <button aria-controls="exp-mod5" aria-expanded="false" class="w-full flex justify-start items-center gap-4 p-5 hover:bg-dark-700 transition text-left" onclick="toggleTopic(this)">
 <span class="w-8 h-8 rounded-full bg-blue-500/20 text-blue-400 border border-blue-500/30 flex items-center justify-center text-sm font-bold flex-shrink-0">5</span>
 <div class="flex-1 min-w-0">
-<h2 class="text-xl font-bold text-neutral-100">Skills â€” Receitas ReutilizÃ¡veis</h2>
-<p class="text-sm text-neutral-400 mt-0.5">SKILL.md Â· .agents/skills/ Â· $invoke Â· exemplos prÃ¡ticos</p>
+<h2 class="text-xl font-bold text-neutral-100">Skills ê¢â¬â Receitas ReutilizêÂ¡veis</h2>
+<p class="text-sm text-neutral-400 mt-0.5">SKILL.md êÂ· .agents/skills/ êÂ· $invoke êÂ· exemplos prêÂ¡ticos</p>
 </div>
 <svg class="w-5 h-5 text-neutral-400 flex-shrink-0 transition-transform" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M19 9l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
 </button>
 <div class="topic-explanation px-5 pb-6" id="exp-mod5">
 <div class="border-t border-dark-600 pt-5 space-y-6">
 <div>
-<h3 class="text-base font-semibold text-blue-400 mb-2">ðŸŸ¢ O que Ã©</h3>
-<p class="text-neutral-300 text-sm leading-relaxed">Skills sÃ£o <em>instruÃ§Ãµes reutilizÃ¡veis</em> para tarefas recorrentes. VocÃª cria uma vez e o Codex as invoca automaticamente quando a tarefa combina com a descriÃ§Ã£o, ou vocÃª chama explicitamente com <code class="bg-dark-700 px-1.5 py-0.5 rounded text-amber-400 text-xs font-mono">$nome-da-skill</code>.</p>
+<h3 class="text-base font-semibold text-blue-400 mb-2">ê°Å¸Å¸Â¢ O que êÂ©</h3>
+<p class="text-neutral-300 text-sm leading-relaxed">Skills sêÂ£o <em>instruêÂ§êÂµes reutilizêÂ¡veis</em> para tarefas recorrentes. VocêÂª cria uma vez e o Codex as invoca automaticamente quando a tarefa combina com a descriêÂ§êÂ£o, ou vocêÂª chama explicitamente com <code class="bg-dark-700 px-1.5 py-0.5 rounded text-amber-400 text-xs font-mono">$nome-da-skill</code>.</p>
 </div>
 <div>
-<h3 class="text-base font-semibold text-blue-400 mb-2">ðŸ’¡ Por que aprender</h3>
-<p class="text-neutral-300 text-sm leading-relaxed">Skills eliminam repetiÃ§Ã£o. Uma skill de "revisÃ£o de PR" pode rodar 3 subagentes em paralelo (seguranÃ§a, testes, arquitetura) sem vocÃª reescrever o prompt toda vez.</p>
+<h3 class="text-base font-semibold text-blue-400 mb-2">ê°Å¸âÂ¡ Por que aprender</h3>
+<p class="text-neutral-300 text-sm leading-relaxed">Skills eliminam repetiêÂ§êÂ£o. Uma skill de "revisêÂ£o de PR" pode rodar 3 subagentes em paralelo (seguranêÂ§a, testes, arquitetura) sem vocêÂª reescrever o prompt toda vez.</p>
 </div>
 <div>
-<h3 class="text-base font-semibold text-blue-400 mb-3">ðŸ”‘ Estrutura de uma skill</h3>
+<h3 class="text-base font-semibold text-blue-400 mb-3">ê°Å¸ââ Estrutura de uma skill</h3>
 <div class="space-y-3">
 <div class="rounded-xl bg-dark-700/40 border border-dark-600 p-4">
 <div class="text-xs font-bold text-neutral-400 mb-2 uppercase tracking-wider">Onde salvar</div>
@@ -527,88 +527,88 @@ sandbox_mode = "workspace-write"
   .agents/
     skills/
       pr-review-agent/
-        SKILL.md          â† obrigatÃ³rio
-        scripts/          â† opcional
-        references/       â† opcional</pre>
+        SKILL.md          ê¢â Â obrigatêÂ³rio
+        scripts/          ê¢â Â opcional
+        references/       ê¢â Â opcional</pre>
 </div>
 <div class="rounded-xl bg-dark-700/40 border border-dark-600 p-4">
-<div class="text-xs font-bold text-neutral-400 mb-2 uppercase tracking-wider">SKILL.md mÃ­nima</div>
+<div class="text-xs font-bold text-neutral-400 mb-2 uppercase tracking-wider">SKILL.md mêÂ­nima</div>
 <pre class="bg-dark-900 rounded-lg p-3 text-xs text-neutral-300 overflow-x-auto font-mono">---
 name: pr-review-agent
-description: Use esta skill quando o usuÃ¡rio pedir revisÃ£o de pull
-  request, branch, diff ou cÃ³digo alterado. Revise seguranÃ§a,
+description: Use esta skill quando o usuêÂ¡rio pedir revisêÂ£o de pull
+  request, branch, diff ou cêÂ³digo alterado. Revise seguranêÂ§a,
   testes, arquitetura e riscos.
 ---
 
 Ao revisar um PR:
 1. Leia o diff completo
 2. Identifique arquivos alterados
-3. Procure riscos de seguranÃ§a
+3. Procure riscos de seguranêÂ§a
 4. Verifique cobertura de testes
-5. Avalie arquitetura e manutenÃ§Ã£o
+5. Avalie arquitetura e manutenêÂ§êÂ£o
 6. Classifique achados por severidade
-7. Sugira aÃ§Ãµes concretas
+7. Sugira aêÂ§êÂµes concretas
 8. Finalize com checklist</pre>
 </div>
 <div class="rounded-xl bg-blue-500/5 border border-blue-500/20 p-4">
 <div class="text-xs font-bold text-blue-400 mb-2 uppercase tracking-wider">Como invocar</div>
-<pre class="bg-dark-900 rounded-lg p-3 text-xs text-blue-300 overflow-x-auto font-mono"># InvocaÃ§Ã£o explÃ­cita
+<pre class="bg-dark-900 rounded-lg p-3 text-xs text-blue-300 overflow-x-auto font-mono"># InvocaêÂ§êÂ£o explêÂ­cita
 $pr-review-agent
 
-# InvocaÃ§Ã£o natural (Codex detecta automaticamente)
-"Revise o PR #42 e encontre problemas de seguranÃ§a"
+# InvocaêÂ§êÂ£o natural (Codex detecta automaticamente)
+"Revise o PR #42 e encontre problemas de seguranêÂ§a"
 
 # Combinando com subagentes
 "Use a skill $pr-review-agent com 3 subagentes em paralelo:
-seguranÃ§a, testes, arquitetura"</pre>
+seguranêÂ§a, testes, arquitetura"</pre>
 </div>
 </div>
 </div>
 </div>
 </div>
 </div>
-<!-- MÃ³dulo 6: Tipos de Agente -->
+<!-- MêÂ³dulo 6: Tipos de Agente -->
 <div class="mb-6 rounded-2xl border border-dark-600 bg-dark-800 overflow-hidden" id="modulo-6">
 <button aria-controls="exp-mod6" aria-expanded="false" class="w-full flex justify-start items-center gap-4 p-5 hover:bg-dark-700 transition text-left" onclick="toggleTopic(this)">
 <span class="w-8 h-8 rounded-full bg-blue-500/20 text-blue-400 border border-blue-500/30 flex items-center justify-center text-sm font-bold flex-shrink-0">6</span>
 <div class="flex-1 min-w-0">
 <h2 class="text-xl font-bold text-neutral-100">Threads e Tipos de Agente</h2>
-<p class="text-sm text-neutral-400 mt-0.5">agente principal Â· threads Â· workers Â· task agents Â· background</p>
+<p class="text-sm text-neutral-400 mt-0.5">agente principal êÂ· threads êÂ· workers êÂ· task agents êÂ· background</p>
 </div>
 <svg class="w-5 h-5 text-neutral-400 flex-shrink-0 transition-transform" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M19 9l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
 </button>
 <div class="topic-explanation px-5 pb-6" id="exp-mod6">
 <div class="border-t border-dark-600 pt-5 space-y-6">
 <div>
-<h3 class="text-base font-semibold text-blue-400 mb-2">ðŸŸ¢ O que Ã©</h3>
-<p class="text-neutral-300 text-sm leading-relaxed">O Codex tem vÃ¡rios "nomes" para agentes, mas na prÃ¡tica vocÃª os cria de 3 formas: thread/tarefa normal, subagentes configurados e automaÃ§Ãµes agendadas.</p>
+<h3 class="text-base font-semibold text-blue-400 mb-2">ê°Å¸Å¸Â¢ O que êÂ©</h3>
+<p class="text-neutral-300 text-sm leading-relaxed">O Codex tem vêÂ¡rios "nomes" para agentes, mas na prêÂ¡tica vocêÂª os cria de 3 formas: thread/tarefa normal, subagentes configurados e automaêÂ§êÂµes agendadas.</p>
 </div>
 <div>
-<h3 class="text-base font-semibold text-blue-400 mb-2">ðŸ’¡ Por que aprender</h3>
-<p class="text-neutral-300 text-sm leading-relaxed">Entender a hierarquia evita confusÃ£o com a terminologia. <strong class="text-neutral-100">Comece com threads + skills + automaÃ§Ãµes</strong>. Subagentes e workers vÃªm depois.</p>
+<h3 class="text-base font-semibold text-blue-400 mb-2">ê°Å¸âÂ¡ Por que aprender</h3>
+<p class="text-neutral-300 text-sm leading-relaxed">Entender a hierarquia evita confusêÂ£o com a terminologia. <strong class="text-neutral-100">Comece com threads + skills + automaêÂ§êÂµes</strong>. Subagentes e workers vêÂªm depois.</p>
 </div>
 <div>
-<h3 class="text-base font-semibold text-blue-400 mb-3">ðŸ”‘ Tabela dos 10 tipos</h3>
+<h3 class="text-base font-semibold text-blue-400 mb-3">ê°Å¸ââ Tabela dos 10 tipos</h3>
 <div class="overflow-x-auto rounded-xl border border-dark-600">
 <table class="w-full text-sm">
 <thead class="bg-dark-700">
 <tr>
 <th class="text-left px-4 py-3 text-neutral-300 font-semibold">Nome</th>
-<th class="text-left px-4 py-3 text-neutral-300 font-semibold">O que Ã©</th>
+<th class="text-left px-4 py-3 text-neutral-300 font-semibold">O que êÂ©</th>
 <th class="text-left px-4 py-3 text-neutral-300 font-semibold">Como usar</th>
 </tr>
 </thead>
 <tbody class="divide-y divide-dark-600 text-xs">
 <tr class="hover:bg-dark-700/50"><td class="px-4 py-2.5 text-amber-400 font-mono">Agente principal</td><td class="px-4 py-2.5 text-neutral-300">Codex coordenando a tarefa</td><td class="px-4 py-2.5 text-neutral-400">Chat/thread normal</td></tr>
 <tr class="hover:bg-dark-700/50"><td class="px-4 py-2.5 text-amber-400 font-mono">Agent thread</td><td class="px-4 py-2.5 text-neutral-300">Conversa/tarefa separada</td><td class="px-4 py-2.5 text-neutral-400">Nova thread no projeto</td></tr>
-<tr class="hover:bg-dark-700/50"><td class="px-4 py-2.5 text-amber-400 font-mono">Worker agent</td><td class="px-4 py-2.5 text-neutral-300">Trabalhador para parte do trabalho</td><td class="px-4 py-2.5 text-neutral-400">"Divida em workersâ€¦"</td></tr>
-<tr class="hover:bg-dark-700/50"><td class="px-4 py-2.5 text-amber-400 font-mono">Task agent</td><td class="px-4 py-2.5 text-neutral-300">Agente com tarefa especÃ­fica</td><td class="px-4 py-2.5 text-neutral-400">"Crie um task agent paraâ€¦"</td></tr>
-<tr class="hover:bg-dark-700/50"><td class="px-4 py-2.5 text-sky-400 font-mono">Subagente</td><td class="px-4 py-2.5 text-neutral-300">Agente especializado em paralelo</td><td class="px-4 py-2.5 text-neutral-400">"Use subagentesâ€¦"</td></tr>
+<tr class="hover:bg-dark-700/50"><td class="px-4 py-2.5 text-amber-400 font-mono">Worker agent</td><td class="px-4 py-2.5 text-neutral-300">Trabalhador para parte do trabalho</td><td class="px-4 py-2.5 text-neutral-400">"Divida em workersê¢â¬Â¦"</td></tr>
+<tr class="hover:bg-dark-700/50"><td class="px-4 py-2.5 text-amber-400 font-mono">Task agent</td><td class="px-4 py-2.5 text-neutral-300">Agente com tarefa especêÂ­fica</td><td class="px-4 py-2.5 text-neutral-400">"Crie um task agent paraê¢â¬Â¦"</td></tr>
+<tr class="hover:bg-dark-700/50"><td class="px-4 py-2.5 text-sky-400 font-mono">Subagente</td><td class="px-4 py-2.5 text-neutral-300">Agente especializado em paralelo</td><td class="px-4 py-2.5 text-neutral-400">"Use subagentesê¢â¬Â¦"</td></tr>
 <tr class="hover:bg-dark-700/50"><td class="px-4 py-2.5 text-sky-400 font-mono">Background agent</td><td class="px-4 py-2.5 text-neutral-300">Agente em segundo plano</td><td class="px-4 py-2.5 text-neutral-400">Thread/tarefa em background</td></tr>
-<tr class="hover:bg-dark-700/50"><td class="px-4 py-2.5 text-sky-400 font-mono">Agente paralelo</td><td class="px-4 py-2.5 text-neutral-300">VÃ¡rias tarefas simultÃ¢neas</td><td class="px-4 py-2.5 text-neutral-400">Threads, subagentes ou worktrees</td></tr>
-<tr class="hover:bg-dark-700/50"><td class="px-4 py-2.5 text-purple-400 font-mono">AutomaÃ§Ã£o</td><td class="px-4 py-2.5 text-neutral-300">Tarefa agendada</td><td class="px-4 py-2.5 text-neutral-400">Aba Automations</td></tr>
-<tr class="hover:bg-dark-700/50"><td class="px-4 py-2.5 text-purple-400 font-mono">Skill</td><td class="px-4 py-2.5 text-neutral-300">Receita reutilizÃ¡vel</td><td class="px-4 py-2.5 text-neutral-400">$nome-da-skill ou linguagem natural</td></tr>
-<tr class="hover:bg-dark-700/50"><td class="px-4 py-2.5 text-purple-400 font-mono">AGENTS.md</td><td class="px-4 py-2.5 text-neutral-300">InstruÃ§Ãµes permanentes</td><td class="px-4 py-2.5 text-neutral-400">Arquivo no projeto</td></tr>
+<tr class="hover:bg-dark-700/50"><td class="px-4 py-2.5 text-sky-400 font-mono">Agente paralelo</td><td class="px-4 py-2.5 text-neutral-300">VêÂ¡rias tarefas simultêÂ¢neas</td><td class="px-4 py-2.5 text-neutral-400">Threads, subagentes ou worktrees</td></tr>
+<tr class="hover:bg-dark-700/50"><td class="px-4 py-2.5 text-purple-400 font-mono">AutomaêÂ§êÂ£o</td><td class="px-4 py-2.5 text-neutral-300">Tarefa agendada</td><td class="px-4 py-2.5 text-neutral-400">Aba Automations</td></tr>
+<tr class="hover:bg-dark-700/50"><td class="px-4 py-2.5 text-purple-400 font-mono">Skill</td><td class="px-4 py-2.5 text-neutral-300">Receita reutilizêÂ¡vel</td><td class="px-4 py-2.5 text-neutral-400">$nome-da-skill ou linguagem natural</td></tr>
+<tr class="hover:bg-dark-700/50"><td class="px-4 py-2.5 text-purple-400 font-mono">AGENTS.md</td><td class="px-4 py-2.5 text-neutral-300">InstruêÂ§êÂµes permanentes</td><td class="px-4 py-2.5 text-neutral-400">Arquivo no projeto</td></tr>
 </tbody>
 </table>
 </div>
@@ -617,54 +617,54 @@ seguranÃ§a, testes, arquitetura"</pre>
 </div>
 </div>
 </section>
-<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
-     NÃVEL 3 â€” AVANÃ‡ADO
-â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<!-- ê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Â
+     NêÂVEL 3 ê¢â¬â AVANêâ¡ADO
+ê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Â -->
 <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 border-t border-dark-700" id="avancado">
 <div class="flex items-center gap-4 mb-8">
 <div class="lvl-pill bg-purple-500/20 text-purple-400 border border-purple-500/30 text-sm">
-      NÃ­vel 3 â€” AvanÃ§ado
+      NêÂ­vel 3 ê¢â¬â AvanêÂ§ado
     </div>
 <div class="flex-1 h-px bg-dark-700"></div>
-<span class="text-sm text-neutral-500">4 mÃ³dulos</span>
+<span class="text-sm text-neutral-500">4 mêÂ³dulos</span>
 </div>
-<!-- MÃ³dulo 7: Subagentes em Paralelo -->
+<!-- MêÂ³dulo 7: Subagentes em Paralelo -->
 <div class="mb-6 rounded-2xl border border-dark-600 bg-dark-800 overflow-hidden" id="modulo-7">
 <button aria-controls="exp-mod7" aria-expanded="false" class="w-full flex justify-start items-center gap-4 p-5 hover:bg-dark-700 transition text-left" onclick="toggleTopic(this)">
 <span class="w-8 h-8 rounded-full bg-purple-500/20 text-purple-400 border border-purple-500/30 flex items-center justify-center text-sm font-bold flex-shrink-0">7</span>
 <div class="flex-1 min-w-0">
 <h2 class="text-xl font-bold text-neutral-100">Subagentes em Paralelo</h2>
-<p class="text-sm text-neutral-400 mt-0.5">fÃ³rmula de prompt Â· combinar com skills Â· consolidar resultados</p>
+<p class="text-sm text-neutral-400 mt-0.5">fêÂ³rmula de prompt êÂ· combinar com skills êÂ· consolidar resultados</p>
 </div>
 <svg class="w-5 h-5 text-neutral-400 flex-shrink-0 transition-transform" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M19 9l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
 </button>
 <div class="topic-explanation px-5 pb-6" id="exp-mod7">
 <div class="border-t border-dark-600 pt-5 space-y-6">
 <div>
-<h3 class="text-base font-semibold text-purple-400 mb-2">ðŸŸ¢ O que Ã©</h3>
-<p class="text-neutral-300 text-sm leading-relaxed">Subagentes sÃ£o agentes especializados disparados <strong>em paralelo</strong>. O Codex <em>nÃ£o os cria automaticamente</em> â€” vocÃª precisa pedir explicitamente no prompt com "use subagentes em paralelo".</p>
+<h3 class="text-base font-semibold text-purple-400 mb-2">ê°Å¸Å¸Â¢ O que êÂ©</h3>
+<p class="text-neutral-300 text-sm leading-relaxed">Subagentes sêÂ£o agentes especializados disparados <strong>em paralelo</strong>. O Codex <em>nêÂ£o os cria automaticamente</em> ê¢â¬â vocêÂª precisa pedir explicitamente no prompt com "use subagentes em paralelo".</p>
 </div>
 <div>
-<h3 class="text-base font-semibold text-purple-400 mb-2">ðŸ’¡ Por que aprender</h3>
-<p class="text-neutral-300 text-sm leading-relaxed">Tarefas complexas como auditoria de codebase, planejamento de features e refactoring podem ser divididas e executadas em paralelo â€” reduzindo o tempo total drasticamente.</p>
+<h3 class="text-base font-semibold text-purple-400 mb-2">ê°Å¸âÂ¡ Por que aprender</h3>
+<p class="text-neutral-300 text-sm leading-relaxed">Tarefas complexas como auditoria de codebase, planejamento de features e refactoring podem ser divididas e executadas em paralelo ê¢â¬â reduzindo o tempo total drasticamente.</p>
 </div>
 <div>
-<h3 class="text-base font-semibold text-purple-400 mb-3">ðŸ”‘ FÃ³rmula de prompt para subagentes</h3>
+<h3 class="text-base font-semibold text-purple-400 mb-3">ê°Å¸ââ FêÂ³rmula de prompt para subagentes</h3>
 <div class="rounded-xl bg-purple-500/5 border border-purple-500/20 p-4">
 <div class="text-xs font-bold text-purple-400 mb-2 uppercase tracking-wider">Template de prompt (copie e adapte)</div>
 <pre class="bg-dark-900 rounded-lg p-3 text-xs text-neutral-300 overflow-x-auto font-mono">Use subagentes em paralelo para [objetivo].
 
 Divida o trabalho assim:
-1. Subagente A: [papel especÃ­fico]
-2. Subagente B: [papel especÃ­fico]
-3. Subagente C: [papel especÃ­fico]
+1. Subagente A: [papel especêÂ­fico]
+2. Subagente B: [papel especêÂ­fico]
+3. Subagente C: [papel especêÂ­fico]
 
 Regras:
 - Cada subagente trabalha de forma independente
-- NÃ£o edite arquivos ainda, apenas analise e planeje
+- NêÂ£o edite arquivos ainda, apenas analise e planeje
 - Espere todos terminarem
 - Consolide os resultados
-- Remova duplicaÃ§Ãµes
+- Remova duplicaêÂ§êÂµes
 - Priorize por impacto
 
 Formato final:
@@ -672,62 +672,62 @@ Formato final:
 2. Achados por agente
 3. Plano consolidado
 4. Riscos
-5. PrÃ³ximas aÃ§Ãµes</pre>
+5. PrêÂ³ximas aêÂ§êÂµes</pre>
 </div>
 <div class="mt-4 rounded-xl bg-dark-700/40 border border-dark-600 p-4">
 <div class="text-xs font-bold text-neutral-400 mb-2 uppercase tracking-wider">Exemplo real: combinando subagentes + skill</div>
 <pre class="bg-dark-900 rounded-lg p-3 text-xs text-sky-300 overflow-x-auto font-mono">Use a skill $pr-review-agent com subagentes em paralelo.
 
 Crie:
-- 1 subagente foco seguranÃ§a
+- 1 subagente foco seguranêÂ§a
 - 1 subagente foco testes
 - 1 subagente foco arquitetura
 - 1 subagente foco performance
 
 Cada um aplica o processo da skill para seu foco.
-Depois consolide sem duplicaÃ§Ãµes.</pre>
+Depois consolide sem duplicaêÂ§êÂµes.</pre>
 </div>
 </div>
 </div>
 </div>
 </div>
-<!-- MÃ³dulo 8: Worktrees e Git -->
+<!-- MêÂ³dulo 8: Worktrees e Git -->
 <div class="mb-6 rounded-2xl border border-dark-600 bg-dark-800 overflow-hidden" id="modulo-8">
 <button aria-controls="exp-mod8" aria-expanded="false" class="w-full flex justify-start items-center gap-4 p-5 hover:bg-dark-700 transition text-left" onclick="toggleTopic(this)">
 <span class="w-8 h-8 rounded-full bg-purple-500/20 text-purple-400 border border-purple-500/30 flex items-center justify-center text-sm font-bold flex-shrink-0">8</span>
 <div class="flex-1 min-w-0">
 <h2 class="text-xl font-bold text-neutral-100">Worktrees e GitHub Actions</h2>
-<p class="text-sm text-neutral-400 mt-0.5">paralelo sem conflito Â· PRs automÃ¡ticos Â· CI/CD com Codex</p>
+<p class="text-sm text-neutral-400 mt-0.5">paralelo sem conflito êÂ· PRs automêÂ¡ticos êÂ· CI/CD com Codex</p>
 </div>
 <svg class="w-5 h-5 text-neutral-400 flex-shrink-0 transition-transform" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M19 9l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
 </button>
 <div class="topic-explanation px-5 pb-6" id="exp-mod8">
 <div class="border-t border-dark-600 pt-5 space-y-6">
 <div>
-<h3 class="text-base font-semibold text-purple-400 mb-2">ðŸŸ¢ O que Ã©</h3>
-<p class="text-neutral-300 text-sm leading-relaxed">Worktrees permitem que mÃºltiplos agentes trabalhem em paralelo <strong>sem misturar alteraÃ§Ãµes</strong> no mesmo branch ou diretÃ³rio. A OpenAI destaca worktrees como parte central do fluxo multiagente do Codex.</p>
+<h3 class="text-base font-semibold text-purple-400 mb-2">ê°Å¸Å¸Â¢ O que êÂ©</h3>
+<p class="text-neutral-300 text-sm leading-relaxed">Worktrees permitem que mêÂºltiplos agentes trabalhem em paralelo <strong>sem misturar alteraêÂ§êÂµes</strong> no mesmo branch ou diretêÂ³rio. A OpenAI destaca worktrees como parte central do fluxo multiagente do Codex.</p>
 </div>
 <div>
-<h3 class="text-base font-semibold text-purple-400 mb-2">ðŸ’¡ Por que aprender</h3>
-<p class="text-neutral-300 text-sm leading-relaxed">Sem worktrees, dois agentes editando o mesmo arquivo criam conflitos. Com worktrees, cada agente trabalha em seu prÃ³prio diretÃ³rio + branch e vocÃª faz merge depois.</p>
+<h3 class="text-base font-semibold text-purple-400 mb-2">ê°Å¸âÂ¡ Por que aprender</h3>
+<p class="text-neutral-300 text-sm leading-relaxed">Sem worktrees, dois agentes editando o mesmo arquivo criam conflitos. Com worktrees, cada agente trabalha em seu prêÂ³prio diretêÂ³rio + branch e vocêÂª faz merge depois.</p>
 </div>
 <div>
-<h3 class="text-base font-semibold text-purple-400 mb-3">ðŸ”‘ Capacidades Git/GitHub do Codex</h3>
+<h3 class="text-base font-semibold text-purple-400 mb-3">ê°Å¸ââ Capacidades Git/GitHub do Codex</h3>
 <div class="grid sm:grid-cols-2 gap-3">
 <div class="rounded-xl bg-dark-700/40 border border-dark-600 p-3">
-<div class="text-xs font-bold text-purple-400 mb-2">ðŸŒ¿ Worktrees</div>
-<p class="text-xs text-neutral-400">Agentes em paralelo, sem conflito, cada um em branch prÃ³prio</p>
+<div class="text-xs font-bold text-purple-400 mb-2">ê°Å¸ÅÂ¿ Worktrees</div>
+<p class="text-xs text-neutral-400">Agentes em paralelo, sem conflito, cada um em branch prêÂ³prio</p>
 </div>
 <div class="rounded-xl bg-dark-700/40 border border-dark-600 p-3">
-<div class="text-xs font-bold text-purple-400 mb-2">ðŸ“‹ PRs automÃ¡ticos</div>
-<p class="text-xs text-neutral-400">Codex cria branch, faz commit, push e PR com resumo das mudanÃ§as</p>
+<div class="text-xs font-bold text-purple-400 mb-2">ê°Å¸ââ¹ PRs automêÂ¡ticos</div>
+<p class="text-xs text-neutral-400">Codex cria branch, faz commit, push e PR com resumo das mudanêÂ§as</p>
 </div>
 <div class="rounded-xl bg-dark-700/40 border border-dark-600 p-3">
-<div class="text-xs font-bold text-purple-400 mb-2">âš¡ GitHub Actions</div>
-<p class="text-xs text-neutral-400">Codex pode rodar como CI, aplicar patches e postar revisÃµes</p>
+<div class="text-xs font-bold text-purple-400 mb-2">ê¢Å¡Â¡ GitHub Actions</div>
+<p class="text-xs text-neutral-400">Codex pode rodar como CI, aplicar patches e postar revisêÂµes</p>
 </div>
 <div class="rounded-xl bg-dark-700/40 border border-dark-600 p-3">
-<div class="text-xs font-bold text-purple-400 mb-2">ðŸ“± Celular</div>
+<div class="text-xs font-bold text-purple-400 mb-2">ê°Å¸âÂ± Celular</div>
 <p class="text-xs text-neutral-400">Codex na nuvem permite delegar tarefas e receber PRs via app ChatGPT</p>
 </div>
 </div>
@@ -735,101 +735,101 @@ Depois consolide sem duplicaÃ§Ãµes.</pre>
 </div>
 </div>
 </div>
-<!-- MÃ³dulo 9: AutomaÃ§Ãµes -->
+<!-- MêÂ³dulo 9: AutomaêÂ§êÂµes -->
 <div class="mb-6 rounded-2xl border border-dark-600 bg-dark-800 overflow-hidden" id="modulo-9">
 <button aria-controls="exp-mod9" aria-expanded="false" class="w-full flex justify-start items-center gap-4 p-5 hover:bg-dark-700 transition text-left" onclick="toggleTopic(this)">
 <span class="w-8 h-8 rounded-full bg-purple-500/20 text-purple-400 border border-purple-500/30 flex items-center justify-center text-sm font-bold flex-shrink-0">9</span>
 <div class="flex-1 min-w-0">
-<h2 class="text-xl font-bold text-neutral-100">AutomaÃ§Ãµes e CI/CD</h2>
-<p class="text-sm text-neutral-400 mt-0.5">agendamento Â· revisÃ£o semanal Â· rotinas automÃ¡ticas</p>
+<h2 class="text-xl font-bold text-neutral-100">AutomaêÂ§êÂµes e CI/CD</h2>
+<p class="text-sm text-neutral-400 mt-0.5">agendamento êÂ· revisêÂ£o semanal êÂ· rotinas automêÂ¡ticas</p>
 </div>
 <svg class="w-5 h-5 text-neutral-400 flex-shrink-0 transition-transform" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M19 9l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
 </button>
 <div class="topic-explanation px-5 pb-6" id="exp-mod9">
 <div class="border-t border-dark-600 pt-5 space-y-6">
 <div>
-<h3 class="text-base font-semibold text-purple-400 mb-2">ðŸŸ¢ O que Ã©</h3>
-<p class="text-neutral-300 text-sm leading-relaxed">AutomaÃ§Ãµes permitem configurar rotinas que o Codex executa em horÃ¡rio/frequÃªncia definida â€” sem vocÃª estar presente. DisponÃ­vel na aba <em>Automations</em> do Codex App (Windows).</p>
+<h3 class="text-base font-semibold text-purple-400 mb-2">ê°Å¸Å¸Â¢ O que êÂ©</h3>
+<p class="text-neutral-300 text-sm leading-relaxed">AutomaêÂ§êÂµes permitem configurar rotinas que o Codex executa em horêÂ¡rio/frequêÂªncia definida ê¢â¬â sem vocêÂª estar presente. DisponêÂ­vel na aba <em>Automations</em> do Codex App (Windows).</p>
 </div>
 <div>
-<h3 class="text-base font-semibold text-purple-400 mb-2">ðŸ’¡ Por que aprender</h3>
-<p class="text-neutral-300 text-sm leading-relaxed">AutomaÃ§Ãµes transformam o Codex em um membro da equipe que trabalha enquanto vocÃª dorme â€” revisando cÃ³digo, rodando testes, gerando relatÃ³rios e criando commits.</p>
+<h3 class="text-base font-semibold text-purple-400 mb-2">ê°Å¸âÂ¡ Por que aprender</h3>
+<p class="text-neutral-300 text-sm leading-relaxed">AutomaêÂ§êÂµes transformam o Codex em um membro da equipe que trabalha enquanto vocêÂª dorme ê¢â¬â revisando cêÂ³digo, rodando testes, gerando relatêÂ³rios e criando commits.</p>
 </div>
 <div>
-<h3 class="text-base font-semibold text-purple-400 mb-3">ðŸ”‘ Exemplo: revisÃ£o semanal automÃ¡tica</h3>
+<h3 class="text-base font-semibold text-purple-400 mb-3">ê°Å¸ââ Exemplo: revisêÂ£o semanal automêÂ¡tica</h3>
 <div class="rounded-xl bg-purple-500/5 border border-purple-500/20 p-4">
-<div class="text-xs font-bold text-purple-400 mb-2 uppercase tracking-wider">Prompt de automaÃ§Ã£o (toda segunda-feira Ã s 9h)</div>
-<pre class="bg-dark-900 rounded-lg p-3 text-xs text-neutral-300 overflow-x-auto font-mono">Toda segunda-feira Ã s 9h:
+<div class="text-xs font-bold text-purple-400 mb-2 uppercase tracking-wider">Prompt de automaêÂ§êÂ£o (toda segunda-feira êÂ s 9h)</div>
+<pre class="bg-dark-900 rounded-lg p-3 text-xs text-neutral-300 overflow-x-auto font-mono">Toda segunda-feira êÂ s 9h:
 
-1. Atualizar dependÃªncias se for seguro
+1. Atualizar dependêÂªncias se for seguro
 2. Rodar testes
 3. Rodar build
 4. Revisar erros recentes
-5. Gerar relatÃ³rio em reports/weekly-review.md
-6. Se houver mudanÃ§as, criar commit com mensagem clara
+5. Gerar relatêÂ³rio em reports/weekly-review.md
+6. Se houver mudanêÂ§as, criar commit com mensagem clara
 
-Use uma nova thread a cada execuÃ§Ã£o.
-Use raciocÃ­nio mÃ©dio.
-NÃ£o faÃ§a deploy sem minha aprovaÃ§Ã£o.</pre>
+Use uma nova thread a cada execuêÂ§êÂ£o.
+Use raciocêÂ­nio mêÂ©dio.
+NêÂ£o faêÂ§a deploy sem minha aprovaêÂ§êÂ£o.</pre>
 </div>
 </div>
 </div>
 </div>
 </div>
-<!-- MÃ³dulo 10: Projeto Completo -->
+<!-- MêÂ³dulo 10: Projeto Completo -->
 <div class="mb-6 rounded-2xl border border-dark-600 bg-dark-800 overflow-hidden" id="modulo-10">
 <button aria-controls="exp-mod10" aria-expanded="false" class="w-full flex justify-start items-center gap-4 p-5 hover:bg-dark-700 transition text-left" onclick="toggleTopic(this)">
 <span class="w-8 h-8 rounded-full bg-purple-500/20 text-purple-400 border border-purple-500/30 flex items-center justify-center text-sm font-bold flex-shrink-0">10</span>
 <div class="flex-1 min-w-0">
-<h2 class="text-xl font-bold text-neutral-100">Projeto Completo â€” App Real com Codex</h2>
-<p class="text-sm text-neutral-400 mt-0.5">app de investimentos Â· multitasking Â· reverse prompting Â· deploy</p>
+<h2 class="text-xl font-bold text-neutral-100">Projeto Completo ê¢â¬â App Real com Codex</h2>
+<p class="text-sm text-neutral-400 mt-0.5">app de investimentos êÂ· multitasking êÂ· reverse prompting êÂ· deploy</p>
 </div>
 <svg class="w-5 h-5 text-neutral-400 flex-shrink-0 transition-transform" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M19 9l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
 </button>
 <div class="topic-explanation px-5 pb-6" id="exp-mod10">
 <div class="border-t border-dark-600 pt-5 space-y-6">
 <div>
-<h3 class="text-base font-semibold text-purple-400 mb-2">ðŸŸ¢ O que Ã©</h3>
-<p class="text-neutral-300 text-sm leading-relaxed">Exemplo real documentado na comunidade: construÃ§Ã£o de um <strong>app de portfÃ³lio de aÃ§Ãµes</strong> completo usando Codex 5.5 â€” com interface, banco de dados, dados reais de mercado e material de marketing â€” <em>sem experiÃªncia prÃ©via em programaÃ§Ã£o</em>.</p>
+<h3 class="text-base font-semibold text-purple-400 mb-2">ê°Å¸Å¸Â¢ O que êÂ©</h3>
+<p class="text-neutral-300 text-sm leading-relaxed">Exemplo real documentado na comunidade: construêÂ§êÂ£o de um <strong>app de portfêÂ³lio de aêÂ§êÂµes</strong> completo usando Codex 5.5 ê¢â¬â com interface, banco de dados, dados reais de mercado e material de marketing ê¢â¬â <em>sem experiêÂªncia prêÂ©via em programaêÂ§êÂ£o</em>.</p>
 </div>
 <div>
-<h3 class="text-base font-semibold text-purple-400 mb-2">ðŸ’¡ Por que aprender</h3>
-<p class="text-neutral-300 text-sm leading-relaxed">Mostra o Codex no limite: multitasking real com 3 agentes simultÃ¢neos (dev + vÃ­deo + pesquisa), image generation para escolher interface, testes automÃ¡ticos e reverse prompting.</p>
+<h3 class="text-base font-semibold text-purple-400 mb-2">ê°Å¸âÂ¡ Por que aprender</h3>
+<p class="text-neutral-300 text-sm leading-relaxed">Mostra o Codex no limite: multitasking real com 3 agentes simultêÂ¢neos (dev + vêÂ­deo + pesquisa), image generation para escolher interface, testes automêÂ¡ticos e reverse prompting.</p>
 </div>
 <div>
-<h3 class="text-base font-semibold text-purple-400 mb-3">ðŸ”‘ Fluxo do projeto</h3>
+<h3 class="text-base font-semibold text-purple-400 mb-3">ê°Å¸ââ Fluxo do projeto</h3>
 <div class="space-y-3">
 <!-- Timeline -->
 <div class="space-y-2">
 <div class="flex items-start gap-3">
 <div class="w-6 h-6 rounded-full bg-purple-500/20 border border-purple-500/30 flex items-center justify-center text-xs text-purple-400 font-bold flex-shrink-0 mt-0.5">1</div>
-<div><p class="text-sm text-neutral-300"><strong class="text-neutral-100">Design com image generation</strong> â€” Codex gera opÃ§Ãµes visuais da interface, usuÃ¡rio escolhe o layout</p></div>
+<div><p class="text-sm text-neutral-300"><strong class="text-neutral-100">Design com image generation</strong> ê¢â¬â Codex gera opêÂ§êÂµes visuais da interface, usuêÂ¡rio escolhe o layout</p></div>
 </div>
 <div class="flex items-start gap-3">
 <div class="w-6 h-6 rounded-full bg-purple-500/20 border border-purple-500/30 flex items-center justify-center text-xs text-purple-400 font-bold flex-shrink-0 mt-0.5">2</div>
-<div><p class="text-sm text-neutral-300"><strong class="text-neutral-100">Frontend + banco de dados</strong> â€” Cria UI em Next.js e conecta Convex para persistir portfÃ³lio</p></div>
+<div><p class="text-sm text-neutral-300"><strong class="text-neutral-100">Frontend + banco de dados</strong> ê¢â¬â Cria UI em Next.js e conecta Convex para persistir portfêÂ³lio</p></div>
 </div>
 <div class="flex items-start gap-3">
 <div class="w-6 h-6 rounded-full bg-purple-500/20 border border-purple-500/30 flex items-center justify-center text-xs text-purple-400 font-bold flex-shrink-0 mt-0.5">3</div>
-<div><p class="text-sm text-neutral-300"><strong class="text-neutral-100">Dados reais</strong> â€” Adiciona grÃ¡ficos de preÃ§o via Alpha Vantage API gratuita</p></div>
+<div><p class="text-sm text-neutral-300"><strong class="text-neutral-100">Dados reais</strong> ê¢â¬â Adiciona grêÂ¡ficos de preêÂ§o via Alpha Vantage API gratuita</p></div>
 </div>
 <div class="flex items-start gap-3">
 <div class="w-6 h-6 rounded-full bg-sky-500/20 border border-sky-500/30 flex items-center justify-center text-xs text-sky-400 font-bold flex-shrink-0 mt-0.5">4</div>
-<div><p class="text-sm text-neutral-300"><strong class="text-neutral-100">Multitasking</strong> â€” 3 agentes simultÃ¢neos: dev construindo o app, segundo criando vÃ­deo de lanÃ§amento (Remotion), terceiro pesquisando aÃ§Ãµes de IA no browser (computer use)</p></div>
+<div><p class="text-sm text-neutral-300"><strong class="text-neutral-100">Multitasking</strong> ê¢â¬â 3 agentes simultêÂ¢neos: dev construindo o app, segundo criando vêÂ­deo de lanêÂ§amento (Remotion), terceiro pesquisando aêÂ§êÂµes de IA no browser (computer use)</p></div>
 </div>
 <div class="flex items-start gap-3">
 <div class="w-6 h-6 rounded-full bg-sky-500/20 border border-sky-500/30 flex items-center justify-center text-xs text-sky-400 font-bold flex-shrink-0 mt-0.5">5</div>
-<div><p class="text-sm text-neutral-300"><strong class="text-neutral-100">Reverse prompting</strong> â€” Perguntar ao Codex "o que vocÃª acha que deve ser feito em seguida?" para descobrir prÃ³ximos passos</p></div>
+<div><p class="text-sm text-neutral-300"><strong class="text-neutral-100">Reverse prompting</strong> ê¢â¬â Perguntar ao Codex "o que vocêÂª acha que deve ser feito em seguida?" para descobrir prêÂ³ximos passos</p></div>
 </div>
 </div>
 <div class="rounded-xl bg-dark-700/40 border border-dark-600 p-4">
 <div class="text-xs font-bold text-neutral-400 mb-2 uppercase tracking-wider">Resultado final</div>
 <ul class="text-sm text-neutral-300 space-y-1">
-<li>âœ… Salvar aÃ§Ãµes e registrar quantidade de cotas</li>
-<li>âœ… Calcular valor do portfÃ³lio com preÃ§o ao vivo</li>
-<li>âœ… Dados persistentes no banco (Convex)</li>
-<li>âœ… VÃ­deo de lanÃ§amento pronto</li>
-<li>âœ… Material de marketing gerado</li>
+<li>ê¢Åâ¦ Salvar aêÂ§êÂµes e registrar quantidade de cotas</li>
+<li>ê¢Åâ¦ Calcular valor do portfêÂ³lio com preêÂ§o ao vivo</li>
+<li>ê¢Åâ¦ Dados persistentes no banco (Convex)</li>
+<li>ê¢Åâ¦ VêÂ­deo de lanêÂ§amento pronto</li>
+<li>ê¢Åâ¦ Material de marketing gerado</li>
 </ul>
 </div>
 </div>
@@ -838,18 +838,18 @@ NÃ£o faÃ§a deploy sem minha aprovaÃ§Ã£o.</pre>
 </div>
 </div>
 </section>
-<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+<!-- ê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Â
      FOOTER
-â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+ê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Â -->
 <footer class="border-t border-dark-700 mt-8 py-10 px-4">
 <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
 <div class="flex items-center gap-3">
-<span class="text-primary font-black text-lg">Codex BÃ¡sico</span>
+<span class="text-primary font-black text-lg">Codex BêÂ¡sico</span>
 <span class="text-dark-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
 </div>
-<p class="text-sm text-neutral-500 text-center">ConteÃºdo extraÃ­do do canal <a class="text-amber-400 hover:text-amber-300" href="https://t.me/c/3053650449/2" target="_blank">ARCKHÉ.Codex</a> Â· 1002 mensagens Â· maio 2026</p>
-<p class="text-xs text-neutral-600">GitHub Pages Â· <a class="hover:text-neutral-400" href="https://github.com/linnoff88-dev/codexbasico" target="_blank">linnoff88-dev/codexbasico</a></p>
+<p class="text-sm text-neutral-500 text-center">ConteêÂºdo extraêÂ­do do canal <a class="text-amber-400 hover:text-amber-300" href="https://t.me/c/3053650449/2" target="_blank">ARCKHê.Codex</a> êÂ· 1002 mensagens êÂ· maio 2026</p>
+<p class="text-xs text-neutral-600">GitHub Pages êÂ· <a class="hover:text-neutral-400" href="https://github.com/linnoff88-dev/codexbasico" target="_blank">linnoff88-dev/codexbasico</a></p>
 </div>
 </footer>
 <script>
@@ -868,7 +868,7 @@ NÃ£o faÃ§a deploy sem minha aprovaÃ§Ã£o.</pre>
     const isDark = html.classList.toggle('dark');
     document.getElementById('icon-sun').classList.toggle('hidden', isDark);
     document.getElementById('icon-moon').classList.toggle('hidden', !isDark);
-    try { localStorage.setItem('ARCKHÉ.prefs', JSON.stringify({dark: isDark})); } catch(e){}
+    try { localStorage.setItem('ARCKHê.prefs', JSON.stringify({dark: isDark})); } catch(e){}
   }
 
   // Init theme icons

@@ -1,19 +1,19 @@
 # Instalando o Codex CLI - NPM
 
-> TÃ³pico 300 Â· 24 mensagens Ãºteis de 42 totais
+> TêÂ³pico 300 êÂ· 24 mensagens êÂºteis de 42 totais
 
 ---
 
-**ARCKHÉ** Â· 2026-03-29
+**ARCKHê** êÂ· 2026-03-29
 
-Se vocÃª quer parar de confirmar comandos toda hora no Codex CLI, use uma polÃ­tica de aprovaÃ§Ã£o menos restritiva. 
+Se vocêÂª quer parar de confirmar comandos toda hora no Codex CLI, use uma polêÂ­tica de aprovaêÂ§êÂ£o menos restritiva. 
 
- As opÃ§Ãµes principais sÃ£o: 
+ As opêÂ§êÂµes principais sêÂ£o: 
 
- - -a on-request: o Codex decide quando pedir aprovaÃ§Ã£o 
- - -a never: nunca pede aprovaÃ§Ã£o 
+ - -a on-request: o Codex decide quando pedir aprovaêÂ§êÂ£o 
+ - -a never: nunca pede aprovaêÂ§êÂ£o 
  - --full-auto: atalho para -a on-request --sandbox workspace-write 
- - --dangerously-bypass-approvals-and-sandbox: sem confirmaÃ§Ãµes e sem sandbox, o mais arriscado 
+ - --dangerously-bypass-approvals-and-sandbox: sem confirmaêÂ§êÂµes e sem sandbox, o mais arriscado 
 
  Exemplos: 
 
@@ -23,7 +23,7 @@ Se vocÃª quer parar de confirmar comandos toda hora no Codex CLI, use uma pol�
 
  codex --dangerously-bypass-approvals-and-sandbox 
 
- Para nÃ£o precisar passar isso toda vez, vocÃª pode colocar no config do Codex em ~/.codex/config.toml. 
+ Para nêÂ£o precisar passar isso toda vez, vocêÂª pode colocar no config do Codex em ~/.codex/config.toml. 
 
  Exemplo: 
 
@@ -38,31 +38,31 @@ Se vocÃª quer parar de confirmar comandos toda hora no Codex CLI, use uma pol�
  Tradeoff: 
 
  - never reduz atrito, mas o Codex continua limitado pelo sandbox escolhido 
- - danger-full-access remove a proteÃ§Ã£o prÃ¡tica; sÃ³ use se o ambiente jÃ¡ for isolado e vocÃª aceitar esse risco 
+ - danger-full-access remove a proteêÂ§êÂ£o prêÂ¡tica; sêÂ³ use se o ambiente jêÂ¡ for isolado e vocêÂª aceitar esse risco 
 
- No seu caso, dentro do container, a configuraÃ§Ã£o mais equilibrada costuma ser: 
+ No seu caso, dentro do container, a configuraêÂ§êÂ£o mais equilibrada costuma ser: 
 
  approval_policy = "never" 
  sandbox_mode = "workspace-write"
 
 ---
 
-**ARCKHÉ** Â· 2026-03-29
+**ARCKHê** êÂ· 2026-03-29
 
 ele vai gerar um link vc abre ele na tua maquina autentica, e ele vai pedir o condigo abaixo  e ai libera
 
 ---
 
-**ARCKHÉ** Â· 2026-03-29
+**ARCKHê** êÂ· 2026-03-29
 
 codex login --device-authth 
 
 
- este Ã© o comando q vc faz dentro da vps ou do docker
+ este êÂ© o comando q vc faz dentro da vps ou do docker
 
 ---
 
-**ARCKHÉ** Â· 2026-03-29
+**ARCKHê** êÂ· 2026-03-29
 
 Run 'docker run --help' for more information
 nmaldaner@spark-922b:~/projetos/paperclip$   docker run --rm -it \
@@ -107,67 +107,67 @@ Successfully logged in
 
 ---
 
-**ARCKHÉ** Â· 2026-03-19
+**ARCKHê** êÂ· 2026-03-19
 
-No Codex CLI, o mais comum Ã© usar:
+No Codex CLI, o mais comum êÂ© usar:
 
 codex --full-auto
 
-Isso coloca o Codex no modo **Auto**, em que ele pode ler arquivos, editar e rodar comandos **dentro do diretÃ³rio de trabalho** sem ficar pedindo confirmaÃ§Ã£o o tempo todo. Ainda assim, ele **pode pedir aprovaÃ§Ã£o** para aÃ§Ãµes fora desse limite, como editar fora do workspace ou usar rede.
+Isso coloca o Codex no modo **Auto**, em que ele pode ler arquivos, editar e rodar comandos **dentro do diretêÂ³rio de trabalho** sem ficar pedindo confirmaêÂ§êÂ£o o tempo todo. Ainda assim, ele **pode pedir aprovaêÂ§êÂ£o** para aêÂ§êÂµes fora desse limite, como editar fora do workspace ou usar rede.
 
- Se vocÃª estiver usando exec, o equivalente Ã©
+ Se vocêÂª estiver usando exec, o equivalente êÂ©
 
 :codex exec --full-auto "sua tarefa aqui
 
-"A documentaÃ§Ã£o tambÃ©m diz que, em automaÃ§Ãµes, vocÃª pode liberar acesso mais amplo com
+"A documentaêÂ§êÂ£o tambêÂ©m diz que, em automaêÂ§êÂµes, vocêÂª pode liberar acesso mais amplo com
 
 :codex exec --sandbox danger-full-access "sua tarefa aqui"
 
 ---
 
-**Carlos** Â· 2026-03-16
+**Carlos** êÂ· 2026-03-16
 
-no quesito contexto, estruture um 'unlimited-memory Ãºnico que todas as llms sÃ£o capazes de ler as mesmas atualizaÃ§Ãµes. sempre que der um comando pra ela ela vai ler as atualizaÃ§Ãµes do projeto e vai prosseguir de onde parou.
-
----
-
-**Carlos** Â· 2026-03-16
-
-nÃ£o sei em que ponto estÃ¡ achando o codex mais burocrÃ¡tico. por aqui uso tanto o claude code quanto o codex e vejo os 2 no mesmo nÃ­vel de dificuldade. para algumas funÃ§Ãµes o claude Ã© melhor para mim e para outras prefiro o codex.
+no quesito contexto, estruture um 'unlimited-memory êÂºnico que todas as llms sêÂ£o capazes de ler as mesmas atualizaêÂ§êÂµes. sempre que der um comando pra ela ela vai ler as atualizaêÂ§êÂµes do projeto e vai prosseguir de onde parou.
 
 ---
 
-**C Rodrigo** Â· 2026-03-08
+**Carlos** êÂ· 2026-03-16
 
-O problema que e chato aquilo de ficar lendo contexto e regras do projeto todo dia pra iniciar a sessÃ£o ainda mais quando temos mais projetos em paralelo e outros membros de equipe usando mesma conta
-
----
-
-**C Rodrigo** Â· 2026-03-08
-
-E nÃ£o tem tanto design enfim .. porÃ©m dps do projeto pronto o Codex faz correÃ§Ãµes de bug muito mais rÃ¡pido que o Claude
+nêÂ£o sei em que ponto estêÂ¡ achando o codex mais burocrêÂ¡tico. por aqui uso tanto o claude code quanto o codex e vejo os 2 no mesmo nêÂ­vel de dificuldade. para algumas funêÂ§êÂµes o claude êÂ© melhor para mim e para outras prefiro o codex.
 
 ---
 
-**C Rodrigo** Â· 2026-03-08
+**C Rodrigo** êÂ· 2026-03-08
 
-Com back end, vercel... Etc tudo... JÃ¡ o Codex e mais burocrÃ¡tico ,
-
----
-
-**C Rodrigo** Â· 2026-03-08
-
-JÃ¡ vi que o Claude Code faz um MVP inicial do zero de ponta a ponta , muito simples nÃ£o e burocrÃ¡tico como o codex
+O problema que e chato aquilo de ficar lendo contexto e regras do projeto todo dia pra iniciar a sessêÂ£o ainda mais quando temos mais projetos em paralelo e outros membros de equipe usando mesma conta
 
 ---
 
-**C Rodrigo** Â· 2026-03-08
+**C Rodrigo** êÂ· 2026-03-08
 
-Quero preparar um ambiente com mÃºltiplas IAs, desde Claude Code, Codex , nano banana, gpts... Tudo no mesmo projeto, por exemplo uma IA responsÃ¡vel por coordenar os assistentes, e distribuir o consumo adequado de tokens pra ferramenta certa
+E nêÂ£o tem tanto design enfim .. porêÂ©m dps do projeto pronto o Codex faz correêÂ§êÂµes de bug muito mais rêÂ¡pido que o Claude
 
 ---
 
-**ARCKHÉ** Â· 2026-02-20
+**C Rodrigo** êÂ· 2026-03-08
+
+Com back end, vercel... Etc tudo... JêÂ¡ o Codex e mais burocrêÂ¡tico ,
+
+---
+
+**C Rodrigo** êÂ· 2026-03-08
+
+JêÂ¡ vi que o Claude Code faz um MVP inicial do zero de ponta a ponta , muito simples nêÂ£o e burocrêÂ¡tico como o codex
+
+---
+
+**C Rodrigo** êÂ· 2026-03-08
+
+Quero preparar um ambiente com mêÂºltiplas IAs, desde Claude Code, Codex , nano banana, gpts... Tudo no mesmo projeto, por exemplo uma IA responsêÂ¡vel por coordenar os assistentes, e distribuir o consumo adequado de tokens pra ferramenta certa
+
+---
+
+**ARCKHê** êÂ· 2026-02-20
 
 npm install -g @openai/codex
 
@@ -176,7 +176,7 @@ sudo npm install -g @openai/codex
 
 ---
 
-**ARCKHÉ** Â· 2025-11-21
+**ARCKHê** êÂ· 2025-11-21
 
 winget install --id Git.Git -e --source winget   
 
@@ -184,19 +184,19 @@ instale o git se vc nao tem  com admin do powershell
 
 ---
 
-**ARCKHÉ** Â· 2025-11-21
+**ARCKHê** êÂ· 2025-11-21
 
 de direto ao repo  e la no final tem a chave, entao no inicio vai aparecer ela para copiar
 
 ---
 
-**ARCKHÉ** Â· 2025-11-21
+**ARCKHê** êÂ· 2025-11-21
 
 https://github.com/settings/tokenshttps://github.com/settings/tokens
 
 ---
 
-**ARCKHÉ** Â· 2025-11-21
+**ARCKHê** êÂ· 2025-11-21
 
 para usar  entre como CODEX 
 
@@ -206,16 +206,16 @@ entao  crie repositorio,  copie o link,  o usuario e o token
 
 ---
 
-**ARCKHÉ** Â· 2025-11-21
+**ARCKHê** êÂ· 2025-11-21
 
 codex generate --model gpt-5.1-codex --prompt "Criar API Flask com 3 endpoints"
 
 
-para mandar comando em linha ,  isso Ã© bom para automaÃ§Ã£o
+para mandar comando em linha ,  isso êÂ© bom para automaêÂ§êÂ£o
 
 ---
 
-**ARCKHÉ** Â· 2025-11-21
+**ARCKHê** êÂ· 2025-11-21
 
 codex chat
 
@@ -224,7 +224,7 @@ se quer bater papo
 
 ---
 
-**ARCKHÉ** Â· 2025-11-21
+**ARCKHê** êÂ· 2025-11-21
 
 caso nao fez login pode tentar este comando
 
@@ -232,7 +232,7 @@ codex auth login
 
 ---
 
-**ARCKHÉ** Â· 2025-11-21
+**ARCKHê** êÂ· 2025-11-21
 
 verifique  node -v  e npm -v
 
@@ -244,46 +244,46 @@ sudo npm install -g @openai/codex
 
 ---
 
-**ARCKHÉ** Â· 2025-11-21
+**ARCKHê** êÂ· 2025-11-21
 
 Clique para instalar tambem as dependencias como por exemplo o phyton ...
 
 ---
 
-**ARCKHÉ** Â· 2025-11-21
+**ARCKHê** êÂ· 2025-11-21
 
-A soluÃ§Ã£o depende do seu sistema operacional. Aqui vai o passo-a-passo certinho:
+A soluêÂ§êÂ£o depende do seu sistema operacional. Aqui vai o passo-a-passo certinho:
 
 ---
 
-# âœ… **1. Instale o Node.js (ele inclui o npm)**
+# ê¢Åâ¦ **1. Instale o Node.js (ele inclui o npm)**
 
 Escolha seu sistema:
 
 ---
 
-## ðŸŸ© **Windows**
+## ê°Å¸Å¸Â© **Windows**
 
 1. Baixe o instalador oficial:
    [https://nodejs.org/en/download](https://nodejs.org/en/download)
-2. Instale normalmente (â€œNext, Next, Finishâ€)
+2. Instale normalmente (ê¢â¬ÅNext, Next, Finishê¢â¬Â)
 3. Depois abra o **PowerShell** e digite:
 
    ```   node -v
    npm -v
    ```
 
-Se aparecer versÃµes, estÃ¡ funcionando.
+Se aparecer versêÂµes, estêÂ¡ funcionando.
 
 ---
 
-## ðŸŸ¦ **Linux (Ubuntu/Debian)**
+## ê°Å¸Å¸Â¦ **Linux (Ubuntu/Debian)**
 
 ```sudo apt update
 sudo apt install nodejs npm -y```
 
-âš ï¸ Em algumas distros isso instala versÃµes antigas.
-Se quiser a versÃ£o oficial:
+ê¢Å¡Â ê¯Â¸Â Em algumas distros isso instala versêÂµes antigas.
+Se quiser a versêÂ£o oficial:
 
 ```curl -fsSL https://deb.nodesource.com/setup_20.x | sudo -E bash -
 sudo apt install -y nodejs```
@@ -295,9 +295,9 @@ npm -v```
 
 ---
 
-## ðŸŸ§ **MacOS**
+## ê°Å¸Å¸Â§ **MacOS**
 
-Se vocÃª tem Homebrew:
+Se vocêÂª tem Homebrew:
 
 ```brew install node```
 
@@ -311,9 +311,9 @@ npm -v```
 
 ---
 
-# âœ… Depois que o npm existir
+# ê¢Åâ¦ Depois que o npm existir
 
-AÃ­ sim vocÃª pode instalar o Codex CLI (ou o pacote que estiver usando):
+AêÂ­ sim vocêÂª pode instalar o Codex CLI (ou o pacote que estiver usando):
 
 Exemplo:
 
@@ -322,6 +322,6 @@ Midia: MessageMediaWebPage
 
 ---
 
-**ARCKHÉ** Â· 2025-11-21
+**ARCKHê** êÂ· 2025-11-21
 
 Instalando o Codex CLI - NPM

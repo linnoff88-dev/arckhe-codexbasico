@@ -1,6 +1,6 @@
-# Comandos ExtraÃ­dos â€” ARCKHÉ.Codex
+# Comandos Extraídos �?" ARCKH�.Codex
 
-> 12 comandos Ãºnicos
+> 12 comandos únicos
 
 ```bash
 git config --global user.email "seu_email@exemplo.com"
@@ -11,7 +11,7 @@ git push -u origin main
 ```
 
 ```bash
-git commit -m "melhorias no cÃ³digo"
+git commit -m "melhorias no código"
 ```
 
 ```bash

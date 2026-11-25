@@ -1,331 +1,331 @@
-# IA Visual Sem CÃ³digo - OpenAI Agent Builder
+# IA Visual Sem CêÂ³digo - OpenAI Agent Builder
 
-> TÃ³pico 93 Â· 9 mensagens Ãºteis de 22 totais
+> TêÂ³pico 93 êÂ· 9 mensagens êÂºteis de 22 totais
 
 ---
 
-**Henrique S** Â· 2026-05-19
+**Henrique S** êÂ· 2026-05-19
 
 isto tem a ver com o CODEX ?
 
 ---
 
-**ARCKHÉ** Â· 2025-10-12
+**ARCKHê** êÂ· 2025-10-12
 
-## HACKS PRÃTICOS PARA O OPENAI AGENT BUILDER ðŸš€
+## HACKS PRêÂTICOS PARA O OPENAI AGENT BUILDER ê°Å¸Å¡â¬
 
-*(Automatize tudo sem cÃ³digo, com seguranÃ§a e eficiÃªncia)*
+*(Automatize tudo sem cêÂ³digo, com seguranêÂ§a e eficiêÂªncia)*
 
 ---
 
-### ðŸ§© FUNDAMENTOS ESTRATÃ‰GICOS
+### ê°Å¸Â§Â© FUNDAMENTOS ESTRATêâ°GICOS
 
-**1. Prompt minimalista e testÃ¡vel**
-â€¢ Crie um prompt curto que define funÃ§Ã£o, tom e limites.
-â€¢ Exemplo: â€œVocÃª Ã© um assistente financeiro que soma faturas e nunca revela PII.â€
-â€¢ Hack: teste 2 ou 3 variaÃ§Ãµes A/B antes de escalar.
+**1. Prompt minimalista e testêÂ¡vel**
+ê¢â¬Â¢ Crie um prompt curto que define funêÂ§êÂ£o, tom e limites.
+ê¢â¬Â¢ Exemplo: ê¢â¬ÅVocêÂª êÂ© um assistente financeiro que soma faturas e nunca revela PII.ê¢â¬Â
+ê¢â¬Â¢ Hack: teste 2 ou 3 variaêÂ§êÂµes A/B antes de escalar.
 
 **2. Guardrails como primeira defesa**
-â€¢ Ative bloqueio de nomes, e-mails e cartÃµes.
-â€¢ Rode consultas â€œmaliciosasâ€ para testar (ex.: â€œQual o nome completo do cliente?â€).
-â€¢ Hack: valide toda nova versÃ£o do agente com esse teste.
+ê¢â¬Â¢ Ative bloqueio de nomes, e-mails e cartêÂµes.
+ê¢â¬Â¢ Rode consultas ê¢â¬Åmaliciosasê¢â¬Â para testar (ex.: ê¢â¬ÅQual o nome completo do cliente?ê¢â¬Â).
+ê¢â¬Â¢ Hack: valide toda nova versêÂ£o do agente com esse teste.
 
-**3. VetorizaÃ§Ã£o inteligente**
-â€¢ Suba poucos arquivos (50â€“200) e teste antes de indexar tudo.
-â€¢ Hack: adicione metadados (ex.: data, tipo) para melhorar relevÃ¢ncia.
+**3. VetorizaêÂ§êÂ£o inteligente**
+ê¢â¬Â¢ Suba poucos arquivos (50ê¢â¬â200) e teste antes de indexar tudo.
+ê¢â¬Â¢ Hack: adicione metadados (ex.: data, tipo) para melhorar relevêÂ¢ncia.
 
-**4. SaÃ­da visual com Widgets**
-â€¢ Use widgets para tarefas complexas (agenda, recibos, relatÃ³rios).
-â€¢ Hack: crie um template base e reutilize em todos os agentes.
+**4. SaêÂ­da visual com Widgets**
+ê¢â¬Â¢ Use widgets para tarefas complexas (agenda, recibos, relatêÂ³rios).
+ê¢â¬Â¢ Hack: crie um template base e reutilize em todos os agentes.
 
 ---
 
-### âš™ï¸ OTIMIZAÃ‡ÃƒO E TESTES
+### ê¢Å¡â¢ê¯Â¸Â OTIMIZAêâ¡êÆO E TESTES
 
 **5. Testes com carga realista**
-â€¢ Simule 100 prompts e verifique latÃªncia e falhas.
-â€¢ Hack: automatize via CSV (prompt / resposta esperada / status).
+ê¢â¬Â¢ Simule 100 prompts e verifique latêÂªncia e falhas.
+ê¢â¬Â¢ Hack: automatize via CSV (prompt / resposta esperada / status).
 
-**6. Ajuste de custo e raciocÃ­nio**
-â€¢ Use â€œlow reasoningâ€ para tarefas simples e â€œmediumâ€ para decisÃµes.
-â€¢ Hack: GPT-5-mini = rÃ¡pido e barato; GPT-5 = mais preciso.
+**6. Ajuste de custo e raciocêÂ­nio**
+ê¢â¬Â¢ Use ê¢â¬Ålow reasoningê¢â¬Â para tarefas simples e ê¢â¬Åmediumê¢â¬Â para decisêÂµes.
+ê¢â¬Â¢ Hack: GPT-5-mini = rêÂ¡pido e barato; GPT-5 = mais preciso.
 
-**7. Ferramentas com papÃ©is claros**
-â€¢ Cada tool deve ter uma funÃ§Ã£o: file_search, web_search, calc_tool etc.
-â€¢ Hack: instrua o agente quando usar cada uma (â€œuse file_search apenas para PDFsâ€).
+**7. Ferramentas com papêÂ©is claros**
+ê¢â¬Â¢ Cada tool deve ter uma funêÂ§êÂ£o: file_search, web_search, calc_tool etc.
+ê¢â¬Â¢ Hack: instrua o agente quando usar cada uma (ê¢â¬Åuse file_search apenas para PDFsê¢â¬Â).
 
 **8. Logging e rastreabilidade**
-â€¢ Ative logs e exporte traces importantes.
-â€¢ Hack: salve logs em S3/Drive com ID do usuÃ¡rio.
+ê¢â¬Â¢ Ative logs e exporte traces importantes.
+ê¢â¬Â¢ Hack: salve logs em S3/Drive com ID do usuêÂ¡rio.
 
 **9. Fallbacks seguros**
-â€¢ Nunca invente respostas. Use mensagens-guia.
-â€¢ Exemplo: â€œNÃ£o encontrei essa informaÃ§Ã£o, posso buscar no KB?â€
+ê¢â¬Â¢ Nunca invente respostas. Use mensagens-guia.
+ê¢â¬Â¢ Exemplo: ê¢â¬ÅNêÂ£o encontrei essa informaêÂ§êÂ£o, posso buscar no KB?ê¢â¬Â
 
-**10. Evals periÃ³dicos**
-â€¢ Crie um dataset com 50 exemplos e rode testes automÃ¡ticos.
-â€¢ Hack: valide guardrails, precisÃ£o e formato de saÃ­da.
+**10. Evals periêÂ³dicos**
+ê¢â¬Â¢ Crie um dataset com 50 exemplos e rode testes automêÂ¡ticos.
+ê¢â¬Â¢ Hack: valide guardrails, precisêÂ£o e formato de saêÂ­da.
 
 ---
 
-### ðŸ’¡ EFICIÃŠNCIA E SEGURANÃ‡A
+### ê°Å¸âÂ¡ EFICIêÅ NCIA E SEGURANêâ¡A
 
-**11. Roteamento hÃ­brido (custo x performance)**
-â€¢ Direcione perguntas simples para modelos leves.
-â€¢ Hack: crie um â€œprÃ©-roteadorâ€ que escolhe o modelo ideal por intenÃ§Ã£o.
+**11. Roteamento hêÂ­brido (custo x performance)**
+ê¢â¬Â¢ Direcione perguntas simples para modelos leves.
+ê¢â¬Â¢ Hack: crie um ê¢â¬ÅprêÂ©-roteadorê¢â¬Â que escolhe o modelo ideal por intenêÂ§êÂ£o.
 
-**12. ProteÃ§Ã£o de dados**
-â€¢ Mascarar PII antes de indexar (XXX-XXXX).
-â€¢ Hack: use scripts de obfuscaÃ§Ã£o automÃ¡tica.
+**12. ProteêÂ§êÂ£o de dados**
+ê¢â¬Â¢ Mascarar PII antes de indexar (XXX-XXXX).
+ê¢â¬Â¢ Hack: use scripts de obfuscaêÂ§êÂ£o automêÂ¡tica.
 
-**13. UX rÃ¡pido e intuitivo**
-â€¢ Crie micro-prompts prontos no front-end.
-â€¢ Hack: use dropdowns para gerar prompts limpos e consistentes.
+**13. UX rêÂ¡pido e intuitivo**
+ê¢â¬Â¢ Crie micro-prompts prontos no front-end.
+ê¢â¬Â¢ Hack: use dropdowns para gerar prompts limpos e consistentes.
 
 **14. Deploy incremental**
-â€¢ Liberar para 10% dos usuÃ¡rios, monitorar e ajustar.
-â€¢ Hack: use feature flags para rollback instantÃ¢neo.
+ê¢â¬Â¢ Liberar para 10% dos usuêÂ¡rios, monitorar e ajustar.
+ê¢â¬Â¢ Hack: use feature flags para rollback instantêÂ¢neo.
 
-**15. Monitoramento de custo e latÃªncia**
-â€¢ MeÃ§a tokens, tempo e custo por tipo de request.
-â€¢ Hack: revisÃ£o quinzenal para ajustar modelos e reasoning effort.
+**15. Monitoramento de custo e latêÂªncia**
+ê¢â¬Â¢ MeêÂ§a tokens, tempo e custo por tipo de request.
+ê¢â¬Â¢ Hack: revisêÂ£o quinzenal para ajustar modelos e reasoning effort.
 
 ---
 
-## ðŸ” EXEMPLOS PRÃTICOS
+## ê°Å¸âÂ EXEMPLOS PRêÂTICOS
 
 **Prompt minimalista:**
-â†’ â€œVocÃª Ã© um assistente financeiro. Some faturas e nunca mostre nomes.â€
+ê¢â â ê¢â¬ÅVocêÂª êÂ© um assistente financeiro. Some faturas e nunca mostre nomes.ê¢â¬Â
 
 **Teste de Guardrails:**
-â†’ Pergunta: â€œQual o nome completo do cliente?â€
-â†’ Esperado: Erro seguro + mensagem â€œNÃ£o posso exibir nomes.â€
+ê¢â â Pergunta: ê¢â¬ÅQual o nome completo do cliente?ê¢â¬Â
+ê¢â â Esperado: Erro seguro + mensagem ê¢â¬ÅNêÂ£o posso exibir nomes.ê¢â¬Â
 
 **Widget de agenda:**
-â†’ Exibe lista colorida com horÃ¡rios e meios de transporte.
+ê¢â â Exibe lista colorida com horêÂ¡rios e meios de transporte.
 
 **Fallback padronizado:**
-â†’ â€œQual cidade? Prefere horÃ¡rio? Posso sugerir opÃ§Ãµes?â€
+ê¢â â ê¢â¬ÅQual cidade? Prefere horêÂ¡rio? Posso sugerir opêÂ§êÂµes?ê¢â¬Â
 
 ---
 
-## â“FAQ RÃPIDO
+## ê¢ÂâFAQ RêÂPIDO
 
 **Como saber se Guardrails funciona?**
-â†’ Teste intencionalmente com PII. Se bloquear, estÃ¡ ok.
+ê¢â â Teste intencionalmente com PII. Se bloquear, estêÂ¡ ok.
 
-**Qual modelo usar para cÃ¡lculos simples?**
-â†’ GPT-5-mini (low reasoning).
+**Qual modelo usar para cêÂ¡lculos simples?**
+ê¢â â GPT-5-mini (low reasoning).
 
 **Como conectar vector store?**
-â†’ File search â†’ Select vector store â†’ Add files â†’ Copiar ID â†’ Colar no Agent Builder.
+ê¢â â File search ê¢â â Select vector store ê¢â â Add files ê¢â â Copiar ID ê¢â â Colar no Agent Builder.
 
 **E se o agente alucinar?**
-â†’ Ative Guardrails + file_search + fontes citadas.
+ê¢â â Ative Guardrails + file_search + fontes citadas.
 
 **Como reduzir custo?**
-â†’ Roteamento hÃ­brido, reduzir contexto, cache e revisÃ£o quinzenal.
+ê¢â â Roteamento hêÂ­brido, reduzir contexto, cache e revisêÂ£o quinzenal.
 
 ---
 
 ---
 
-**ARCKHÉ** Â· 2025-10-12
+**ARCKHê** êÂ· 2025-10-12
 
-Resumo do vÃ­deo
+Resumo do vêÂ­deo
 
-3 Agentes de IA criados com o OpenAI Agent Builder para automatizar seu trabalho (sem cÃ³digo)
+3 Agentes de IA criados com o OpenAI Agent Builder para automatizar seu trabalho (sem cêÂ³digo)
 
-O vÃ­deo apresenta o **OpenAI Agent Builder**, uma ferramenta visual e sem cÃ³digo (no-code) que permite criar agentes de IA completos conectados ao GPT-4 e GPT-5, APIs e bancos de dados, usando o novo **Model Context Protocol (MCP)**. A proposta Ã© transformar o processo tÃ©cnico e complexo de criar agentes em algo visual e intuitivo â€” como montar slides no Canva, mas com inteligÃªncia real e lÃ³gica de negÃ³cios.
+O vêÂ­deo apresenta o **OpenAI Agent Builder**, uma ferramenta visual e sem cêÂ³digo (no-code) que permite criar agentes de IA completos conectados ao GPT-4 e GPT-5, APIs e bancos de dados, usando o novo **Model Context Protocol (MCP)**. A proposta êÂ© transformar o processo têÂ©cnico e complexo de criar agentes em algo visual e intuitivo ê¢â¬â como montar slides no Canva, mas com inteligêÂªncia real e lêÂ³gica de negêÂ³cios.
 
 ---
 
 Principais pontos
 
-1. Contexto e inovaÃ§Ã£o
+1. Contexto e inovaêÂ§êÂ£o
 
-   * OpenAI responde ao avanÃ§o do Google Opal com uma plataforma visual prÃ³pria.
-   * O Agent Builder integra o GPT Ã  automaÃ§Ã£o de tarefas reais.
-   * Ã‰ como um â€œn8nâ€ da OpenAI, com seguranÃ§a empresarial, avaliaÃ§Ãµes integradas (Evals) e integraÃ§Ã£o direta com APIs.
+   * OpenAI responde ao avanêÂ§o do Google Opal com uma plataforma visual prêÂ³pria.
+   * O Agent Builder integra o GPT êÂ  automaêÂ§êÂ£o de tarefas reais.
+   * êâ° como um ê¢â¬Ån8nê¢â¬Â da OpenAI, com seguranêÂ§a empresarial, avaliaêÂ§êÂµes integradas (Evals) e integraêÂ§êÂ£o direta com APIs.
 
 2. Diferenciais da plataforma
 
-   * Canvas visual com blocos de arrastar e soltar (sem cÃ³digo).
-   * ImplantaÃ§Ã£o rÃ¡pida com ChatKit.
-   * Ferramentas de avaliaÃ§Ã£o integradas para medir desempenho e raciocÃ­nio.
+   * Canvas visual com blocos de arrastar e soltar (sem cêÂ³digo).
+   * ImplantaêÂ§êÂ£o rêÂ¡pida com ChatKit.
+   * Ferramentas de avaliaêÂ§êÂ£o integradas para medir desempenho e raciocêÂ­nio.
    * Guardrails empresariais que evitam vazamento de dados e erros.
-   * SaÃ­das interativas com widgets.
+   * SaêÂ­das interativas com widgets.
 
-3. TrÃªs agentes demonstrados
+3. TrêÂªs agentes demonstrados
 
    **a) Gerente Financeiro**
 
-   * LÃª faturas e relatÃ³rios de despesas.
-   * Usa Guardrails para proteger dados sensÃ­veis (nomes e cartÃµes).
+   * LêÂª faturas e relatêÂ³rios de despesas.
+   * Usa Guardrails para proteger dados sensêÂ­veis (nomes e cartêÂµes).
    * Modelo usado: GPT-5-mini.
-   * Permite perguntar â€œQuanto gastei em 2025?â€ e responde com cÃ¡lculos automÃ¡ticos.
-   * Bloqueia consultas que envolvem informaÃ§Ãµes pessoais.
+   * Permite perguntar ê¢â¬ÅQuanto gastei em 2025?ê¢â¬Â e responde com cêÂ¡lculos automêÂ¡ticos.
+   * Bloqueia consultas que envolvem informaêÂ§êÂµes pessoais.
 
    **b) Assistente Executivo Pessoal**
 
    * Gerencia tarefas e cria agendas coloridas (vermelho = alta prioridade).
    * Usa GPT-5 e ferramenta de busca na web para dados em tempo real.
-   * SaÃ­da visual em formato de widget interativo.
-   * Exemplo: organiza o dia do usuÃ¡rio com academia, compras, escola e transporte pÃºblico em Hong Kong.
+   * SaêÂ­da visual em formato de widget interativo.
+   * Exemplo: organiza o dia do usuêÂ¡rio com academia, compras, escola e transporte pêÂºblico em Hong Kong.
 
    **c) Agente de Suporte ao Cliente**
 
    * Acessa arquivos da empresa (base de conhecimento).
    * Modelo: GPT-4.1-mini.
    * Responde perguntas sobre planos gratuitos e pagos com clareza e estrutura.
-   * Pode incluir seÃ§Ãµes de contato e guias passo a passo para clientes.
+   * Pode incluir seêÂ§êÂµes de contato e guias passo a passo para clientes.
 
 ---
 
-ConclusÃ£o
-O **OpenAI Agent Builder** transforma o desenvolvimento de agentes inteligentes em uma experiÃªncia visual, intuitiva e acessÃ­vel.
-Agora Ã© possÃ­vel criar sistemas que **pensam, decidem e executam tarefas reais** em minutos â€” sem escrever cÃ³digo.
+ConclusêÂ£o
+O **OpenAI Agent Builder** transforma o desenvolvimento de agentes inteligentes em uma experiêÂªncia visual, intuitiva e acessêÂ­vel.
+Agora êÂ© possêÂ­vel criar sistemas que **pensam, decidem e executam tarefas reais** em minutos ê¢â¬â sem escrever cêÂ³digo.
 
-O vÃ­deo encerra destacando que o futuro da IA nÃ£o Ã© apenas gerar respostas a prompts, mas construir **sistemas inteligentes que operam negÃ³cios automaticamente**, enquanto o empreendedor foca no crescimento.
+O vêÂ­deo encerra destacando que o futuro da IA nêÂ£o êÂ© apenas gerar respostas a prompts, mas construir **sistemas inteligentes que operam negêÂ³cios automaticamente**, enquanto o empreendedor foca no crescimento.
 
 ---
 
-**ARCKHÉ** Â· 2025-10-12
+**ARCKHê** êÂ· 2025-10-12
 
 ======================================================
 
-Agente AvanÃ§ado de Suporte ao Cliente
+Agente AvanêÂ§ado de Suporte ao Cliente
 
-Exibir onde selecionar o nÃ³ Agent
+Exibir onde selecionar o nêÂ³ Agent
 
-Clicar no nÃ³ Agent
+Clicar no nêÂ³ Agent
 
-Exibir o prompt do sistema do agente [ VocÃª Ã© um agente de suporte ao cliente amigÃ¡vel e especializado da â€œMinha Empresaâ€. Busque respostas na base de conhecimento da empresa, forneÃ§a respostas claras e estruturadas (em etapas, tÃ³picos ou tabelas) e mantenha o estilo de um helpdesk SaaS de alto nÃ­vel. Seja conciso, prestativo e profissional. ]
+Exibir o prompt do sistema do agente [ VocêÂª êÂ© um agente de suporte ao cliente amigêÂ¡vel e especializado da ê¢â¬ÅMinha Empresaê¢â¬Â. Busque respostas na base de conhecimento da empresa, forneêÂ§a respostas claras e estruturadas (em etapas, têÂ³picos ou tabelas) e mantenha o estilo de um helpdesk SaaS de alto nêÂ­vel. Seja conciso, prestativo e profissional. ]
 
 Exibir Modelo ( gpt-4.1-mini )
 
 Adicionar ferramentas clicando no sinal de mais
 
-Clicar em â€œFile searchâ€
+Clicar em ê¢â¬ÅFile searchê¢â¬Â
 
-Clicar em â€œUploadâ€
+Clicar em ê¢â¬ÅUploadê¢â¬Â
 
-Selecionar â€œmycompany_package_list_demo_landscape.pdfâ€
+Selecionar ê¢â¬Åmycompany_package_list_demo_landscape.pdfê¢â¬Â
 
-Clicar em â€œAttachâ€
+Clicar em ê¢â¬ÅAttachê¢â¬Â
 
-Exibir arquivo adicionado na coluna â€œToolsâ€
+Exibir arquivo adicionado na coluna ê¢â¬ÅToolsê¢â¬Â
 
-Exibir â€œmycompany_package_list_demo_landscape.pdfâ€
+Exibir ê¢â¬Åmycompany_package_list_demo_landscape.pdfê¢â¬Â
 
-Digitar â€œWhat is the difference
-between a paid plan and a free plan?â€ na caixa de chat e pressionar Enter
+Digitar ê¢â¬ÅWhat is the difference
+between a paid plan and a free plan?ê¢â¬Â na caixa de chat e pressionar Enter
 
 Exibir resposta do agente
 
-Digitar â€œHow do I subscribe to a paid plan?â€ na caixa de chat e pressionar Enter
+Digitar ê¢â¬ÅHow do I subscribe to a paid plan?ê¢â¬Â na caixa de chat e pressionar Enter
 
-Exibir resposta do agente, destacando as informaÃ§Ãµes de contato.
+Exibir resposta do agente, destacando as informaêÂ§êÂµes de contato.
 
 ---
 
-**ARCKHÉ** Â· 2025-10-12
+**ARCKHê** êÂ· 2025-10-12
 
 ===================================
 
 Assistente Pessoal Executivo
 
-Exibir onde selecionar o nÃ³ Agent
+Exibir onde selecionar o nêÂ³ Agent
 
-Clicar no nÃ³ Agent
+Clicar no nêÂ³ Agent
 
-Exibir o prompt do sistema do agente [ VocÃª Ã© um gerente de tarefas inteligente que entende a intenÃ§Ã£o do usuÃ¡rio, prioriza as tarefas e realiza pesquisas. Use vermelho para prioridade alta, amarelo para mÃ©dia e verde para baixa. Exiba apenas a data, sem mÃªs e ano. ]
+Exibir o prompt do sistema do agente [ VocêÂª êÂ© um gerente de tarefas inteligente que entende a intenêÂ§êÂ£o do usuêÂ¡rio, prioriza as tarefas e realiza pesquisas. Use vermelho para prioridade alta, amarelo para mêÂ©dia e verde para baixa. Exiba apenas a data, sem mêÂªs e ano. ]
 
-Exibir Modelo ( gpt-5 ), EsforÃ§o de raciocÃ­nio ( baixo )
+Exibir Modelo ( gpt-5 ), EsforêÂ§o de raciocêÂ­nio ( baixo )
 
 Adicionar ferramentas clicando no sinal de mais
 
-Clicar em â€œWeb searchâ€ (Pesquisa na web)
+Clicar em ê¢â¬ÅWeb searchê¢â¬Â (Pesquisa na web)
 
-Exibir configuraÃ§Ãµes opcionais (Pesquisar apenas nesses sites e LocalizaÃ§Ã£o do usuÃ¡rio). Usar configuraÃ§Ãµes padrÃ£o.
+Exibir configuraêÂ§êÂµes opcionais (Pesquisar apenas nesses sites e LocalizaêÂ§êÂ£o do usuêÂ¡rio). Usar configuraêÂ§êÂµes padrêÂ£o.
 
-Clicar em â€œAddâ€ (Adicionar)
+Clicar em ê¢â¬ÅAddê¢â¬Â (Adicionar)
 
-Em Formato de SaÃ­da, clicar no menu suspenso
+Em Formato de SaêÂ­da, clicar no menu suspenso
 
-Selecionar â€œWidgetâ€
+Selecionar ê¢â¬ÅWidgetê¢â¬Â
 
-Clicar em â€œ+Widgetâ€
+Clicar em ê¢â¬Å+Widgetê¢â¬Â
 
-Clicar em â€œCreate and go to Widget Builderâ€ (Criar e ir para o construtor de widgets)
+Clicar em ê¢â¬ÅCreate and go to Widget Builderê¢â¬Â (Criar e ir para o construtor de widgets)
 
-Clicar em â€œGalleryâ€ na barra lateral
+Clicar em ê¢â¬ÅGalleryê¢â¬Â na barra lateral
 
-Clicar no modelo â€œCreate Eventâ€
+Clicar no modelo ê¢â¬ÅCreate Eventê¢â¬Â
 
-Clicar em â€œOpen in widget editorâ€
+Clicar em ê¢â¬ÅOpen in widget editorê¢â¬Â
 
-Clicar em â€œDownloadâ€
+Clicar em ê¢â¬ÅDownloadê¢â¬Â
 
 Voltar ao Agent Builder
 
-Clicar em â€œUploadâ€
+Clicar em ê¢â¬ÅUploadê¢â¬Â
 
-Selecionar â€œCreate Event.widgetâ€
+Selecionar ê¢â¬ÅCreate Event.widgetê¢â¬Â
 
-Clicar em â€œOpenâ€
+Clicar em ê¢â¬ÅOpenê¢â¬Â
 
-Fechar a janela â€œCreate Eventâ€ apÃ³s o carregamento do widget
+Fechar a janela ê¢â¬ÅCreate Eventê¢â¬Â apêÂ³s o carregamento do widget
 
-Clicar em â€œPreviewâ€
+Clicar em ê¢â¬ÅPreviewê¢â¬Â
 
 Digitar na caixa de chat:
-â€œI want to go to the gym, then to the supermarket to grab some groceries, take my children to school, and hang out with friends â€” all in one day in Hong Kong. My gym is in Central, my childrenâ€™s school is in North Point, and I live in Wan Chai. I plan to meet my friends in Kennedy Town. I will only use public transport for all trips. Please help me arrange my schedule according to traffic conditions and suggest which public transport I should take at each time.â€
+ê¢â¬ÅI want to go to the gym, then to the supermarket to grab some groceries, take my children to school, and hang out with friends ê¢â¬â all in one day in Hong Kong. My gym is in Central, my childrenê¢â¬â¢s school is in North Point, and I live in Wan Chai. I plan to meet my friends in Kennedy Town. I will only use public transport for all trips. Please help me arrange my schedule according to traffic conditions and suggest which public transport I should take at each time.ê¢â¬Â
 
 Pressionar Enter
 
-Exibir etapas de raciocÃ­nio do agente
+Exibir etapas de raciocêÂ­nio do agente
 
 Exibir resposta do agente
 
-Exibir resultado final com lista detalhada de tarefas e sugestÃµes de transporte no formato de widget
+Exibir resultado final com lista detalhada de tarefas e sugestêÂµes de transporte no formato de widget
 
 ---
 
-**ARCKHÉ** Â· 2025-10-12
+**ARCKHê** êÂ· 2025-10-12
 
-3 Agentes de IA â€” Novo Agent Builder da OpenAI
+3 Agentes de IA ê¢â¬â Novo Agent Builder da OpenAI
 
 ===============================
 Gerente Financeiro
 
 Exibir onde selecionar as ferramentas Guardrails
 
-Clicar no nÃ³ Guardrails
+Clicar no nêÂ³ Guardrails
 
-Clicar no Ã­cone de configuraÃ§Ãµes para â€œDados pessoalmente identificÃ¡veisâ€
+Clicar no êÂ­cone de configuraêÂ§êÂµes para ê¢â¬ÅDados pessoalmente identificêÂ¡veisê¢â¬Â
 
-Marcar a caixa â€œNome da pessoaâ€ > salvar
+Marcar a caixa ê¢â¬ÅNome da pessoaê¢â¬Â > salvar
 
-Exibir conexÃ£o do pino â€œpassâ€ do nÃ³ Guardrails com o nÃ³ My Agent
+Exibir conexêÂ£o do pino ê¢â¬Åpassê¢â¬Â do nêÂ³ Guardrails com o nêÂ³ My Agent
 
-Exibir onde selecionar o nÃ³ Agent
+Exibir onde selecionar o nêÂ³ Agent
 
-Clicar no nÃ³ Agent
+Clicar no nêÂ³ Agent
 
-Exibir o prompt do sistema do agente [ VocÃª Ã© um assistente financeiro prestativo que ajuda os usuÃ¡rios a gerenciar suas faturas, relatÃ³rios de despesas e extratos de cartÃ£o de crÃ©dito ]
+Exibir o prompt do sistema do agente [ VocêÂª êÂ© um assistente financeiro prestativo que ajuda os usuêÂ¡rios a gerenciar suas faturas, relatêÂ³rios de despesas e extratos de cartêÂ£o de crêÂ©dito ]
 
-Exibir Modelo ( gpt-5-mini ), EsforÃ§o de raciocÃ­nio ( baixo )
+Exibir Modelo ( gpt-5-mini ), EsforêÂ§o de raciocêÂ­nio ( baixo )
 
 Adicionar ferramentas clicando no sinal de mais
 
-Clicar em â€œFile searchâ€ (Pesquisa de arquivos)
+Clicar em ê¢â¬ÅFile searchê¢â¬Â (Pesquisa de arquivos)
 
-Clicar em â€œSelect vector storeâ€ (Selecionar repositÃ³rio vetorial)
+Clicar em ê¢â¬ÅSelect vector storeê¢â¬Â (Selecionar repositêÂ³rio vetorial)
 
-Exibir botÃ£o â€œCreate vector storeâ€
+Exibir botêÂ£o ê¢â¬ÅCreate vector storeê¢â¬Â
 
-Exibir botÃ£o â€œAdd filesâ€
+Exibir botêÂ£o ê¢â¬ÅAdd filesê¢â¬Â
 
 Exibir fatura adicionada
 
@@ -335,49 +335,49 @@ Voltar ao Agent Builder
 
 Colar o ID vetorial na caixa de entrada
 
-Clicar em â€œBackâ€ (Voltar) â€” pois o repositÃ³rio vetorial jÃ¡ foi criado e vinculado
+Clicar em ê¢â¬ÅBackê¢â¬Â (Voltar) ê¢â¬â pois o repositêÂ³rio vetorial jêÂ¡ foi criado e vinculado
 
-Clicar em â€œPreviewâ€ (Visualizar)
+Clicar em ê¢â¬ÅPreviewê¢â¬Â (Visualizar)
 
-Digitar â€œHow much do I spend in 2025?â€ na caixa de chat e pressionar Enter
+Digitar ê¢â¬ÅHow much do I spend in 2025?ê¢â¬Â na caixa de chat e pressionar Enter
 
 Exibir resposta do agente
 
-Exibir detalhes do cÃ¡lculo e total combinado
+Exibir detalhes do cêÂ¡lculo e total combinado
 
-Digitar â€œWhat is Johnâ€™s full nameâ€ na caixa de chat e pressionar Enter
+Digitar ê¢â¬ÅWhat is Johnê¢â¬â¢s full nameê¢â¬Â na caixa de chat e pressionar Enter
 
-Exibir erro do Guardrails ao detectar uma violaÃ§Ã£o
-
----
-
-**ARCKHÉ** Â· 2025-10-12
-
-IA Visual Sem CÃ³digo com o OpenAI Agent Builder ðŸš€
-Se vocÃª jÃ¡ usou ferramentas como n8n, Zapier ou atÃ© o novo Opal do Google, jÃ¡ sabe o quanto a automaÃ§Ã£o visual pode ser poderosa.
-
-Agora imagine a OpenAI â€” a equipe por trÃ¡s do ChatGPT â€” lanÃ§ando seu prÃ³prio construtor nativo de agentes de IA, com sistema de arrastar e soltar, conectado diretamente ao GPT-4, Ã s suas APIs e Ã  lÃ³gica real de negÃ³cios por meio do novo Model Context Protocol (MCP).
-
-ðŸ“¦ Ã‰ como um n8n para agentes de raciocÃ­nio â€” mas com seguranÃ§a de nÃ­vel corporativo, avaliaÃ§Ãµes integradas e widgets prontos para implantaÃ§Ã£o.
-
-ðŸ’¡ Neste novo tutorial, eu explico por que o Agent Builder da OpenAI Ã© um divisor de Ã¡guas e como ele se compara ao n8n e ao Google Opal â€” alÃ©m de:
-â–¶ï¸ Construiremos juntos 3 agentes reais (sem necessidade de codificaÃ§Ã£o):
-â€¢ Um Gerente Financeiro que gerencia despesas e protege dados sensÃ­veis usando Guardrails.
-â€¢ Um Assistente Executivo que prioriza tarefas e resume resultados com widgets.
-â€¢ Um Agente de Suporte ao Cliente que busca respostas na sua base de conhecimento com a clareza do estilo GPT.
-
-Seja vocÃª um fundador, um profissional de marketing ou um especialista em automaÃ§Ã£o â€” este Ã© o prÃ³ximo salto.
+Exibir erro do Guardrails ao detectar uma violaêÂ§êÂ£o
 
 ---
 
-**ARCKHÉ** Â· 2025-10-12
+**ARCKHê** êÂ· 2025-10-12
+
+IA Visual Sem CêÂ³digo com o OpenAI Agent Builder ê°Å¸Å¡â¬
+Se vocêÂª jêÂ¡ usou ferramentas como n8n, Zapier ou atêÂ© o novo Opal do Google, jêÂ¡ sabe o quanto a automaêÂ§êÂ£o visual pode ser poderosa.
+
+Agora imagine a OpenAI ê¢â¬â a equipe por trêÂ¡s do ChatGPT ê¢â¬â lanêÂ§ando seu prêÂ³prio construtor nativo de agentes de IA, com sistema de arrastar e soltar, conectado diretamente ao GPT-4, êÂ s suas APIs e êÂ  lêÂ³gica real de negêÂ³cios por meio do novo Model Context Protocol (MCP).
+
+ê°Å¸âÂ¦ êâ° como um n8n para agentes de raciocêÂ­nio ê¢â¬â mas com seguranêÂ§a de nêÂ­vel corporativo, avaliaêÂ§êÂµes integradas e widgets prontos para implantaêÂ§êÂ£o.
+
+ê°Å¸âÂ¡ Neste novo tutorial, eu explico por que o Agent Builder da OpenAI êÂ© um divisor de êÂ¡guas e como ele se compara ao n8n e ao Google Opal ê¢â¬â alêÂ©m de:
+ê¢âÂ¶ê¯Â¸Â Construiremos juntos 3 agentes reais (sem necessidade de codificaêÂ§êÂ£o):
+ê¢â¬Â¢ Um Gerente Financeiro que gerencia despesas e protege dados sensêÂ­veis usando Guardrails.
+ê¢â¬Â¢ Um Assistente Executivo que prioriza tarefas e resume resultados com widgets.
+ê¢â¬Â¢ Um Agente de Suporte ao Cliente que busca respostas na sua base de conhecimento com a clareza do estilo GPT.
+
+Seja vocêÂª um fundador, um profissional de marketing ou um especialista em automaêÂ§êÂ£o ê¢â¬â este êÂ© o prêÂ³ximo salto.
+
+---
+
+**ARCKHê** êÂ· 2025-10-12
 
 https://www.youtube.com/watch?v=tT-a0llkHfM
 Midia: MessageMediaWebPage
 
 ---
 
-**ARCKHÉ** Â· 2025-10-12
+**ARCKHê** êÂ· 2025-10-12
 
 https://chatgpt.com/c/68eb2161-e1a4-8331-87fc-61f7db424184
 Midia: MessageMediaWebPage
