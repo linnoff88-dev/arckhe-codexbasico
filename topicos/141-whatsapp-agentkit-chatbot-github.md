@@ -30,7 +30,7 @@ Aqui vai o passo a passo **mais simples possível** 👇
 ### 1. Baixar o projeto
 
 1. Acesse:
-   [https://github.com/inematds/whatsapp-agentkit](https://github.com/inematds/whatsapp-agentkit)
+   [https://github.com/linnoff88-dev/arckhe-whatsapp-agentkit](https://github.com/linnoff88-dev/arckhe-whatsapp-agentkit)
 2. Clique em **Code → Download ZIP**
 3. Extraia o arquivo em uma pasta do seu computador (por exemplo, área de trabalho).
 
@@ -191,7 +191,7 @@ Ele utiliza o **whatsapp-web.js** para comunicação em tempo real e o **AgentKi
 
 **1. Clonar o repositório**
 
-```git clone https://github.com/inematds/whatsapp-agentkit.git
+```git clone https://github.com/linnoff88-dev/arckhe-whatsapp-agentkit.git
 cd whatsapp-agentkit```
 
 **2. Instalar dependências**
@@ -289,7 +289,7 @@ Midia: MessageMediaWebPage
 
 **INEMA** · 2025-10-13
 
-https://github.com/inematds/whatsapp-agentkit
+https://github.com/linnoff88-dev/arckhe-whatsapp-agentkit
 Midia: MessageMediaWebPage
 
 ---

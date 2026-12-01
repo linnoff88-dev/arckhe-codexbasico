@@ -131,7 +131,7 @@
 - [Whatsapp-AgentKit ChatBot GitHub](https://platform.openai.com/agent-builder/edit?version=draft&workflow=wf_68ec965881ec8190870f6f3ad43e078f05ae0498013d73a7)
   > Tópico: Whatsapp-AgentKit ChatBot GitHub · 2025-10-13
 
-- [Whatsapp-AgentKit ChatBot GitHub](https://github.com/inematds/whatsapp-agentkit)
+- [Whatsapp-AgentKit ChatBot GitHub](https://github.com/linnoff88-dev/arckhe-whatsapp-agentkit)
   > Tópico: Whatsapp-AgentKit ChatBot GitHub · 2025-10-13
 
 - [A **API Key** você pega em: ](https://platform.openai.com)
@@ -140,7 +140,7 @@
 - [A **API Key** você pega em: https://platform.openai.com](](https://platform.openai.com/)
   > Tópico: Whatsapp-AgentKit ChatBot GitHub · 2025-10-13
 
-- [```git clone](https://github.com/inematds/whatsapp-agentkit.git)
+- [```git clone](https://github.com/linnoff88-dev/arckhe-whatsapp-agentkit.git)
   > Tópico: Whatsapp-AgentKit ChatBot GitHub · 2025-10-13
 
 - [Whatsapp-AgentKit ChatBot GitHub](https://chatgpt.com/c/68ec6d18-8554-8326-a653-1e17df130443)
