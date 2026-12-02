@@ -20,7 +20,7 @@ Com base de fados SQLite com ALM ativada tudo dentro do planejado.
 
 ---
 
-**ARCKHê** êÂ· 2026-05-15
+**ARCKHÉ** êÂ· 2026-05-15
 
 emanalmente
 
@@ -72,7 +72,7 @@ Midia: MessageMediaWebPage
 
 ---
 
-**ARCKHê** êÂ· 2026-05-15
+**ARCKHÉ** êÂ· 2026-05-15
 
 No Codex, esses nomes de agentes diversos existem, mas **nêÂ£o sêÂ£o todos botêÂµes separados**. Na prêÂ¡tica, vocêÂª cria e executa ê¢â¬Åagentesê¢â¬Â de trêÂªs jeitos:
 
@@ -213,7 +213,7 @@ Um **background agent** êÂ© um agente rodando em segundo plano enquanto voc
 
 ---
 
-**ARCKHê** êÂ· 2026-05-15
+**ARCKHÉ** êÂ· 2026-05-15
 
 As **skills globais** e **skills locais** se diferenciam pelo **lugar onde ficam salvas** e pelo **alcance de uso**.
 
@@ -320,7 +320,7 @@ A skill "atualizar dashboard de comentêÂ¡rios do YouTube" deve ser local.``
 
 ---
 
-**ARCKHê** êÂ· 2026-05-15
+**ARCKHÉ** êÂ· 2026-05-15
 
 **Uso de modelos e nêÂ­veis de raciocêÂ­ni
 
@@ -337,7 +337,7 @@ Alerta que usar ê¢â¬Åextra highê¢â¬Â em tarefas simples pode g
 
 ---
 
-**ARCKHê** êÂ· 2026-05-15
+**ARCKHÉ** êÂ· 2026-05-15
 
 **Pets do Codex**
 
@@ -355,7 +355,7 @@ O pet pode ser trocado nas configuraêÂ§êÂµes de aparêÂªncia.
 
 ---
 
-**ARCKHê** êÂ· 2026-05-15
+**ARCKHÉ** êÂ· 2026-05-15
 
 **Personalidade do Codex**
 
@@ -374,7 +374,7 @@ Recomenda esse modo para trabalho produtivo.
 
 ---
 
-**ARCKHê** êÂ· 2026-05-15
+**ARCKHÉ** êÂ· 2026-05-15
 
 **Side chat
 
@@ -391,7 +391,7 @@ Recomenda esse modo para trabalho produtivo.
 
 ---
 
-**ARCKHê** êÂ· 2026-05-15
+**ARCKHÉ** êÂ· 2026-05-15
 
 **Comandos com / e referêÂªncias com @**
 
@@ -411,7 +411,7 @@ Isso ajuda a apontar exatamente qual arquivo, ferramenta ou contexto o Codex dev
 
 ---
 
-**ARCKHê** êÂ· 2026-05-15
+**ARCKHÉ** êÂ· 2026-05-15
 
 **Arquivo ****agents.md**
 
@@ -432,7 +432,7 @@ A comparaêÂ§êÂ£o feita êÂ© com o arquivo **claude.md** usado no C
 
 ---
 
-**ARCKHê** êÂ· 2026-05-15
+**ARCKHÉ** êÂ· 2026-05-15
 
 contexto, arquivos, histêÂ³rico e tarefas separados.
 
@@ -508,7 +508,7 @@ A extensêÂ£o coloca o Codex dentro do editor, êÂºtil para trabalhar di
 
 ---
 
-**ARCKHê** êÂ· 2026-05-15
+**ARCKHÉ** êÂ· 2026-05-15
 
 ## 1. O que êÂ© o Codex
 
@@ -619,13 +619,13 @@ Midia: MessageMediaWebPage
 
 ---
 
-**ARCKHê** êÂ· 2026-05-15
+**ARCKHÉ** êÂ· 2026-05-15
 
 Codex ConheêÂ§a 97%
 
 ---
 
-**ARCKHê** êÂ· 2026-05-15
+**ARCKHÉ** êÂ· 2026-05-15
 
 https://chatgpt.com/c/6a0680ee-2d78-832c-90c2-1cf70b92818c
 Midia: MessageMediaWebPage

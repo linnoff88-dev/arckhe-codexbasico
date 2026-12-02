@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-05-12
+**ARCKHÉ** êÂ· 2026-05-12
 
 virar genêÂ©rico.
 
@@ -104,7 +104,7 @@ Para mim, a frase prêÂ¡tica que resume tudo êÂ©:
 
 ---
 
-**ARCKHê** êÂ· 2026-05-12
+**ARCKHÉ** êÂ· 2026-05-12
 
 DêÂ¡ para tirar **muita coisa prêÂ¡tica** dessa entrevista. O ponto principal êÂ©: a OpenAI estêÂ¡ dizendo que a prêÂ³xima fase nêÂ£o êÂ© ê¢â¬ÅIA que responde perguntasê¢â¬Â, mas **IA que executa tarefas, usa ferramentas, conhece contexto e trabalha como agente**.
 
@@ -219,7 +219,7 @@ Eles reconhecem que a IA ainda pode parecer ê¢â¬Åsem almaê¢â¬Â
 
 ---
 
-**ARCKHê** êÂ· 2026-05-12
+**ARCKHÉ** êÂ· 2026-05-12
 
 k
 
@@ -255,7 +255,7 @@ O tema central êÂ© que a OpenAI estêÂ¡ mudando de uma empresa focada e
 
 ---
 
-**ARCKHê** êÂ· 2026-05-12
+**ARCKHÉ** êÂ· 2026-05-12
 
 de capacidade computacional possêÂ­vel, embora possa trocar locais ou escolhas têÂ©cnicas especêÂ­ficas.
 
@@ -323,7 +323,7 @@ Sam e Greg defendem que AGI nêÂ£o deve ser vitêÂ³ria de uma pessoa, em
 
 ---
 
-**ARCKHê** êÂ· 2026-05-12
+**ARCKHÉ** êÂ· 2026-05-12
 
 26. Acesso êÂ  computaêÂ§êÂ£o como justiêÂ§a social
 
@@ -383,7 +383,7 @@ Sam rejeita a ideia de que a OpenAI estaria recuando em infraestrutura. Ele diz 
 
 ---
 
-**ARCKHê** êÂ· 2026-05-12
+**ARCKHÉ** êÂ· 2026-05-12
 
 e o ser humano precisar se adaptar êÂ  linguagem da mêÂ¡quina, a mêÂ¡quina passarêÂ¡ a se adaptar êÂ  intenêÂ§êÂ£o humana.
 
@@ -443,7 +443,7 @@ Sam apresenta cenêÂ¡rios possêÂ­veis: um em que todos melhoram muito, 
 
 ---
 
-**ARCKHê** êÂ· 2026-05-12
+**ARCKHÉ** êÂ· 2026-05-12
 
 ## Resumo por têÂ³picos
 
@@ -497,14 +497,14 @@ Greg defende que ler sobre IA pode parecer assustador ou abstrato, mas usar IA �
 
 ---
 
-**ARCKHê** êÂ· 2026-05-12
+**ARCKHÉ** êÂ· 2026-05-12
 
 https://youtu.be/w-FneY8JsRo
 Midia: MessageMediaWebPage
 
 ---
 
-**ARCKHê** êÂ· 2026-05-12
+**ARCKHÉ** êÂ· 2026-05-12
 
 https://chatgpt.com/c/6a011848-f2c8-8327-a294-d59b025d68ed
 Midia: MessageMediaWebPage

@@ -4,14 +4,14 @@
 
 ---
 
-**ARCKHê** êÂ· 2025-10-09
+**ARCKHÉ** êÂ· 2025-10-09
 
 https://www.youtube.com/watch?v=KpZYZwaHBc0
 Midia: MessageMediaWebPage
 
 ---
 
-**ARCKHê** êÂ· 2025-10-09
+**ARCKHÉ** êÂ· 2025-10-09
 
 Resumo completo e estruturado do vêÂ­deo ê¢â¬ÅComo usar o Codex CLI para iniciantesê¢â¬Â
 
@@ -111,7 +111,7 @@ Resumo completo e estruturado do vêÂ­deo ê¢â¬ÅComo usar o Codex CL
 
 ---
 
-**ARCKHê** êÂ· 2025-10-09
+**ARCKHÉ** êÂ· 2025-10-09
 
 https://github.com/openai/codex
 https://gitingest.com/openai/codex
@@ -119,14 +119,14 @@ Midia: MessageMediaWebPage
 
 ---
 
-**ARCKHê** êÂ· 2025-10-09
+**ARCKHÉ** êÂ· 2025-10-09
 
 https://gitingest.com/wshobson/agents
 Midia: MessageMediaWebPage
 
 ---
 
-**ARCKHê** êÂ· 2025-10-09
+**ARCKHÉ** êÂ· 2025-10-09
 
 Links:
 PêÂ¡gina de InstalaêÂ§êÂ£o do Codex: [https://openai.com/codex/](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbUlFLUplU2pkU2dEOTRtQnlrUk04SFF2VFVSd3xBQ3Jtc0trMmxRTmUxYmtCcjNyT0c4d2lxV1NFWmtRY3FNMEt2T0Jqd1ZaTncxWGZiQzVKX3VjVDJWTmQ1dGdVUWlwLXN0bFNnVzhDNURySTlEN1dXbXpMYlZXeTlKb3hlRmJkMDJrVXJreUY1YWF1VDZ2UWcyMA&q=https%3A%2F%2Fopenai.com%2Fcodex%2F&v=KpZYZwaHBc0)
@@ -135,13 +135,13 @@ Midia: MessageMediaWebPage
 
 ---
 
-**ARCKHê** êÂ· 2025-10-09
+**ARCKHÉ** êÂ· 2025-10-09
 
 **Como usar o Codex CLI para iniciantes**
 
 ---
 
-**ARCKHê** êÂ· 2025-10-09
+**ARCKHÉ** êÂ· 2025-10-09
 
 https://chatgpt.com/c/68e83eef-c760-832f-a8d0-361f8741bc87
 Midia: MessageMediaWebPage

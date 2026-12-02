@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-05-23
+**ARCKHÉ** êÂ· 2026-05-23
 
 correta
 - registrar atividade no log
@@ -17,7 +17,7 @@ O jeito certo êÂ© pensar as**sim: primeiro vocêÂª configura os arquivo
 
 ---
 
-**ARCKHê** êÂ· 2026-05-23
+**ARCKHÉ** êÂ· 2026-05-23
 
 VocêÂª usa assim: **entra no Codex, cria um projeto, cola um prompt mestre pedindo para ele criar os arquivos do sistema, depois manda tarefas para cada agente.**
 
@@ -170,7 +170,7 @@ Regras:
 
 ---
 
-**ARCKHê** êÂ· 2026-05-23
+**ARCKHÉ** êÂ· 2026-05-23
 
 O sistema deixa/cria vêÂ¡rios **arquivos organizados dentro do projeto**, cada um com uma funêÂ§êÂ£o especêÂ­fica:
 
@@ -205,7 +205,7 @@ Em resumo: O Codex monta uma estrutura completa de arquivos para a operaêÂ§
 
 ---
 
-**ARCKHê** êÂ· 2026-05-23
+**ARCKHÉ** êÂ· 2026-05-23
 
 Resultado final do sistema**
 O fluxo cria uma equipe de marketing com IA composta por pesquisa, estratêÂ©gia, copy, dados e coordenaêÂ§êÂ£o de campanha, tudo funcionando de forma integrada.
@@ -215,7 +215,7 @@ O Codex pode ser usado para montar uma equipe de marketing autêÂ´noma, capa
 
 ---
 
-**ARCKHê** êÂ· 2026-05-23
+**ARCKHÉ** êÂ· 2026-05-23
 
 **1. AtualizaêÂ§êÂ£o do Codex**
 O Codex deixou de ser apenas uma ferramenta de programaêÂ§êÂ£o e passou a funcionar como uma plataforma para criar fluxos de trabalho com mêÂºltiplos agentes de IA.
@@ -281,7 +281,7 @@ O sistema nêÂ£o apenas executa tarefas, mas tambêÂ©m registra falhas, 
 
 ---
 
-**ARCKHê** êÂ· 2026-05-23
+**ARCKHÉ** êÂ· 2026-05-23
 
 Construa uma equipe completa de marketing com IA dentro do Codex
 
@@ -317,7 +317,7 @@ Este êÂ© um dos sistemas autêÂ´nomos de IA mais prêÂ¡ticos que j�
 
 ---
 
-**ARCKHê** êÂ· 2026-05-23
+**ARCKHÉ** êÂ· 2026-05-23
 
 https://chatgpt.com/c/6a11ecf7-01e8-8327-ac84-1dac2fa4a724
 Midia: MessageMediaWebPage

@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-03-29
+**ARCKHÉ** êÂ· 2026-03-29
 
 Se vocêÂª quer parar de confirmar comandos toda hora no Codex CLI, use uma polêÂ­tica de aprovaêÂ§êÂ£o menos restritiva. 
 
@@ -47,13 +47,13 @@ Se vocêÂª quer parar de confirmar comandos toda hora no Codex CLI, use uma 
 
 ---
 
-**ARCKHê** êÂ· 2026-03-29
+**ARCKHÉ** êÂ· 2026-03-29
 
 ele vai gerar um link vc abre ele na tua maquina autentica, e ele vai pedir o condigo abaixo  e ai libera
 
 ---
 
-**ARCKHê** êÂ· 2026-03-29
+**ARCKHÉ** êÂ· 2026-03-29
 
 codex login --device-authth 
 
@@ -62,7 +62,7 @@ codex login --device-authth
 
 ---
 
-**ARCKHê** êÂ· 2026-03-29
+**ARCKHÉ** êÂ· 2026-03-29
 
 Run 'docker run --help' for more information
 nmaldaner@spark-922b:~/projetos/paperclip$   docker run --rm -it \
@@ -107,7 +107,7 @@ Successfully logged in
 
 ---
 
-**ARCKHê** êÂ· 2026-03-19
+**ARCKHÉ** êÂ· 2026-03-19
 
 No Codex CLI, o mais comum êÂ© usar:
 
@@ -167,7 +167,7 @@ Quero preparar um ambiente com mêÂºltiplas IAs, desde Claude Code, Codex , 
 
 ---
 
-**ARCKHê** êÂ· 2026-02-20
+**ARCKHÉ** êÂ· 2026-02-20
 
 npm install -g @openai/codex
 
@@ -176,7 +176,7 @@ sudo npm install -g @openai/codex
 
 ---
 
-**ARCKHê** êÂ· 2025-11-21
+**ARCKHÉ** êÂ· 2025-11-21
 
 winget install --id Git.Git -e --source winget   
 
@@ -184,19 +184,19 @@ instale o git se vc nao tem  com admin do powershell
 
 ---
 
-**ARCKHê** êÂ· 2025-11-21
+**ARCKHÉ** êÂ· 2025-11-21
 
 de direto ao repo  e la no final tem a chave, entao no inicio vai aparecer ela para copiar
 
 ---
 
-**ARCKHê** êÂ· 2025-11-21
+**ARCKHÉ** êÂ· 2025-11-21
 
 https://github.com/settings/tokenshttps://github.com/settings/tokens
 
 ---
 
-**ARCKHê** êÂ· 2025-11-21
+**ARCKHÉ** êÂ· 2025-11-21
 
 para usar  entre como CODEX 
 
@@ -206,7 +206,7 @@ entao  crie repositorio,  copie o link,  o usuario e o token
 
 ---
 
-**ARCKHê** êÂ· 2025-11-21
+**ARCKHÉ** êÂ· 2025-11-21
 
 codex generate --model gpt-5.1-codex --prompt "Criar API Flask com 3 endpoints"
 
@@ -215,7 +215,7 @@ para mandar comando em linha ,  isso êÂ© bom para automaêÂ§êÂ£o
 
 ---
 
-**ARCKHê** êÂ· 2025-11-21
+**ARCKHÉ** êÂ· 2025-11-21
 
 codex chat
 
@@ -224,7 +224,7 @@ se quer bater papo
 
 ---
 
-**ARCKHê** êÂ· 2025-11-21
+**ARCKHÉ** êÂ· 2025-11-21
 
 caso nao fez login pode tentar este comando
 
@@ -232,7 +232,7 @@ codex auth login
 
 ---
 
-**ARCKHê** êÂ· 2025-11-21
+**ARCKHÉ** êÂ· 2025-11-21
 
 verifique  node -v  e npm -v
 
@@ -244,13 +244,13 @@ sudo npm install -g @openai/codex
 
 ---
 
-**ARCKHê** êÂ· 2025-11-21
+**ARCKHÉ** êÂ· 2025-11-21
 
 Clique para instalar tambem as dependencias como por exemplo o phyton ...
 
 ---
 
-**ARCKHê** êÂ· 2025-11-21
+**ARCKHÉ** êÂ· 2025-11-21
 
 A soluêÂ§êÂ£o depende do seu sistema operacional. Aqui vai o passo-a-passo certinho:
 
@@ -322,6 +322,6 @@ Midia: MessageMediaWebPage
 
 ---
 
-**ARCKHê** êÂ· 2025-11-21
+**ARCKHÉ** êÂ· 2025-11-21
 
 Instalando o Codex CLI - NPM

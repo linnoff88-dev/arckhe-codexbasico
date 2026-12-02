@@ -1,4 +1,4 @@
-# ARCKHê.Codex ê¢â¬â Base de Conhecimento
+# ARCKHÉ.Codex ê¢â¬â Base de Conhecimento
 
 > Canal: https://t.me/c/3053650449
 > ExtraêÂ§êÂ£o: 2026-05-26

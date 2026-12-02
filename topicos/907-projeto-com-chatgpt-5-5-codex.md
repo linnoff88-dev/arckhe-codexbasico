@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-05-14
+**ARCKHÉ** êÂ· 2026-05-14
 
 changes
 
@@ -122,7 +122,7 @@ Midia: MessageMediaWebPage
 
 ---
 
-**ARCKHê** êÂ· 2026-05-14
+**ARCKHÉ** êÂ· 2026-05-14
 
 ## 1. Para subagentes: vocêÂª pede explicitamente no prompt
 
@@ -245,7 +245,7 @@ A skill deve revisar:
 
 ---
 
-**ARCKHê** êÂ· 2026-05-14
+**ARCKHÉ** êÂ· 2026-05-14
 
 Frontend.
 * Backend.
@@ -400,7 +400,7 @@ Essa êÂ© a nova habilidade central:
 
 ---
 
-**ARCKHê** êÂ· 2026-05-14
+**ARCKHÉ** êÂ· 2026-05-14
 
 mpreensêÂ­vel?
 * A IA alterou apenas o necessêÂ¡rio?
@@ -571,7 +571,7 @@ Uma formaêÂ§êÂ£o completa poderia ter estes mêÂ³dulos:
 
 ---
 
-**ARCKHê** êÂ· 2026-05-14
+**ARCKHÉ** êÂ· 2026-05-14
 
 s e hierarquia.
 5. Criar variaêÂ§êÂµes para desktop e mobile.
@@ -733,7 +733,7 @@ Checklist de revisêÂ£o:
 
 ---
 
-**ARCKHê** êÂ· 2026-05-14
+**ARCKHÉ** êÂ· 2026-05-14
 
 # Codex Masterclass: Como Construir Produtos Completos com Agentes de IA
 
@@ -852,7 +852,7 @@ O processo pode ser:
 
 ---
 
-**ARCKHê** êÂ· 2026-05-14
+**ARCKHÉ** êÂ· 2026-05-14
 
 **êâ° praticamente uma masterclass/tutorial completo**
 
@@ -873,7 +873,7 @@ Fluxo inteiro de criaêÂ§êÂ£o de app com IA:
 
 ---
 
-**ARCKHê** êÂ· 2026-05-14
+**ARCKHÉ** êÂ· 2026-05-14
 
 O ChatGPT 5.5 Codex como uma ferramenta de programaêÂ§êÂ£o com IA muito forte para criar aplicativos completos, mesmo para quem nêÂ£o sabe programar. O exemplo central êÂ© a construêÂ§êÂ£o de um app de investimentos em aêÂ§êÂµes, com interface, banco de dados, dados reais de mercado, portfêÂ³lio salvo e material de marketing.
 
@@ -887,7 +887,7 @@ No final, o app jêÂ¡ consegue salvar aêÂ§êÂµes, registrar quantid
 
 ---
 
-**ARCKHê** êÂ· 2026-05-14
+**ARCKHÉ** êÂ· 2026-05-14
 
 https://chatgpt.com/c/69f498b4-a660-832a-b0d7-66c853224a61
 Midia: MessageMediaWebPage

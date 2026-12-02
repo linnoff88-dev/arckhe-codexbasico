@@ -10,7 +10,7 @@ isto tem a ver com o CODEX ?
 
 ---
 
-**ARCKHê** êÂ· 2025-10-12
+**ARCKHÉ** êÂ· 2025-10-12
 
 ## HACKS PRêÂTICOS PARA O OPENAI AGENT BUILDER ê°Å¸Å¡â¬
 
@@ -130,7 +130,7 @@ isto tem a ver com o CODEX ?
 
 ---
 
-**ARCKHê** êÂ· 2025-10-12
+**ARCKHÉ** êÂ· 2025-10-12
 
 Resumo do vêÂ­deo
 
@@ -190,7 +190,7 @@ O vêÂ­deo encerra destacando que o futuro da IA nêÂ£o êÂ© apenas 
 
 ---
 
-**ARCKHê** êÂ· 2025-10-12
+**ARCKHÉ** êÂ· 2025-10-12
 
 ======================================================
 
@@ -229,7 +229,7 @@ Exibir resposta do agente, destacando as informaêÂ§êÂµes de contato.
 
 ---
 
-**ARCKHê** êÂ· 2025-10-12
+**ARCKHÉ** êÂ· 2025-10-12
 
 ===================================
 
@@ -292,7 +292,7 @@ Exibir resultado final com lista detalhada de tarefas e sugestêÂµes de tran
 
 ---
 
-**ARCKHê** êÂ· 2025-10-12
+**ARCKHÉ** êÂ· 2025-10-12
 
 3 Agentes de IA ê¢â¬â Novo Agent Builder da OpenAI
 
@@ -351,7 +351,7 @@ Exibir erro do Guardrails ao detectar uma violaêÂ§êÂ£o
 
 ---
 
-**ARCKHê** êÂ· 2025-10-12
+**ARCKHÉ** êÂ· 2025-10-12
 
 IA Visual Sem CêÂ³digo com o OpenAI Agent Builder ê°Å¸Å¡â¬
 Se vocêÂª jêÂ¡ usou ferramentas como n8n, Zapier ou atêÂ© o novo Opal do Google, jêÂ¡ sabe o quanto a automaêÂ§êÂ£o visual pode ser poderosa.
@@ -370,14 +370,14 @@ Seja vocêÂª um fundador, um profissional de marketing ou um especialista em
 
 ---
 
-**ARCKHê** êÂ· 2025-10-12
+**ARCKHÉ** êÂ· 2025-10-12
 
 https://www.youtube.com/watch?v=tT-a0llkHfM
 Midia: MessageMediaWebPage
 
 ---
 
-**ARCKHê** êÂ· 2025-10-12
+**ARCKHÉ** êÂ· 2025-10-12
 
 https://chatgpt.com/c/68eb2161-e1a4-8331-87fc-61f7db424184
 Midia: MessageMediaWebPage

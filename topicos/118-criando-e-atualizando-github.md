@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2025-10-12
+**ARCKHÉ** êÂ· 2025-10-12
 
 Se vocêÂª estiver usando o **Codex (OpenAI Codex CLI)**, o processo êÂ© praticamente o mesmo do Claude Code, mas com **alguns ajustes no terminal do Codex**, pois ele jêÂ¡ vem integrado ao GitHub em muitos casos.
 Aqui vai o passo a passo especêÂ­fico para **atualizar um projeto Codex no GitHub**:

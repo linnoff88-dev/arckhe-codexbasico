@@ -4,21 +4,21 @@
 
 ---
 
-**ARCKHê** êÂ· 2025-10-13
+**ARCKHÉ** êÂ· 2025-10-13
 
 https://github.com/openai/openai-chatkit-starter-app
 Midia: MessageMediaWebPage
 
 ---
 
-**ARCKHê** êÂ· 2025-10-13
+**ARCKHÉ** êÂ· 2025-10-13
 
 https://platform.openai.com/agent-builder/edit?version=draft&workflow=wf_68ec965881ec8190870f6f3ad43e078f05ae0498013d73a7
 Midia: MessageMediaWebPage
 
 ---
 
-**ARCKHê** êÂ· 2025-10-13
+**ARCKHÉ** êÂ· 2025-10-13
 
 **DêÂ¡ para usar sêÂ³ baixando o `download.zip`**, sem precisar usar Git nem comandos no terminal, mas hêÂ¡ **duas coisinhas que precisam ser feitas direito** para tudo funcionar.
 Aqui vai o passo a passo **mais simples possêÂ­vel** ê°Å¸ââ¡
@@ -146,7 +146,7 @@ Midia: MessageMediaWebPage
 
 ---
 
-**ARCKHê** êÂ· 2025-10-13
+**ARCKHÉ** êÂ· 2025-10-13
 
 Com base no relatêÂ³rio **RELATORIO_SISTEMA.md**, segue o texto atualizado explicando **a nova soluêÂ§êÂ£o do WhatsApp AgentKit**, com uma explicaêÂ§êÂ£o clara de **como ela funciona, como instalar e como usar**:
 
@@ -287,14 +287,14 @@ Midia: MessageMediaWebPage
 
 ---
 
-**ARCKHê** êÂ· 2025-10-13
+**ARCKHÉ** êÂ· 2025-10-13
 
 https://github.com/linnoff88-dev/whatsapp-agentkit
 Midia: MessageMediaWebPage
 
 ---
 
-**ARCKHê** êÂ· 2025-10-13
+**ARCKHÉ** êÂ· 2025-10-13
 
 https://chatgpt.com/c/68ec6d18-8554-8326-a653-1e17df130443
 Midia: MessageMediaWebPage

@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-05-14
+**ARCKHÉ** êÂ· 2026-05-14
 
 A matêÂ©ria da Digiday diz que a OpenAI estêÂ¡ expandindo o piloto de anêÂºncios no ChatGPT para novos mercados, incluindo **Reino Unido, Brasil, JapêÂ£o, Coreia do Sul e MêÂ©xico**.
 
@@ -22,34 +22,34 @@ Minha leitura: para o Brasil, isso sinaliza que o ChatGPT pode comeêÂ§ar a 
 
 ---
 
-**ARCKHê** êÂ· 2026-05-10
+**ARCKHÉ** êÂ· 2026-05-10
 
 https://digiday.com/media-buying/expand-thoughtfully-openai-offers-chatgpt-ads-to-new-markets-including-the-u-k-brazil-and-japan/
 Midia: MessageMediaWebPage
 
 ---
 
-**ARCKHê** êÂ· 2026-05-10
+**ARCKHÉ** êÂ· 2026-05-10
 
 O piloto de anêÂºncios teria comeêÂ§ado em 9 de fevereiro de 2026. Segundo dados da AdClarity citados pela matêÂ©ria, o gasto mêÂ©dio mensal com anêÂºncios no ChatGPT estaria em torno de **US$ 109 milhêÂµes**, com potencial de chegar a **US$ 500 milhêÂµes ou mais**. Ainda assim, isso ficaria abaixo da meta de **US$ 2,5 bilhêÂµes** em receita publicitêÂ¡ria projetada pela OpenAI para o fim de 2026.
 
 ---
 
-**ARCKHê** êÂ· 2026-01-19
+**ARCKHÉ** êÂ· 2026-01-19
 
 developers.openai.com/commerce/specs/feed
 Midia: MessageMediaWebPage
 
 ---
 
-**ARCKHê** êÂ· 2026-01-19
+**ARCKHÉ** êÂ· 2026-01-19
 
 https://chatgpt.com/pt-BR/merchants/
 Midia: MessageMediaWebPage
 
 ---
 
-**ARCKHê** êÂ· 2026-01-19
+**ARCKHÉ** êÂ· 2026-01-19
 
 **Existem hoje (em ****2025/2026****) formulêÂ¡rios reais na internet relacionados ao ê¢â¬Åcadastro de produtos e serviêÂ§os para aparecer dentro do ecossistema da OpenAI/ChatGPTê¢â¬Â, mas nêÂ£o sêÂ£o simples anêÂºncios pagos como Google Ads**, e sim **programas especêÂ­ficos de integraêÂ§êÂ£o para comerciantes e produtos.** 
 Aqui estêÂ£o os caminhos *reais* que vocêÂª encontrou quando procuramos no site oficial da OpenAI:
@@ -109,14 +109,14 @@ Basicamente êÂ© uma ferramenta para marketing? Ou gpt sem anêÂºncios? 
 
 ---
 
-**ARCKHê** êÂ· 2026-01-18
+**ARCKHÉ** êÂ· 2026-01-18
 
 https://openai.com/pt-BR/index/our-approach-to-advertising-and-expanding-access/
 Midia: MessageMediaWebPage
 
 ---
 
-**ARCKHê** êÂ· 2026-01-18
+**ARCKHÉ** êÂ· 2026-01-18
 
 diz
 
@@ -205,7 +205,7 @@ O autor afirma que:
 
 ---
 
-**ARCKHê** êÂ· 2026-01-18
+**ARCKHÉ** êÂ· 2026-01-18
 
 ## 1. IntroduêÂ§êÂ£o de anêÂºncios no ChatGPT
 
@@ -350,7 +350,7 @@ Exemplo: em vez de ê¢â¬ÅanêÂºncioê¢â¬Â, o modelo
 
 ---
 
-**ARCKHê** êÂ· 2026-01-18
+**ARCKHÉ** êÂ· 2026-01-18
 
 O texto analisa como anêÂºncios podem ser integrados ao ChatGPT e por que isso pode mudar profundamente a experiêÂªncia do usuêÂ¡rio e o ecossistema de IA. Embora o autor discorde da adoêÂ§êÂ£o de anêÂºncios do ponto de vista do usuêÂ¡rio, ele explora como isso poderia funcionar tecnicamente.
 

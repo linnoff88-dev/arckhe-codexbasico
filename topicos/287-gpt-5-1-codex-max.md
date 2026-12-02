@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2025-11-20
+**ARCKHÉ** êÂ· 2025-11-20
 
 modelo que realmente pode substituir um dev jêÂºnior por um dia inteiroê¢â¬Â.
 
@@ -29,7 +29,7 @@ A melhoria de 30% em eficiêÂªncia de tokens = **25ê¢â¬â40% de ec
 
 ---
 
-**ARCKHê** êÂ· 2025-11-20
+**ARCKHÉ** êÂ· 2025-11-20
 
 **A OpenAI Acabou de LanêÂ§ar o GPT-5.1-Codex-Max 24 Horas Depois de o Gemini 3 Reivindicar a VitêÂ³ria ê°Å¸Å¡Â¨**
 
@@ -124,7 +124,7 @@ O modelo foi treinado com *pull requests* reais do GitHub, revisêÂµes de c�
 
 ---
 
-**ARCKHê** êÂ· 2025-11-20
+**ARCKHÉ** êÂ· 2025-11-20
 
 https://chatgpt.com/c/691eb19d-9e58-8004-9a01-da33f1d23451
 Midia: MessageMediaWebPage

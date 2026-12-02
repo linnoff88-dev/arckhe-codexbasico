@@ -2,9 +2,9 @@
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
-**Goal:** Criar um manual interativo do Codex CLI (bêÂ¡sico ê¢â â avanêÂ§ado) como `index.html` self-contained no GitHub Pages, no design system ARCKHê AI formato-curso-v2.
+**Goal:** Criar um manual interativo do Codex CLI (bêÂ¡sico ê¢â â avanêÂ§ado) como `index.html` self-contained no GitHub Pages, no design system ARCKHÉ AI formato-curso-v2.
 
-**Architecture:** `index.html` êÂºnico (auto-contido, sem build, abre em `file://` e GitHub Pages). ConteêÂºdo vem dos 1002 mensagens do ARCKHê.Codex jêÂ¡ extraêÂ­das em `~/projetos/arckhe-codexbasico/topicos/`. Design: dark premium êÂ¢mbar/ciano, 10 mêÂ³dulos em 3 nêÂ­veis progressivos, SVG futurista, theme toggle.
+**Architecture:** `index.html` êÂºnico (auto-contido, sem build, abre em `file://` e GitHub Pages). ConteêÂºdo vem dos 1002 mensagens do ARCKHÉ.Codex jêÂ¡ extraêÂ­das em `~/projetos/arckhe-codexbasico/topicos/`. Design: dark premium êÂ¢mbar/ciano, 10 mêÂ³dulos em 3 nêÂ­veis progressivos, SVG futurista, theme toggle.
 
 **Tech Stack:** HTML5 + Tailwind CSS CDN + JavaScript inline, sem dependêÂªncias externas alêÂ©m do CDN.
 
@@ -67,7 +67,7 @@ git add processar.js index.md curado/ topicos/ docs/
 
 - [ ] **Step 2: Criar repositêÂ³rio no GitHub**
 ```bash
-gh repo create codexbasico --public --description "Manual Codex CLI - do bêÂ¡sico ao avanêÂ§ado | ARCKHê AI"
+gh repo create codexbasico --public --description "Manual Codex CLI - do bêÂ¡sico ao avanêÂ§ado | ARCKHÉ AI"
 git remote add origin https://github.com/nmaldaner/codexbasico.git
 ```
 
@@ -92,15 +92,15 @@ Expected: `origin  https://github.com/nmaldaner/codexbasico.git (fetch)`
 <head>
   <!-- 1. Anti-FOUC PRIMEIRO -->
   <!-- 2. Tailwind CDN -->
-  <!-- 3. CSS ARCKHê (light mode + dark mode + bordas) -->
+  <!-- 3. CSS ARCKHÉ (light mode + dark mode + bordas) -->
   <!-- 4. SVG glow tokens CSS -->
 </head>
 <body class="bg-dark-900 text-neutral-100 min-h-screen">
-  <!-- NAV: Logo + ARCKHê AI + theme toggle -->
+  <!-- NAV: Logo + ARCKHÉ AI + theme toggle -->
   <!-- HERO: têÂ­tulo + subtitle + SVG futurista (fan-out agentes) -->
   <!-- PROGRESS BAR de nêÂ­vel (BêÂ¡sico / IntermediêÂ¡rio / AvanêÂ§ado) -->
   <!-- MêâDULOS: accordion por nêÂ­vel, conteêÂºdo expandêÂ­vel por mêÂ³dulo -->
-  <!-- FOOTER: ARCKHê AI + link Telegram -->
+  <!-- FOOTER: ARCKHÉ AI + link Telegram -->
 </body>
 ```
 
@@ -127,7 +127,7 @@ Expected: pêÂ¡gina abre no browser, dark mode por padrêÂ£o, theme togg
 - [ ] **Step 3: Verificar checklist formato-curso-v2**
 - [ ] BotêÂµes êÂ  esquerda (`justify-start`)
 - [ ] NêÂºmeros em cêÂ­rculo (nêÂ£o setas)
-- [ ] ARCKHê AI presente (`text-sky-400`)
+- [ ] ARCKHÉ AI presente (`text-sky-400`)
 - [ ] Light mode CSS completo
 - [ ] SVG futurista presente no hero
 - [ ] Theme toggle funcionando
@@ -170,14 +170,14 @@ Expected: `https://nmaldaner.github.io/codexbasico`
 
 **Spec coverage:**
 - ê¢Åâ¦ Manual bêÂ¡sico ê¢â â avanêÂ§ado (10 mêÂ³dulos em 3 nêÂ­veis)
-- ê¢Åâ¦ Design ARCKHê AI formato-curso-v2 (dark premium, êÂ¢mbar, ciano)
+- ê¢Åâ¦ Design ARCKHÉ AI formato-curso-v2 (dark premium, êÂ¢mbar, ciano)
 - ê¢Åâ¦ GitHub Pages (self-contained, sem build)
-- ê¢Åâ¦ ConteêÂºdo vem do ARCKHê.Codex Telegram extraêÂ­do
+- ê¢Åâ¦ ConteêÂºdo vem do ARCKHÉ.Codex Telegram extraêÂ­do
 
 **Erros crêÂ­ticos verificados:**
 - ê¢Åâ¦ BotêÂµes `justify-start` (nêÂ£o `justify-center`)
 - ê¢Åâ¦ NêÂºmeros em cêÂ­rculo (nêÂ£o setas)
-- ê¢Åâ¦ ARCKHê AI em `text-sky-400`
+- ê¢Åâ¦ ARCKHÉ AI em `text-sky-400`
 - ê¢Åâ¦ SVG futurista no hero
 - ê¢Åâ¦ Anti-FOUC PRIMEIRO no `<head>`
 - ê¢Åâ¦ Theme toggle funcionando

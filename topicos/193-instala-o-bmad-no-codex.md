@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2025-10-18
+**ARCKHÉ** êÂ· 2025-10-18
 
 Aqui estêÂ¡ o **passo a passo completo e atualizado** para instalar o **BMAD Method** localmente e integrêÂ¡-lo ao **Codex (CLI ou Web)** ê¢â¬â direto, funcional e conforme o documento oficial:
 

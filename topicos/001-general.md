@@ -19,14 +19,14 @@ no codex alguêÂ©m jêÂ¡ utiliza algum mêÂ©todo para evitar regress
 
 ---
 
-**ARCKHêTLGrupo** êÂ· 2026-02-24
+**ARCKHÉTLGrupo** êÂ· 2026-02-24
 
 ê°Å¸Å½â° Bem-vindo(a) ao grupo, Mattheus!
 
 ê¢Åâ¦ VocêÂª foi cadastrado automaticamente no sistema.
 
 ê¢Å¡Â ê¯Â¸Â IMPORTANTE: Para receber avisos sobre vencimento e renovaêÂ§êÂ£o, inicie uma conversa comigo:
-ê°Å¸ââ° @ARCKHêTLGrupobot (clique e aperte INICIAR)
+ê°Å¸ââ° @ARCKHÉTLGrupobot (clique e aperte INICIAR)
 
 Use /registrar para vincular seu email
 Use /status para verificar sua situaêÂ§êÂ£o
@@ -152,35 +152,35 @@ AlguêÂ©m sabe me dizer como trabalhar comandos com dependêÂªncia de pr
 
 ---
 
-**ARCKHêTLGrupo** êÂ· 2026-02-04
+**ARCKHÉTLGrupo** êÂ· 2026-02-04
 
 ê°Å¸Å½â° Bem-vindo(a) ao grupo, Armando!
 
 ê¢Åâ¦ VocêÂª foi cadastrado automaticamente no sistema.
 
 ê¢Å¡Â ê¯Â¸Â IMPORTANTE: Para receber avisos sobre vencimento e renovaêÂ§êÂ£o, inicie uma conversa comigo:
-ê°Å¸ââ° @ARCKHêTLGrupobot (clique e aperte INICIAR)
+ê°Å¸ââ° @ARCKHÉTLGrupobot (clique e aperte INICIAR)
 
 Use /registrar para vincular seu email
 Use /status para verificar sua situaêÂ§êÂ£o
 
 ---
 
-**ARCKHêTLGrupo** êÂ· 2026-02-01
+**ARCKHÉTLGrupo** êÂ· 2026-02-01
 
 ê°Å¸Å½â° Bem-vindo(a) ao grupo, Hicaro alves!
 
 ê¢Åâ¦ VocêÂª foi cadastrado automaticamente no sistema.
 
 ê¢Å¡Â ê¯Â¸Â IMPORTANTE: Para receber avisos sobre vencimento e renovaêÂ§êÂ£o, inicie uma conversa comigo:
-ê°Å¸ââ° @ARCKHêTLGrupobot (clique e aperte INICIAR)
+ê°Å¸ââ° @ARCKHÉTLGrupobot (clique e aperte INICIAR)
 
 Use /registrar para vincular seu email
 Use /status para verificar sua situaêÂ§êÂ£o
 
 ---
 
-**ARCKHêTLGrupo** êÂ· 2025-12-17
+**ARCKHÉTLGrupo** êÂ· 2025-12-17
 
 ê°Å¸Å½â° Bem-vindo(a) ao grupo, Rodrigo!
 
@@ -192,7 +192,7 @@ Use /status para verificar sua situaêÂ§êÂ£o a qualquer momento.
 
 ---
 
-**ARCKHêTLGrupo** êÂ· 2025-12-16
+**ARCKHÉTLGrupo** êÂ· 2025-12-16
 
 ê°Å¸Å½â° Bem-vindo(a) ao grupo, Rafael!
 
@@ -204,7 +204,7 @@ Use /status para verificar sua situaêÂ§êÂ£o a qualquer momento.
 
 ---
 
-**ARCKHêTLGrupo** êÂ· 2025-12-12
+**ARCKHÉTLGrupo** êÂ· 2025-12-12
 
 ê°Å¸Å½â° Bem-vindo(a) ao grupo, Tu!
 
@@ -216,7 +216,7 @@ Use /status para verificar sua situaêÂ§êÂ£o a qualquer momento.
 
 ---
 
-**ARCKHêTLGrupo** êÂ· 2025-12-12
+**ARCKHÉTLGrupo** êÂ· 2025-12-12
 
 ê°Å¸Å½â° Bem-vindo(a) ao grupo, Wesley!
 
