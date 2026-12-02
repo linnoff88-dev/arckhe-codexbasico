@@ -4,7 +4,7 @@
 
 **Goal:** Criar um manual interativo do Codex CLI (bêÂ¡sico ê¢â â avanêÂ§ado) como `index.html` self-contained no GitHub Pages, no design system ARCKHê AI formato-curso-v2.
 
-**Architecture:** `index.html` êÂºnico (auto-contido, sem build, abre em `file://` e GitHub Pages). ConteêÂºdo vem dos 1002 mensagens do ARCKHê.Codex jêÂ¡ extraêÂ­das em `~/projetos/codexbasico/topicos/`. Design: dark premium êÂ¢mbar/ciano, 10 mêÂ³dulos em 3 nêÂ­veis progressivos, SVG futurista, theme toggle.
+**Architecture:** `index.html` êÂºnico (auto-contido, sem build, abre em `file://` e GitHub Pages). ConteêÂºdo vem dos 1002 mensagens do ARCKHê.Codex jêÂ¡ extraêÂ­das em `~/projetos/arckhe-codexbasico/topicos/`. Design: dark premium êÂ¢mbar/ciano, 10 mêÂ³dulos em 3 nêÂ­veis progressivos, SVG futurista, theme toggle.
 
 **Tech Stack:** HTML5 + Tailwind CSS CDN + JavaScript inline, sem dependêÂªncias externas alêÂ©m do CDN.
 
@@ -13,7 +13,7 @@
 ## Mapa de Arquivos
 
 ```
-codexbasico/
+arckhe-codexbasico/
 ê¢âÅê¢ââ¬ê¢ââ¬ index.html                    ê¢â Â CRIAR: manual completo self-contained
 ê¢âÅê¢ââ¬ê¢ââ¬ processar.js                  ê¢â Â JêÂ EXISTE: gerador de MD a partir de out2/
 ê¢âÅê¢ââ¬ê¢ââ¬ topicos/                      ê¢â Â JêÂ EXISTE: 23 .md com conteêÂºdo curado
@@ -55,7 +55,7 @@ codexbasico/
 ## Task 1: Inicializar RepositêÂ³rio Git e GitHub
 
 **Files:**
-- Create: `codexbasico/.git/` (via git init)
+- Create: `arckhe-codexbasico/.git/` (via git init)
 - Create: GitHub repo `codexbasico` (via gh repo create)
 
 - [ ] **Step 1: Inicializar git**
@@ -82,7 +82,7 @@ Expected: `origin  https://github.com/nmaldaner/codexbasico.git (fetch)`
 ## Task 2: Criar `index.html` ê¢â¬â Manual Completo
 
 **Files:**
-- Create: `codexbasico/index.html`
+- Create: `arckhe-codexbasico/index.html`
 
 ### Estrutura HTML obrigatêÂ³ria (formato-curso-v2)
 
@@ -120,7 +120,7 @@ Cada mêÂ³dulo segue a estrutura:
 
 - [ ] **Step 2: Verificar abertura local**
 ```bash
-xdg-open /home/nmaldaner/projetos/codexbasico/index.html
+xdg-open /home/nmaldaner/projetos/arckhe-codexbasico/index.html
 ```
 Expected: pêÂ¡gina abre no browser, dark mode por padrêÂ£o, theme toggle funciona
 
@@ -152,7 +152,7 @@ git push -u origin main
 
 - [ ] **Step 2: Habilitar GitHub Pages**
 ```bash
-gh api repos/nmaldaner/codexbasico/pages -X POST \
+gh api repos/nmaldaner/arckhe-codexbasico/pages -X POST \
   -f source='{"branch":"main","path":"/"}'
 ```
 

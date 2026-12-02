@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Processa conteêÂºdo ARCKHê.Codex ê¢â â codexbasico/
+ * Processa conteêÂºdo ARCKHê.Codex ê¢â â arckhe-codexbasico/
  * Fonte: telegramtopicosindex/out2/3053650449/
  */
 
