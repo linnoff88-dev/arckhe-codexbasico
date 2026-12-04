@@ -1,10 +1,10 @@
-# Codex ConheêÂ§a 97%
+# Codex Conheça 97%
 
-> TêÂ³pico 934 êÂ· 15 mensagens êÂºteis de 31 totais
+> Tópico 934 · 15 mensagens úteis de 31 totais
 
 ---
 
-**Cristi** êÂ· 2026-05-25
+**Cristi** · 2026-05-25
 
 Poxa, que bacana ouvir isso.
 O problema do cliente foi exatamente o que?
@@ -12,7 +12,7 @@ Pode compartilhar?
 
 ---
 
-**Henrique S** êÂ· 2026-05-24
+**Henrique S** · 2026-05-24
 
 Usando. Criei um sisteminha bacana que resolve o problema de um cliente.
 
@@ -20,88 +20,88 @@ Com base de fados SQLite com ALM ativada tudo dentro do planejado.
 
 ---
 
-**ARCKHÉ** êÂ· 2026-05-15
+**ARCKHÉ AI** · 2026-05-15
 
 emanalmente
 
 Agenda:
-toda segunda-feira êÂ s 9h.
+toda segunda-feira às 9h.
 
 Tarefa:
-1. atualizar dependêÂªncias se for seguro;
+1. atualizar dependências se for seguro;
 2. rodar testes;
 3. rodar build;
 4. revisar erros recentes;
-5. gerar relatêÂ³rio em reports/weekly-review.md;
-6. se houver mudanêÂ§as, criar commit com mensagem clara.
+5. gerar relatório em reports/weekly-review.md;
+6. se houver mudanças, criar commit com mensagem clara.
 
-Use uma nova thread a cada execuêÂ§êÂ£o.
-Use raciocêÂ­nio mêÂ©dio.
-NêÂ£o faêÂ§a deploy sem minha aprovaêÂ§êÂ£o.
+Use uma nova thread a cada execução.
+Use raciocínio médio.
+Não faça deploy sem minha aprovação.
 ```
 
 ```
 
 ---
 
-## 13. Resumo rêÂ¡pido dos nomes
+## 13. Resumo rápido dos nomes
 
-| Nome             | O que êÂ©                                | Como usar                             |
+| Nome             | O que é                                | Como usar                             |
 | ---------------- | -------------------------------------- | ------------------------------------- |
 | Agente principal | O Codex coordenando a tarefa           | Chat/thread normal                    |
 | Agent thread     | Uma conversa/tarefa separada           | Nova thread no projeto                |
-| Worker agent     | Trabalhador para uma parte do trabalho | ê¢â¬ÅDivida em workersê¢â¬Â¦ê¢â¬Â                  |
-| Task agent       | Agente com tarefa especêÂ­fica           | ê¢â¬ÅCrie um task agent paraê¢â¬Â¦ê¢â¬Â            |
-| Subagente        | Agente especializado em paralelo       | ê¢â¬ÅUse subagentesê¢â¬Â¦ê¢â¬Â                     |
+| Worker agent     | Trabalhador para uma parte do trabalho | “Divida em workers…”                  |
+| Task agent       | Agente com tarefa específica           | “Crie um task agent para…”            |
+| Subagente        | Agente especializado em paralelo       | “Use subagentes…”                     |
 | Background agent | Agente rodando em segundo plano        | Thread/tarefa em background           |
-| Agente paralelo  | VêÂ¡rias tarefas ao mesmo tempo          | Threads, subagentes ou worktrees      |
-| AutomaêÂ§êÂ£o        | Tarefa agendada                        | Aba Automations                       |
-| Skill            | Receita reutilizêÂ¡vel                `   | /nome-da-`skill ou linguagem natural |
-| AGENTS.md        | InstruêÂ§êÂµes permanentes do projeto      | Arquivo no projeto                    |
+| Agente paralelo  | Várias tarefas ao mesmo tempo          | Threads, subagentes ou worktrees      |
+| Automação        | Tarefa agendada                        | Aba Automations                       |
+| Skill            | Receita reutilizável                `   | /nome-da-`skill ou linguagem natural |
+| AGENTS.md        | Instruções permanentes do projeto      | Arquivo no projeto                    |
 
-Minha recomendaêÂ§êÂ£o: comece us**ando threads + skills + autom**aêÂ§êÂµes. Depois que isso estiver claro, passe **para subagentes e wo**rkers para tarefas maiores.
+Minha recomendação: comece us**ando threads + skills + autom**ações. Depois que isso estiver claro, passe **para subagentes e wo**rkers para tarefas maiores.
 
-[1]: https://developers.openai.com/codex/app?utm_source=chatgpt.com "App ê¢â¬â Codex | OpenAI Developers"
-[2]: https://developers.openai.com/codex/cli?utm_source=chatgpt.com "CLI ê¢â¬â Codex | OpenAI Developers"
-[3]: https://developers.openai.com/codex/subagents?utm_source=chatgpt.com "Subagents ê¢â¬â Codex | OpenAI Developers"
-[4]: https://developers.openai.com/codex/app/worktrees?utm_source=chatgpt.com "Worktrees ê¢â¬â Codex app | OpenAI Developers"
-[5]: https://developers.openai.com/codex/app/automations?utm_source=chatgpt.com "Automations ê¢â¬â Codex app | OpenAI Developers"
-[6]: https://developers.openai.com/codex/skills?utm_source=chatgpt.com "Agent Skills ê¢â¬â Codex | OpenAI Developers"
-[7]: https://developers.openai.com/codex/guides/agents-md?utm_source=chatgpt.com "Custom instructions with AGENTS.md ê¢â¬â Codex | OpenAI Developers"
+[1]: https://developers.openai.com/codex/app?utm_source=chatgpt.com "App – Codex | OpenAI Developers"
+[2]: https://developers.openai.com/codex/cli?utm_source=chatgpt.com "CLI – Codex | OpenAI Developers"
+[3]: https://developers.openai.com/codex/subagents?utm_source=chatgpt.com "Subagents – Codex | OpenAI Developers"
+[4]: https://developers.openai.com/codex/app/worktrees?utm_source=chatgpt.com "Worktrees – Codex app | OpenAI Developers"
+[5]: https://developers.openai.com/codex/app/automations?utm_source=chatgpt.com "Automations – Codex app | OpenAI Developers"
+[6]: https://developers.openai.com/codex/skills?utm_source=chatgpt.com "Agent Skills – Codex | OpenAI Developers"
+[7]: https://developers.openai.com/codex/guides/agents-md?utm_source=chatgpt.com "Custom instructions with AGENTS.md – Codex | OpenAI Developers"
 Midia: MessageMediaWebPage
 
 ---
 
-**ARCKHÉ** êÂ· 2026-05-15
+**ARCKHÉ AI** · 2026-05-15
 
-No Codex, esses nomes de agentes diversos existem, mas **nêÂ£o sêÂ£o todos botêÂµes separados**. Na prêÂ¡tica, vocêÂª cria e executa ê¢â¬Åagentesê¢â¬Â de trêÂªs jeitos:
+No Codex, esses nomes de agentes diversos existem, mas **não são todos botões separados**. Na prática, você cria e executa “agentes” de três jeitos:
 
 1. **Thread / tarefa normal** no Codex.
 2. **Subagentes configurados** para tarefas especializadas.
-3. **AutomaêÂ§êÂµes** para rodar tarefas em horêÂ¡rio ou frequêÂªncia definida.
+3. **Automações** para rodar tarefas em horário ou frequência definida.
 
-A documentaêÂ§êÂ£o oficial diz que o Codex app foi feito para trabalhar com **threads em paralelo**, com suporte a worktrees, automaêÂ§êÂµes e Git. No Windows, ele tambêÂ©m suporta navegador interno, previews, plugins e skills. ([OpenAI Developers][1])
+A documentação oficial diz que o Codex app foi feito para trabalhar com **threads em paralelo**, com suporte a worktrees, automações e Git. No Windows, ele também suporta navegador interno, previews, plugins e skills. ([OpenAI Developers][1])
 
 ---
 
 ## 1. Agente principal
 
-O **agente principal** êÂ© o prêÂ³prio Codex rodando em um chat/thread.
+O **agente principal** é o próprio Codex rodando em um chat/thread.
 
-VocêÂª executa assim:
+Você executa assim:
 
 ```Abra este projeto e analise a estrutura.
-Depois crie um plano para melhorar a organizaêÂ§êÂ£o dos arquivos.
-NêÂ£o altere nada ainda; primeiro me mostre o plano.```
+Depois crie um plano para melhorar a organização dos arquivos.
+Não altere nada ainda; primeiro me mostre o plano.```
 
 Depois, quando gostar do plano:
 
 ```Pode executar o plano.
-FaêÂ§a as alteraêÂ§êÂµes, rode os testes e me mostre o resumo do que mudou.```
+Faça as alterações, rode os testes e me mostre o resumo do que mudou.```
 
-No terminal, o Codex CLI roda localmente e pode ler, alterar e executar cêÂ³digo dentro do diretêÂ³rio selecionado. Ele funciona em macOS, Windows e Linux. ([OpenAI Developers][2])
+No terminal, o Codex CLI roda localmente e pode ler, alterar e executar código dentro do diretório selecionado. Ele funciona em macOS, Windows e Linux. ([OpenAI Developers][2])
 
-Comando bêÂ¡sico:
+Comando básico:
 
 ```codex```
 
@@ -111,24 +111,24 @@ Isso abre o modo interativo no terminal.
 
 ## 2. Agent thread
 
-Uma **agent thread** êÂ© uma conversa/tarefa separada do Codex.
+Uma **agent thread** é uma conversa/tarefa separada do Codex.
 
 Pense assim:
 
 ```Thread 1: corrigir bugs
-Thread 2: criar documentaêÂ§êÂ£o
-Thread 3: revisar seguranêÂ§a
+Thread 2: criar documentação
+Thread 3: revisar segurança
 Thread 4: preparar deploy```
 
-No Codex app, vocêÂª pode abrir vêÂ¡rias threads dentro do mesmo projeto e deixar tarefas rodando em paralelo. A documentaêÂ§êÂ£o chama o app de uma experiêÂªncia para trabalhar com **Codex threads in parallel**. ([OpenAI Developers][1])
+No Codex app, você pode abrir várias threads dentro do mesmo projeto e deixar tarefas rodando em paralelo. A documentação chama o app de uma experiência para trabalhar com **Codex threads in parallel**. ([OpenAI Developers][1])
 
 Como criar:
 
-```Nova thread: revise o cêÂ³digo e encontre bugs potenciais.```
+```Nova thread: revise o código e encontre bugs potenciais.```
 
 Outra thread:
 
-```Nova thread: crie a documentaêÂ§êÂ£o têÂ©cnica deste projeto.```
+```Nova thread: crie a documentação técnica deste projeto.```
 
 Outra:
 
@@ -138,9 +138,9 @@ Outra:
 
 ## 3. Worker agent
 
-Um **worker agent** êÂ© um agente trabalhador que recebe uma parte especêÂ­fica do trabalho.
+Um **worker agent** é um agente trabalhador que recebe uma parte específica do trabalho.
 
-No Codex, vocêÂª pode pedir isso em linguagem natural:
+No Codex, você pode pedir isso em linguagem natural:
 
 ```Divida esta tarefa em 3 workers:
 
@@ -148,26 +148,26 @@ Worker 1: analisar a arquitetura do projeto.
 Worker 2: encontrar bugs e riscos.
 Worker 3: revisar testes e cobertura.
 
-Cada worker deve trabalhar separadamente e depois vocêÂª deve consolidar tudo em um êÂºnico relatêÂ³rio.```
+Cada worker deve trabalhar separadamente e depois você deve consolidar tudo em um único relatório.```
 
-Esse tipo de divisêÂ£o êÂ© parecido com subagentes: agentes especializados trabalhando em paralelo e depois juntando os resultados.
+Esse tipo de divisão é parecido com subagentes: agentes especializados trabalhando em paralelo e depois juntando os resultados.
 
 ---
 
 ## 4. Task agent
 
-Um **task agent** êÂ© um agente dedicado a uma tarefa especêÂ­fica.
+Um **task agent** é um agente dedicado a uma tarefa específica.
 
 Exemplos:
 
-```Crie um task agent para revisar apenas os arquivos de autenticaêÂ§êÂ£o.
-Ele deve procurar falhas de seguranêÂ§a, problemas de sessêÂ£o e validaêÂ§êÂ£o ruim.
+```Crie um task agent para revisar apenas os arquivos de autenticação.
+Ele deve procurar falhas de segurança, problemas de sessão e validação ruim.
 No final, traga uma lista priorizada.```
 
 ou:
 
-```Crie um task agent para gerar testes unitêÂ¡rios para os componentes principais.
-NêÂ£o altere a lêÂ³gica do app, apenas adicione testes.```
+```Crie um task agent para gerar testes unitários para os componentes principais.
+Não altere a lógica do app, apenas adicione testes.```
 
 Use task agents quando a tarefa tiver um objetivo bem definido.
 
@@ -175,45 +175,45 @@ Use task agents quando a tarefa tiver um objetivo bem definido.
 
 ## 5. Subagentes
 
-**Subagentes** sêÂ£o agentes especializados que o Codex pode disparar em paralelo e depois reunir os resultados em uma resposta sêÂ³. A documentaêÂ§êÂ£o oficial diz que subagentes ajudam especialmente em tarefas complexas e paralelizêÂ¡veis, como explorar uma codebase ou implementar um plano com mêÂºltiplas etapas. ([OpenAI Developers][3])
+**Subagentes** são agentes especializados que o Codex pode disparar em paralelo e depois reunir os resultados em uma resposta só. A documentação oficial diz que subagentes ajudam especialmente em tarefas complexas e paralelizáveis, como explorar uma codebase ou implementar um plano com múltiplas etapas. ([OpenAI Developers][3])
 
 Exemplo de prompt:
 
-```Use subagentes especializados para esta anêÂ¡lise:
+```Use subagentes especializados para esta análise:
 
 1. Subagente de arquitetura:
    - Entenda a estrutura do projeto.
-   - Identifique mêÂ³dulos principais.
+   - Identifique módulos principais.
 
 2. Subagente de bugs:
-   - Procure erros provêÂ¡veis.
+   - Procure erros prováveis.
    - Encontre edge cases.
 
 3. Subagente de testes:
-   - Veja quais partes nêÂ£o têÂªm testes.
-   - Sugira testes prioritêÂ¡rios.
+   - Veja quais partes não têm testes.
+   - Sugira testes prioritários.
 
-4. Subagente de documentaêÂ§êÂ£o:
+4. Subagente de documentação:
    - Verifique se README e docs explicam bem o projeto.
 
-Depois consolide os resultados em um plano êÂºnico de melhoria.```
+Depois consolide os resultados em um plano único de melhoria.```
 
-Esse êÂ© um bom formato porque vocêÂª define:
+Esse é um bom formato porque você define:
 
 * Nome do subagente.
 * Objetivo.
 * Escopo.
-* EntregêÂ¡vel final.
+* Entregável final.
 
 ---
 
 ## 6. Background agent
 
-Um **background agent** êÂ© um agente rodando em segundo plano enquanto vocêÂª faz outra
+Um **background agent** é um agente rodando em segundo plano enquanto você faz outra
 
 ---
 
-**ARCKHÉ** êÂ· 2026-05-15
+**ARCKHÉ AI** · 2026-05-15
 
 As **skills globais** e **skills locais** se diferenciam pelo **lugar onde ficam salvas** e pelo **alcance de uso**.
 
@@ -223,15 +223,15 @@ A **skill global** fica na pasta global do Codex, geralmente algo como:
 
 ```.codex/skills```
 
-ou dentro da pasta global de configuraêÂ§êÂ£o do Codex no seu usuêÂ¡rio.
+ou dentro da pasta global de configuração do Codex no seu usuário.
 
-Ela fica disponêÂ­vel para **todos os projetos**.
+Ela fica disponível para **todos os projetos**.
 
 Use quando a skill serve para qualquer contexto, por exemplo:
 
-* revisar cêÂ³digo;
-* gerar documentaêÂ§êÂ£o;
-* criar relatêÂ³rio;
+* revisar código;
+* gerar documentação;
+* criar relatório;
 * fazer QA com navegador;
 * analisar planilhas;
 * criar dashboards;
@@ -259,18 +259,18 @@ Exemplo:
       minha-skill/
         SKILL.md```
 
-ou algo parecido dentro do diretêÂ³rio do projeto.
+ou algo parecido dentro do diretório do projeto.
 
-Ela fica disponêÂ­vel **somente naquele projeto**.
+Ela fica disponível **somente naquele projeto**.
 
-Use quando a skill depende de regras, arquivos, APIs ou contexto daquele projeto especêÂ­fico.
+Use quando a skill depende de regras, arquivos, APIs ou contexto daquele projeto específico.
 
 Exemplos:
 
-* skill para analisar comentêÂ¡rios de um canal especêÂ­fico;
+* skill para analisar comentários de um canal específico;
 * skill que usa uma API key daquele projeto;
-* skill que conhece uma estrutura de pastas especêÂ­fica;
-* skill para atualizar um dashboard especêÂ­fico;
+* skill que conhece uma estrutura de pastas específica;
+* skill para atualizar um dashboard específico;
 * skill para rodar um fluxo interno daquele produto.
 
 Como pedir:
@@ -279,7 +279,7 @@ Como pedir:
 
 ou:
 
-```Crie essa skill apenas dentro deste projeto, nêÂ£o global.```
+```Crie essa skill apenas dentro deste projeto, não global.```
 
 ---
 
@@ -287,7 +287,7 @@ ou:
 
 Para criar global:
 
-```Crie uma skill global com esse workflow, disponêÂ­vel para todos os meus projetos no Codex.```
+```Crie uma skill global com esse workflow, disponível para todos os meus projetos no Codex.```
 
 Para criar local:
 
@@ -299,71 +299,71 @@ Para mover de local para global:
 
 Para mover de global para local:
 
-```Torne essa skill local deste projeto, porque ela sêÂ³ faz sentido aqui.```
+```Torne essa skill local deste projeto, porque ela só faz sentido aqui.```
 
-Para conferir onde ela estêÂ¡:
+Para conferir onde ela está:
 
-```Mostre onde essa skill foi salva e me diga se ela êÂ© global ou local.```
+```Mostre onde essa skill foi salva e me diga se ela é global ou local.```
 
 ---
 
 ## Regra simples
 
-Use **global** quando for uma habilidade reutilizêÂ¡vel em vêÂ¡rios projetos.
+Use **global** quando for uma habilidade reutilizável em vários projetos.
 
-Use **local** quando a habilidade depende do contexto de um projeto especêÂ­fico.
+Use **local** quando a habilidade depende do contexto de um projeto específico.
 
-Exemplo prêÂ¡tico:
+Exemplo prático:
 
-```A skill "revisar cêÂ³digo antes do commit" deve ser global.
-A skill "atualizar dashboard de comentêÂ¡rios do YouTube" deve ser local.```
+```A skill "revisar código antes do commit" deve ser global.
+A skill "atualizar dashboard de comentários do YouTube" deve ser local.```
 
 ---
 
-**ARCKHÉ** êÂ· 2026-05-15
+**ARCKHÉ AI** · 2026-05-15
 
-**Uso de modelos e nêÂ­veis de raciocêÂ­ni
+**Uso de modelos e níveis de raciocíni
 
-**Se recomenda nêÂ£o usar sempre o nêÂ­vel mais alto
+**Se recomenda não usar sempre o nível mais alto
 
-.SugestêÂ£o geral 
+.Sugestão geral 
 
 :**Medium:** bom para planejamento, brainstorming e tarefas normais
 .**High:** bom para builds maiores ou tarefas mais complexas
-.**Extra High:** usar quando hêÂ¡ bugs difêÂ­ceis ou problemas que o modelo nêÂ£o conseguiu resolver
-.**Fast:** ele quase nunca usa, porque pode consumir mais limite e normalmente nêÂ£o hêÂ¡ tanta pressa
+.**Extra High:** usar quando há bugs difíceis ou problemas que o modelo não conseguiu resolver
+.**Fast:** ele quase nunca usa, porque pode consumir mais limite e normalmente não há tanta pressa
 
-Alerta que usar ê¢â¬Åextra highê¢â¬Â em tarefas simples pode gerar overengineering.
+Alerta que usar “extra high” em tarefas simples pode gerar overengineering.
 
 ---
 
-**ARCKHÉ** êÂ· 2026-05-15
+**ARCKHÉ AI** · 2026-05-15
 
 **Pets do Codex**
 
-O ê¢â¬Åpetê¢â¬Â do Codex, uma pequena animaêÂ§êÂ£o que fica na tela.
+O “pet” do Codex, uma pequena animação que fica na tela.
 
-Apesar de ser um detalhe visual divertido, ele tambêÂ©m tem utilidade prêÂ¡tica:
+Apesar de ser um detalhe visual divertido, ele também tem utilidade prática:
 
-Mostra quando o Codex estêÂ¡ trabalhando.
-Mostra se hêÂ¡ sessêÂµes que precisam de atenêÂ§êÂ£o.
-Permite acompanhar atividades enquanto vocêÂª faz outras coisas.
+Mostra quando o Codex está trabalhando.
+Mostra se há sessões que precisam de atenção.
+Permite acompanhar atividades enquanto você faz outras coisas.
 
-O pet pode ser trocado nas configuraêÂ§êÂµes de aparêÂªncia.
+O pet pode ser trocado nas configurações de aparência.
 
 /pet  ativa e desativa
 
 ---
 
-**ARCKHÉ** êÂ· 2026-05-15
+**ARCKHÉ AI** · 2026-05-15
 
 **Personalidade do Codex**
 
 O comando /personality.
 
-Troca a personalidade de ê¢â¬Åfriendlyê¢â¬Â para ê¢â¬Åpragmaticê¢â¬Â.
+Troca a personalidade de “friendly” para “pragmatic”.
 
-A personalidade pragmêÂ¡tica êÂ© descrita como:
+A personalidade pragmática é descrita como:
 
 Mais direta.
 Mais concisa.
@@ -374,26 +374,26 @@ Recomenda esse modo para trabalho produtivo.
 
 ---
 
-**ARCKHÉ** êÂ· 2026-05-15
+**ARCKHÉ AI** · 2026-05-15
 
 **Side chat
 
-**êâ° possêÂ­vel abrir um chat lateral sem interromper a tarefa principal
+**É possível abrir um chat lateral sem interromper a tarefa principal
 
-.Isso êÂ© êÂºtil para
+.Isso é útil para
 
 :Fazer perguntas paralelas
-.Pedir atualizaêÂ§êÂµes
+.Pedir atualizações
 .Consultar contexto do projeto
-.NêÂ£o interromper uma execuêÂ§êÂ£o longa
+.Não interromper uma execução longa
 
 .O side chat continua tendo acesso ao contexto do projeto.
 
 ---
 
-**ARCKHÉ** êÂ· 2026-05-15
+**ARCKHÉ AI** · 2026-05-15
 
-**Comandos com / e referêÂªncias com @**
+**Comandos com / e referências com @**
 
 O Codex permite usar comandos com /, como:
 
@@ -405,68 +405,68 @@ O Codex permite usar comandos com /, como:
 /pet
 /skill creator
 
-TambêÂ©m êÂ© possêÂ­vel usar @ para referenciar arquivos especêÂ­ficos do projeto ou plugins.
+Também é possível usar @ para referenciar arquivos específicos do projeto ou plugins.
 
 Isso ajuda a apontar exatamente qual arquivo, ferramenta ou contexto o Codex deve usar.
 
 ---
 
-**ARCKHÉ** êÂ· 2026-05-15
+**ARCKHÉ AI** · 2026-05-15
 
 **Arquivo ****agents.md**
 
 Depois de dar contexto ao Codex, o autor pede para criar um arquivo chamado **agents.md**.
 
-Esse arquivo funciona como uma documentaêÂ§êÂ£o de onboarding para o agente.
+Esse arquivo funciona como uma documentação de onboarding para o agente.
 
 Ele pode conter:
 
-Quem êÂ© o usuêÂ¡rio.
-Qual êÂ© o objetivo do projeto.
-O que o projeto estêÂ¡ tentando construir.
-Quais decisêÂµes jêÂ¡ foram tomadas.
-Quais erros jêÂ¡ aconteceram.
-Quais instruêÂ§êÂµes o Codex deve lembrar em novos chats.
+Quem é o usuário.
+Qual é o objetivo do projeto.
+O que o projeto está tentando construir.
+Quais decisões já foram tomadas.
+Quais erros já aconteceram.
+Quais instruções o Codex deve lembrar em novos chats.
 
-A comparaêÂ§êÂ£o feita êÂ© com o arquivo **claude.md** usado no Claude Code. No Codex, o equivalente seria o **agents.md**.
+A comparação feita é com o arquivo **claude.md** usado no Claude Code. No Codex, o equivalente seria o **agents.md**.
 
 ---
 
-**ARCKHÉ** êÂ· 2026-05-15
+**ARCKHÉ AI** · 2026-05-15
 
-contexto, arquivos, histêÂ³rico e tarefas separados.
+contexto, arquivos, histórico e tarefas separados.
 
 ### Arquivos locais
 
-No app e no CLI, ele pode trabalhar com arquivos locais do diretêÂ³rio escolhido, lendo, editando e criando arquivos.
+No app e no CLI, ele pode trabalhar com arquivos locais do diretório escolhido, lendo, editando e criando arquivos.
 
 ### Worktrees
 
-O Codex suporta worktrees, permitindo que agentes trabalhem em paralelo sem misturar alteraêÂ§êÂµes no mesmo branch ou diretêÂ³rio. A OpenAI destaca worktrees como parte do fluxo multiagente do Codex.  
+O Codex suporta worktrees, permitindo que agentes trabalhem em paralelo sem misturar alterações no mesmo branch ou diretório. A OpenAI destaca worktrees como parte do fluxo multiagente do Codex.  
 
 ### Agentes em paralelo
 
-VocêÂª pode ter mais de uma tarefa rodando ao mesmo tempo, o que êÂ© êÂºtil para revisêÂ£o, refatoraêÂ§êÂ£o, testes e experimentos em paralelo.
+Você pode ter mais de uma tarefa rodando ao mesmo tempo, o que é útil para revisão, refatoração, testes e experimentos em paralelo.
 
 ### Git
 
-O Codex pode ajudar com Git: ver diferenêÂ§as, preparar commits, revisar mudanêÂ§as e trabalhar com repositêÂ³rios.
+O Codex pode ajudar com Git: ver diferenças, preparar commits, revisar mudanças e trabalhar com repositórios.
 
 ### GitHub
 
-O Codex pode se conectar ao GitHub e tambêÂ©m tem suporte a GitHub Action para rodar em CI/CD, aplicar patches ou postar revisêÂµes em workflows. ([OpenAI Developers][8])
+O Codex pode se conectar ao GitHub e também tem suporte a GitHub Action para rodar em CI/CD, aplicar patches ou postar revisões em workflows. ([OpenAI Developers][8])
 
 ### Terminal
 
-Ele pode rodar comandos, executar testes, instalar dependêÂªncias, iniciar servidores locais e verificar resultados.
+Ele pode rodar comandos, executar testes, instalar dependências, iniciar servidores locais e verificar resultados.
 
 ### Navegador interno
 
-No app, o Codex pode usar navegador interno para testar interfaces, abrir previews e validar aplicaêÂ§êÂµes.
+No app, o Codex pode usar navegador interno para testar interfaces, abrir previews e validar aplicações.
 
 ### Artifact previews
 
-Permite visualizar entregêÂ¡veis, pêÂ¡ginas, interfaces ou outros artefatos gerados durante o trabalho.
+Permite visualizar entregáveis, páginas, interfaces ou outros artefatos gerados durante o trabalho.
 
 ### Plugins
 
@@ -474,11 +474,11 @@ Plugins conectam o Codex a ferramentas externas e ampliam o que ele consegue ace
 
 ### Skills
 
-Skills sêÂ£o instruêÂ§êÂµes reutilizêÂ¡veis para tarefas recorrentes. Servem como ê¢â¬Åreceitasê¢â¬Â para o Codex repetir fluxos com mais consistêÂªncia.
+Skills são instruções reutilizáveis para tarefas recorrentes. Servem como “receitas” para o Codex repetir fluxos com mais consistência.
 
-### AutomaêÂ§êÂµes
+### Automações
 
-O app no Windows suporta automaêÂ§êÂµes, permitindo configurar rotinas ou tarefas recorrentes dentro do fluxo do Codex.  
+O app no Windows suporta automações, permitindo configurar rotinas ou tarefas recorrentes dentro do fluxo do Codex.  
 
 ### CLI
 
@@ -486,48 +486,48 @@ O Codex CLI permite usar o agente direto no terminal, em macOS, Windows e Linux.
 
 ### IDE extension
 
-A extensêÂ£o coloca o Codex dentro do editor, êÂºtil para trabalhar diretamente no cêÂ³digo. 
+A extensão coloca o Codex dentro do editor, útil para trabalhar diretamente no código. 
 
 ---
 
-## 7. Quando usar cada versêÂ£o
+## 7. Quando usar cada versão
 
-**Use Codex web** quando quiser delegar tarefas em nuvem, trabalhar com repositêÂ³rios conectados ou acompanhar agentes sem depender tanto do ambiente local.
+**Use Codex web** quando quiser delegar tarefas em nuvem, trabalhar com repositórios conectados ou acompanhar agentes sem depender tanto do ambiente local.
 
-**Use Codex no Windows app** quando quiser uma interface visual completa para projetos, automaêÂ§êÂµes, navegador interno, skills, plugins, previews e vêÂ¡rias threads de agentes.
+**Use Codex no Windows app** quando quiser uma interface visual completa para projetos, automações, navegador interno, skills, plugins, previews e várias threads de agentes.
 
-**Use Codex no terminal** quando quiser velocidade, controle local e integraêÂ§êÂ£o direta com comandos, testes e repositêÂ³rios.
+**Use Codex no terminal** quando quiser velocidade, controle local e integração direta com comandos, testes e repositórios.
 
-**Use Codex na IDE** quando quiser ficar dentro do VS Code/Cursor e pedir alteraêÂ§êÂµes no contexto do cêÂ³digo aberto.
+**Use Codex na IDE** quando quiser ficar dentro do VS Code/Cursor e pedir alterações no contexto do código aberto.
 
 ---
 
 ## 8. Em uma frase
 
-**Codex êÂ© o agente da OpenAI para transformar conversa em trabalho têÂ©cnico executado: cêÂ³digo, revisêÂ£o, arquivos, testes, automaêÂ§êÂµes, Git e entrega.**
+**Codex é o agente da OpenAI para transformar conversa em trabalho técnico executado: código, revisão, arquivos, testes, automações, Git e entrega.**
 
 ---
 
-**ARCKHÉ** êÂ· 2026-05-15
+**ARCKHÉ AI** · 2026-05-15
 
-## 1. O que êÂ© o Codex
+## 1. O que é o Codex
 
-**Codex êÂ© um agente de programaêÂ§êÂ£o da OpenAI** que ajuda a escrever, revisar, alterar, testar e entregar cêÂ³digo. Ele nêÂ£o serve apenas para responder perguntas: a proposta êÂ© trabalhar em projetos reais, lendo arquivos, editando cêÂ³digo, rodando comandos e ajudando a levar uma ideia atêÂ© uma entrega funcional.  
+**Codex é um agente de programação da OpenAI** que ajuda a escrever, revisar, alterar, testar e entregar código. Ele não serve apenas para responder perguntas: a proposta é trabalhar em projetos reais, lendo arquivos, editando código, rodando comandos e ajudando a levar uma ideia até uma entrega funcional.  
 
 Em termos simples:
 
-**ChatGPT responde. Codex executa trabalho têÂ©cnico.**
+**ChatGPT responde. Codex executa trabalho técnico.**
 
 Ele pode ser usado para:
 
 * Criar funcionalidades.
 * Corrigir bugs.
-* Refatorar cêÂ³digo.
+* Refatorar código.
 * Revisar pull requests.
 * Gerar testes.
 * Rodar comandos.
-* Trabalhar em repositêÂ³rios.
-* Criar automaêÂ§êÂµes.
+* Trabalhar em repositórios.
+* Criar automações.
 * Ajudar no deploy.
 * Trabalhar com arquivos locais ou ambientes na nuvem.
 
@@ -535,78 +535,78 @@ Ele pode ser usado para:
 
 ## 2. Uso do Codex na web
 
-VocêÂª pode usar o Codex na nuvem pelo **chatgpt.com/codex**. A versêÂ£o web êÂ© êÂºtil quando vocêÂª quer delegar tarefas de desenvolvimento sem depender totalmente do seu computador local. A documentaêÂ§êÂ£o da OpenAI descreve o Codex como disponêÂ­vel na nuvem pelo ChatGPT/Codex.  
+Você pode usar o Codex na nuvem pelo **chatgpt.com/codex**. A versão web é útil quando você quer delegar tarefas de desenvolvimento sem depender totalmente do seu computador local. A documentação da OpenAI descreve o Codex como disponível na nuvem pelo ChatGPT/Codex.  
 
-Na web, o Codex êÂ© mais indicado para:
+Na web, o Codex é mais indicado para:
 
-* Delegar tarefas de cêÂ³digo.
-* Trabalhar com repositêÂ³rios conectados.
-* Revisar alteraêÂ§êÂµes.
+* Delegar tarefas de código.
+* Trabalhar com repositórios conectados.
+* Revisar alterações.
 * Executar tarefas em ambientes cloud.
 * Acompanhar agentes trabalhando em paralelo.
 * Usar o Codex como centro de comando para projetos.
 
-A prêÂ³pria pêÂ¡gina da OpenAI descreve o app Codex como um ê¢â¬Åcentro de comandoê¢â¬Â para programaêÂ§êÂ£o com agentes, com worktrees e ambientes em nuvem para agentes trabalharem em paralelo. 
+A própria página da OpenAI descreve o app Codex como um “centro de comando” para programação com agentes, com worktrees e ambientes em nuvem para agentes trabalharem em paralelo. 
 ---
 
 ## 3. Uso do Codex no Windows
 
-O Codex tem app nativo para **Windows**. Segundo a documentaêÂ§êÂ£o da OpenAI, o app no Windows permite trabalhar entre projetos, rodar threads de agentes em paralelo e revisar resultados em uma êÂºnica interface. Ele tambêÂ©m suporta recursos como worktrees, automaêÂ§êÂµes, Git, navegador interno, previews de artefatos, plugins e skills.  
+O Codex tem app nativo para **Windows**. Segundo a documentação da OpenAI, o app no Windows permite trabalhar entre projetos, rodar threads de agentes em paralelo e revisar resultados em uma única interface. Ele também suporta recursos como worktrees, automações, Git, navegador interno, previews de artefatos, plugins e skills.  
 
-No Windows, vocêÂª pode usar o Codex de trêÂªs formas principais:
+No Windows, você pode usar o Codex de três formas principais:
 
 **1. App nativo do Codex**
 Bom para quem quer uma interface visual parecida com um ambiente de trabalho de projetos.
 
 **2. Terminal / CLI**
-Bom para quem prefere trabalhar direto no terminal com repositêÂ³rios locais.
+Bom para quem prefere trabalhar direto no terminal com repositórios locais.
 
-**3. ExtensêÂ£o de IDE**
-Bom para quem usa VS Code, Cursor ou outro editor compatêÂ­vel e quer o Codex dentro do editor.  
+**3. Extensão de IDE**
+Bom para quem usa VS Code, Cursor ou outro editor compatível e quer o Codex dentro do editor.  
 
 ---
 
 ## 4. Uso do Codex no terminal
 
-O **Codex CLI** êÂ© a versêÂ£o de terminal do Codex. Ele roda localmente e pode ler, alterar e executar cêÂ³digo no diretêÂ³rio selecionado. A OpenAI informa que o Codex CLI estêÂ¡ disponêÂ­vel para macOS, Windows e Linux; no Windows, pode rodar nativamente no PowerShell com sandbox do Windows ou via WSL2 quando for necessêÂ¡rio um ambiente Linux.  
+O **Codex CLI** é a versão de terminal do Codex. Ele roda localmente e pode ler, alterar e executar código no diretório selecionado. A OpenAI informa que o Codex CLI está disponível para macOS, Windows e Linux; no Windows, pode rodar nativamente no PowerShell com sandbox do Windows ou via WSL2 quando for necessário um ambiente Linux.  
 
-No terminal, o Codex êÂ© êÂºtil para:
+No terminal, o Codex é útil para:
 
-* Trabalhar dentro de um repositêÂ³rio local.
-* Pedir alteraêÂ§êÂµes no cêÂ³digo.
+* Trabalhar dentro de um repositório local.
+* Pedir alterações no código.
 * Rodar testes.
 * Gerar commits.
 * Refatorar arquivos.
 * Corrigir erros.
 * Executar comandos.
-* Automatizar tarefas têÂ©cnicas.
-* Fazer sessêÂµes interativas direto no terminal.
+* Automatizar tarefas técnicas.
+* Fazer sessões interativas direto no terminal.
 
-A documentaêÂ§êÂ£o tambêÂ©m menciona o modo interativo, em que o Codex abre uma interface de terminal em tela cheia para trabalhar junto com vocêÂª no repositêÂ³rio. 
+A documentação também menciona o modo interativo, em que o Codex abre uma interface de terminal em tela cheia para trabalhar junto com você no repositório. 
 
 ---
 
 ## 5. Uso do Codex em IDE
 
-AlêÂ©m da web, app e terminal, o Codex tambêÂ©m pode ser usado como **extensêÂ£o de IDE**.
+Além da web, app e terminal, o Codex também pode ser usado como **extensão de IDE**.
 
-Na prêÂ¡tica, isso significa que ele pode aparecer dentro do seu editor, como VS Code ou Cursor, permitindo que vocêÂª converse com o agente enquanto ele entende o contexto dos arquivos abertos e do projeto. A documentaêÂ§êÂ£o da OpenAI menciona que, no VS Code, o Codex aparece na barra lateral do editor.  
+Na prática, isso significa que ele pode aparecer dentro do seu editor, como VS Code ou Cursor, permitindo que você converse com o agente enquanto ele entende o contexto dos arquivos abertos e do projeto. A documentação da OpenAI menciona que, no VS Code, o Codex aparece na barra lateral do editor.  
 
-êâ° uma boa opêÂ§êÂ£o quando vocêÂª quer:
+É uma boa opção quando você quer:
 
-* Revisar cêÂ³digo sem sair do editor.
-* Pedir alteraêÂ§êÂµes em arquivos especêÂ­ficos.
+* Revisar código sem sair do editor.
+* Pedir alterações em arquivos específicos.
 * Gerar testes.
-* Explicar trechos de cêÂ³digo.
+* Explicar trechos de código.
 * Corrigir erros diretamente no fluxo de desenvolvimento.
 
 ---
 Uma forma simples de pensar:
 
-**Claude Code costuma ser êÂ³timo para pensar junto.**
-**Codex costuma ser êÂ³timo para executar, revisar e entregar.**
+**Claude Code costuma ser ótimo para pensar junto.**
+**Codex costuma ser ótimo para executar, revisar e entregar.**
 
-Isso nêÂ£o significa que um substitui o outro. Eles podem ser usados juntos no mesmo projeto, principalmente porque ambos trabalham sobre arquivos e repositêÂ³rios.
+Isso não significa que um substitui o outro. Eles podem ser usados juntos no mesmo projeto, principalmente porque ambos trabalham sobre arquivos e repositórios.
 
 ---
 
@@ -619,13 +619,13 @@ Midia: MessageMediaWebPage
 
 ---
 
-**ARCKHÉ** êÂ· 2026-05-15
+**ARCKHÉ AI** · 2026-05-15
 
-Codex ConheêÂ§a 97%
+Codex Conheça 97%
 
 ---
 
-**ARCKHÉ** êÂ· 2026-05-15
+**ARCKHÉ AI** · 2026-05-15
 
 https://chatgpt.com/c/6a0680ee-2d78-832c-90c2-1cf70b92818c
 Midia: MessageMediaWebPage

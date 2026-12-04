@@ -1,17 +1,17 @@
 # Projeto com ChatGPT 5.5 Codex
 
-> TêÂ³pico 907 êÂ· 9 mensagens êÂºteis de 20 totais
+> Tópico 907 · 9 mensagens úteis de 20 totais
 
 ---
 
-**ARCKHÉ** êÂ· 2026-05-14
+**ARCKHÉ AI** · 2026-05-14
 
 changes
 
-A saêÂ­da deve ter:
+A saída deve ter:
 1. Resumo executivo
-2. Problemas crêÂ­ticos
-3. Problemas mêÂ©dios
+2. Problemas críticos
+3. Problemas médios
 4. Melhorias opcionais
 5. Arquivos afetados
 6. Checklist final
@@ -20,7 +20,7 @@ A saêÂ­da deve ter:
 
 ## 4. Onde salvar skills no projeto
 
-Para skills especêÂ­ficas de um repositêÂ³rio, o Codex procura em pastas como:
+Para skills específicas de um repositório, o Codex procura em pastas como:
 
 ```text
 .agents/skills```
@@ -33,59 +33,59 @@ Por exemplo:
       pr-review-agent/
         SKILL.md```
 
-Uma skill bêÂ¡sica precisa ter um `SKILL.md` com `name` e `description`, alêÂ©m das instruêÂ§êÂµes. TambêÂ©m pode ter `scripts/`, `references/`, `assets/` e `agents/openai.yaml`. ([OpenAI Developers][2])
+Uma skill básica precisa ter um `SKILL.md` com `name` e `description`, além das instruções. Também pode ter `scripts/`, `references/`, `assets/` e `agents/openai.yaml`. ([OpenAI Developers][2])
 
-Exemplo mêÂ­nimo:
+Exemplo mínimo:
 
 ```---
 name: pr-review-agent
-description: Use esta skill quando o usuêÂ¡rio pedir revisêÂ£o de pull request, branch, diff ou cêÂ³digo alterado. Revise seguranêÂ§a, testes, arquitetura, manutenêÂ§êÂ£o e riscos de regressêÂ£o.
+description: Use esta skill quando o usuário pedir revisão de pull request, branch, diff ou código alterado. Revise segurança, testes, arquitetura, manutenção e riscos de regressão.
 ---
 
 Ao revisar um PR:
 
 1. Leia o diff completo.
 2. Identifique arquivos alterados.
-3. Procure riscos de seguranêÂ§a.
+3. Procure riscos de segurança.
 4. Procure testes ausentes.
-5. Avalie arquitetura e manutenêÂ§êÂ£o.
+5. Avalie arquitetura e manutenção.
 6. Classifique achados por severidade.
-7. Sugira aêÂ§êÂµes concretas.
+7. Sugira ações concretas.
 8. Finalize com um checklist.```
 
 ---
 
 ## 5. Como combinar subagentes + skills
 
-Esse êÂ© o fluxo mais poderoso.
+Esse é o fluxo mais poderoso.
 
-VocêÂª pode pedir:
+Você pode pedir:
 
 ```Use a skill $pr-review-agent com subagentes em paralelo.
 
 Crie:
-- 1 subagente usando o foco de seguranêÂ§a
+- 1 subagente usando o foco de segurança
 - 1 subagente usando o foco de testes
 - 1 subagente usando o foco de arquitetura
 - 1 subagente usando o foco de performance
 
 Cada subagente deve aplicar o processo da skill.
-Depois consolide tudo em um relatêÂ³rio final sem duplicaêÂ§êÂµes.```
+Depois consolide tudo em um relatório final sem duplicações.```
 
 Ou, para desenvolvimento:
 
 ```Use subagentes em paralelo para planejar esta feature.
 
-Depois da anêÂ¡lise, use a skill $implementation-plan para transformar os achados em um plano de execuêÂ§êÂ£o com:
+Depois da análise, use a skill $implementation-plan para transformar os achados em um plano de execução com:
 - arquivos a alterar
-- ordem de implementaêÂ§êÂ£o
-- testes necessêÂ¡rios
+- ordem de implementação
+- testes necessários
 - riscos
-- critêÂ©rio de pronto```
+- critério de pronto```
 
 ---
 
-## 6. FêÂ³rmula de prompt ideal
+## 6. Fórmula de prompt ideal
 
 Use sempre esta estrutura:
 
@@ -98,65 +98,65 @@ Divida o trabalho assim:
 
 Regras:
 - Cada subagente deve trabalhar de forma independente.
-- NêÂ£o edite arquivos ainda, apenas analise e planeje.
+- Não edite arquivos ainda, apenas analise e planeje.
 - Espere todos terminarem.
 - Consolide os resultados.
-- Remova duplicaêÂ§êÂµes.
+- Remova duplicações.
 - Priorize por impacto.
-- SêÂ³ depois proponha a implementaêÂ§êÂ£o.
+- Só depois proponha a implementação.
 
 Formato final:
 1. Resumo
 2. Achados por agente
 3. Plano consolidado
 4. Riscos
-5. PrêÂ³ximas aêÂ§êÂµes```
+5. Próximas ações```
 
-Para YouTube, o jeito simples de explicar êÂ©:
+Para YouTube, o jeito simples de explicar é:
 
-> No Codex, vocêÂª cria subagentes pedindo explicitamente no prompt: ê¢â¬Åcrie 3 subagentes em paraleloê¢â¬Â. Para skills, vocêÂª invoca com `$nome-da-skill` ou deixa o Codex ativar automaticamente quando sua tarefa combina com a descriêÂ§êÂ£o da skill.
+> No Codex, você cria subagentes pedindo explicitamente no prompt: “crie 3 subagentes em paralelo”. Para skills, você invoca com `$nome-da-skill` ou deixa o Codex ativar automaticamente quando sua tarefa combina com a descrição da skill.
 
-[1]: https://developers.openai.com/codex/concepts/subagents "Subagents ê¢â¬â Codex | OpenAI Developers"
-[2]: https://developers.openai.com/codex/skills "Agent Skills ê¢â¬â Codex | OpenAI Developers"
+[1]: https://developers.openai.com/codex/concepts/subagents "Subagents – Codex | OpenAI Developers"
+[2]: https://developers.openai.com/codex/skills "Agent Skills – Codex | OpenAI Developers"
 Midia: MessageMediaWebPage
 
 ---
 
-**ARCKHÉ** êÂ· 2026-05-14
+**ARCKHÉ AI** · 2026-05-14
 
-## 1. Para subagentes: vocêÂª pede explicitamente no prompt
+## 1. Para subagentes: você pede explicitamente no prompt
 
-O Codex **nêÂ£o cria subagentes automaticamente**. VocêÂª precisa pedir com frases como:
+O Codex **não cria subagentes automaticamente**. Você precisa pedir com frases como:
 
 ```Use subagentes em paralelo para esta tarefa.
 Crie 3 subagentes:
-1. Um para revisar seguranêÂ§a.
+1. Um para revisar segurança.
 2. Um para encontrar falhas de teste.
-3. Um para revisar arquitetura e manutenêÂ§êÂ£o.
+3. Um para revisar arquitetura e manutenção.
 
 Espere todos terminarem e depois consolide os achados em uma lista priorizada.```
 
-A documentaêÂ§êÂ£o chama isso de **subagent workflow**: um fluxo em que o Codex roda agentes paralelos e combina os resultados. Ela tambêÂ©m diz que o gatilho êÂ© manual, com instruêÂ§êÂµes como ê¢â¬Åspawn two agentsê¢â¬Â, ê¢â¬Ådelegate this work in parallelê¢â¬Â ou ê¢â¬Åuse one agent per pointê¢â¬Â. ([OpenAI Developers][1])
+A documentação chama isso de **subagent workflow**: um fluxo em que o Codex roda agentes paralelos e combina os resultados. Ela também diz que o gatilho é manual, com instruções como “spawn two agents”, “delegate this work in parallel” ou “use one agent per point”. ([OpenAI Developers][1])
 
 ### Prompts prontos para usar no Codex
 
-Para revisar cêÂ³digo:
+Para revisar código:
 
 ```Revise esta branch com subagentes em paralelo.
 
 Crie:
-- 1 subagente para seguranêÂ§a
+- 1 subagente para segurança
 - 1 subagente para bugs e edge cases
 - 1 subagente para testes ausentes
 - 1 subagente para qualidade de arquitetura
 
 Cada subagente deve trabalhar de forma independente.
 Depois, espere todos terminarem e consolide o resultado em:
-1. Problemas crêÂ­ticos
-2. Problemas mêÂ©dios
+1. Problemas críticos
+2. Problemas médios
 3. Melhorias opcionais
 4. Arquivos afetados
-5. PrêÂ³ximas aêÂ§êÂµes recomendadas```
+5. Próximas ações recomendadas```
 
 Para construir uma feature:
 
@@ -168,8 +168,8 @@ Crie:
 - 1 subagente para planejar backend/API
 - 1 subagente para definir testes
 
-Antes de escrever cêÂ³digo, espere todos retornarem.
-Depois consolide o plano final e implemente apenas apêÂ³s essa consolidaêÂ§êÂ£o.```
+Antes de escrever código, espere todos retornarem.
+Depois consolide o plano final e implemente apenas após essa consolidação.```
 
 Para pesquisar antes de codar:
 
@@ -177,55 +177,55 @@ Para pesquisar antes de codar:
 
 Crie:
 - 1 subagente para procurar componentes existentes
-- 1 subagente para procurar padrêÂµes de API
+- 1 subagente para procurar padrões de API
 - 1 subagente para procurar testes relacionados
 - 1 subagente para procurar riscos de breaking changes
 
 Depois consolide os achados e proponha um plano curto.```
 
-A regra prêÂ¡tica: **subagentes sêÂ£o melhores para tarefas de leitura, anêÂ¡lise, pesquisa, revisêÂ£o e planejamento**. Para tarefas em que vêÂ¡rios agentes editam arquivos ao mesmo tempo, precisa tomar cuidado porque pode gerar conflito. A prêÂ³pria documentaêÂ§êÂ£o recomenda comeêÂ§ar por tarefas ê¢â¬Åread-heavyê¢â¬Â e ter mais cautela em fluxos ê¢â¬Åwrite-heavyê¢â¬Â. ([OpenAI Developers][1])
+A regra prática: **subagentes são melhores para tarefas de leitura, análise, pesquisa, revisão e planejamento**. Para tarefas em que vários agentes editam arquivos ao mesmo tempo, precisa tomar cuidado porque pode gerar conflito. A própria documentação recomenda começar por tarefas “read-heavy” e ter mais cautela em fluxos “write-heavy”. ([OpenAI Developers][1])
 
 ---
 
 ## 2. Para invocar skills: use `$nome-da-skill` ou deixe o Codex detectar
 
-Skills sêÂ£o workflows reutilizêÂ¡veis. Elas empacotam instruêÂ§êÂµes, recursos e scripts opcionais para o Codex seguir um processo com mais consistêÂªncia. Elas funcionam no Codex CLI, extensêÂ£o de IDE e app. ([OpenAI Developers][2])
+Skills são workflows reutilizáveis. Elas empacotam instruções, recursos e scripts opcionais para o Codex seguir um processo com mais consistência. Elas funcionam no Codex CLI, extensão de IDE e app. ([OpenAI Developers][2])
 
 Existem duas formas de usar:
 
-### A. InvocaêÂ§êÂ£o explêÂ­cita
+### A. Invocação explícita
 
-No Codex CLI/IDE, vocêÂª pode rodar:
+No Codex CLI/IDE, você pode rodar:
 
 ```/skills```
 
 Ou mencionar uma skill com `$`:
 
-```$skill-creator crie uma skill para revisar PRs com foco em seguranêÂ§a, testes e arquitetura.```
+```$skill-creator crie uma skill para revisar PRs com foco em segurança, testes e arquitetura.```
 
 Ou:
 
-```$linear pesquise as issues abertas relacionadas a autenticaêÂ§êÂ£o e proponha um plano de correêÂ§êÂ£o.```
+```$linear pesquise as issues abertas relacionadas a autenticação e proponha um plano de correção.```
 
-A documentaêÂ§êÂ£o diz que, no CLI/IDE, vocêÂª pode usar `/skills` ou digitar `$` para mencionar uma skill. ([OpenAI Developers][2])
+A documentação diz que, no CLI/IDE, você pode usar `/skills` ou digitar `$` para mencionar uma skill. ([OpenAI Developers][2])
 
-### B. InvocaêÂ§êÂ£o implêÂ­cita
+### B. Invocação implícita
 
-VocêÂª simplesmente descreve a tarefa, e o Codex escolhe a skill quando a descriêÂ§êÂ£o da skill combina com o pedido:
+Você simplesmente descreve a tarefa, e o Codex escolhe a skill quando a descrição da skill combina com o pedido:
 
-```Crie uma landing page para este produto com headline, seêÂ§êÂµes principais, CTA e copy de lanêÂ§amento.```
+```Crie uma landing page para este produto com headline, seções principais, CTA e copy de lançamento.```
 
-Se existir uma skill de landing page bem descrita, o Codex pode ativêÂ¡-la sozinho. Isso depende muito do campo `description` da skill. ([OpenAI Developers][2])
+Se existir uma skill de landing page bem descrita, o Codex pode ativá-la sozinho. Isso depende muito do campo `description` da skill. ([OpenAI Developers][2])
 
 ---
 
 ## 3. Como criar uma skill dentro do Codex
 
-O jeito mais direto êÂ© chamar:
+O jeito mais direto é chamar:
 
 ```$skill-creator```
 
-Depois vocêÂª explica o que a skill deve fazer, quando deve ser usada e se ela precisa sêÂ³ de instruêÂ§êÂµes ou tambêÂ©m de scripts. ([OpenAI Developers][2])
+Depois você explica o que a skill deve fazer, quando deve ser usada e se ela precisa só de instruções ou também de scripts. ([OpenAI Developers][2])
 
 Exemplo:
 
@@ -234,108 +234,108 @@ $skill-creator
 
 Crie uma skill chamada pr-review-agent.
 
-Ela deve ser usada quando eu pedir revisêÂ£o de PR, branch ou diff.
+Ela deve ser usada quando eu pedir revisão de PR, branch ou diff.
 A skill deve revisar:
-- seguranêÂ§a
+- segurança
 - testes ausentes
 - qualidade de arquitetura
-- cêÂ³digo duplicado
+- código duplicado
 - riscos de performance
 - breaking
 
 ---
 
-**ARCKHÉ** êÂ· 2026-05-14
+**ARCKHÉ AI** · 2026-05-14
 
 Frontend.
 * Backend.
 * Banco de dados.
-* AutenticaêÂ§êÂ£o.
+* Autenticação.
 * APIs.
-* PersistêÂªncia.
+* Persistência.
 * Deploy.
 
-### MêÂ³dulo 5 ê¢â¬â Dados reais
+### Módulo 5 — Dados reais
 
-* IntegraêÂ§êÂ£o com APIs.
+* Integração com APIs.
 * Cache.
 * Limites de uso.
 * Tratamento de falhas.
-* SubstituiêÂ§êÂ£o de dados mockados por dados reais.
+* Substituição de dados mockados por dados reais.
 
-### MêÂ³dulo 6 ê¢â¬â Testes e QA
+### Módulo 6 — Testes e QA
 
-* Testes unitêÂ¡rios.
-* Testes de integraêÂ§êÂ£o.
+* Testes unitários.
+* Testes de integração.
 * Testes no navegador.
 * Debugging.
-* RevisêÂ£o visual.
-* CorreêÂ§êÂ£o de bugs.
+* Revisão visual.
+* Correção de bugs.
 
-### MêÂ³dulo 7 ê¢â¬â Multiagentes
+### Módulo 7 — Multiagentes
 
-* DivisêÂ£o de tarefas.
-* CoordenaêÂ§êÂ£o.
+* Divisão de tarefas.
+* Coordenação.
 * Branches.
 * Workflows paralelos.
-* ConsolidaêÂ§êÂ£o das entregas.
+* Consolidação das entregas.
 
-### MêÂ³dulo 8 ê¢â¬â Marketing
+### Módulo 8 — Marketing
 
 * Landing page.
 * Copy.
-* VêÂ­deo.
+* Vídeo.
 * Posts.
-* DemonstraêÂ§êÂ£o.
+* Demonstração.
 * Oferta.
-* LanêÂ§amento.
+* Lançamento.
 
-### MêÂ³dulo 9 ê¢â¬â GitHub e revisêÂ£o
+### Módulo 9 — GitHub e revisão
 
 * Issues.
 * Branches.
 * Pull requests.
-* RevisêÂ£o de cêÂ³digo.
+* Revisão de código.
 * Changelog.
 * CI/CD.
 
-### MêÂ³dulo 10 ê¢â¬â Skills e automaêÂ§êÂµes
+### Módulo 10 — Skills e automações
 
-* CriaêÂ§êÂ£o de workflows reutilizêÂ¡veis.
+* Criação de workflows reutilizáveis.
 * Agentes recorrentes.
-* RelatêÂ³rios automêÂ¡ticos.
+* Relatórios automáticos.
 * Auditorias.
-* ManutenêÂ§êÂ£o contêÂ­nua.
+* Manutenção contínua.
 
 ---
 
-## 13. Ideias de conteêÂºdos derivados
+## 13. Ideias de conteúdos derivados
 
-A partir desse tema, êÂ© possêÂ­vel criar uma linha inteira de conteêÂºdos:
+A partir desse tema, é possível criar uma linha inteira de conteúdos:
 
 1. Codex do zero para criar produtos digitais.
 2. Como construir um SaaS completo com agentes de IA.
-3. Como usar mêÂºltiplos agentes como uma equipe de desenvolvimento.
-4. Como criar instruêÂ§êÂµes permanentes para seu projeto.
+3. Como usar múltiplos agentes como uma equipe de desenvolvimento.
+4. Como criar instruções permanentes para seu projeto.
 5. Como criar skills para automatizar workflows.
-6. Como revisar cêÂ³digo criado por IA.
+6. Como revisar código criado por IA.
 7. Como testar apps com agentes inteligentes.
 8. Como transformar uma ideia em produto publicado.
 9. Como criar uma landing page com IA.
-10. Como gerar documentaêÂ§êÂ£o automaticamente.
+10. Como gerar documentação automaticamente.
 11. Como evitar erros perigosos no vibe coding.
 12. Como estruturar prompts profissionais.
-13. Como modernizar cêÂ³digo legado com IA.
+13. Como modernizar código legado com IA.
 14. Como criar micro-SaaS usando agentes.
-15. Como criar um sistema de desenvolvimento contêÂ­nuo com automaêÂ§êÂµes.
+15. Como criar um sistema de desenvolvimento contínuo com automações.
 
 ---
 
 ## 14. O diferencial premium
 
-O conteêÂºdo mais valioso nêÂ£o estêÂ¡ apenas em mostrar que a IA cria cêÂ³digo.
+O conteúdo mais valioso não está apenas em mostrar que a IA cria código.
 
-O diferencial estêÂ¡ em ensinar:
+O diferencial está em ensinar:
 
 * Como pensar o produto.
 * Como dividir tarefas.
@@ -343,20 +343,20 @@ O diferencial estêÂ¡ em ensinar:
 * Como revisar entregas.
 * Como evitar erros.
 * Como testar corretamente.
-* Como transformar cêÂ³digo em produto.
-* Como criar processos repetêÂ­veis.
-* Como lanêÂ§ar no mercado.
+* Como transformar código em produto.
+* Como criar processos repetíveis.
+* Como lançar no mercado.
 * Como manter o sistema evoluindo.
 
-A mensagem central êÂ©:
+A mensagem central é:
 
-> NêÂ£o êÂ© sobre aprender a programar com IA. êâ° sobre aprender a comandar agentes para construir produtos reais.
+> Não é sobre aprender a programar com IA. É sobre aprender a comandar agentes para construir produtos reais.
 
 ---
 
-## 15. MêÂ©todo Codex Full-Stack Agentic Build
+## 15. Método Codex Full-Stack Agentic Build
 
-O conteêÂºdo pode ser organizado em um mêÂ©todo simples de cinco pilares:
+O conteúdo pode ser organizado em um método simples de cinco pilares:
 
 ### 1. Planejar
 
@@ -364,98 +364,98 @@ Transformar uma ideia em escopo, funcionalidades, arquitetura e prioridades.
 
 ### 2. Projetar
 
-Criar interface, experiêÂªncia do usuêÂ¡rio, componentes, fluxos e identidade visual.
+Criar interface, experiência do usuário, componentes, fluxos e identidade visual.
 
 ### 3. Construir
 
-Desenvolver frontend, backend, banco de dados, APIs, autenticaêÂ§êÂ£o e integraêÂ§êÂµes.
+Desenvolver frontend, backend, banco de dados, APIs, autenticação e integrações.
 
 ### 4. Validar
 
 Testar, revisar, corrigir, auditar, documentar e garantir que o produto funciona.
 
-### 5. LanêÂ§ar
+### 5. Lançar
 
 Publicar, criar landing page, produzir marketing, coletar feedback e automatizar melhorias.
 
-Esse mêÂ©todo transforma o Codex em mais do que uma ferramenta de programaêÂ§êÂ£o. Ele vira uma estrutura completa para criar produtos digitais com velocidade, qualidade e direêÂ§êÂ£o estratêÂ©gica.
+Esse método transforma o Codex em mais do que uma ferramenta de programação. Ele vira uma estrutura completa para criar produtos digitais com velocidade, qualidade e direção estratégica.
 
 ---
 
-## ConclusêÂ£o
+## Conclusão
 
-O assunto êÂ© muito maior do que ê¢â¬Åprogramar com IAê¢â¬Â.
+O assunto é muito maior do que “programar com IA”.
 
-A verdadeira oportunidade estêÂ¡ em dominar um novo modelo de criaêÂ§êÂ£o: desenvolvimento full-stack com agentes inteligentes.
+A verdadeira oportunidade está em dominar um novo modelo de criação: desenvolvimento full-stack com agentes inteligentes.
 
 Quem aprende esse processo consegue sair de uma ideia e chegar em um produto funcional, testado, publicado e pronto para ser apresentado ao mercado.
 
-O ponto principal êÂ© entender que a IA nêÂ£o substitui a direêÂ§êÂ£o humana. Ela amplia a capacidade de execuêÂ§êÂ£o.
+O ponto principal é entender que a IA não substitui a direção humana. Ela amplia a capacidade de execução.
 
-O criador continua tomando as decisêÂµes importantes, mas agora conta com agentes para acelerar design, cêÂ³digo, testes, documentaêÂ§êÂ£o, marketing e manutenêÂ§êÂ£o.
+O criador continua tomando as decisões importantes, mas agora conta com agentes para acelerar design, código, testes, documentação, marketing e manutenção.
 
-Essa êÂ© a nova habilidade central:
+Essa é a nova habilidade central:
 
 **saber comandar agentes para transformar ideias em produtos reais.**
 
 ---
 
-**ARCKHÉ** êÂ· 2026-05-14
+**ARCKHÉ AI** · 2026-05-14
 
-mpreensêÂ­vel?
-* A IA alterou apenas o necessêÂ¡rio?
-* HêÂ¡ credenciais expostas?
-* HêÂ¡ tratamento de erro?
+mpreensível?
+* A IA alterou apenas o necessário?
+* Há credenciais expostas?
+* Há tratamento de erro?
 * A arquitetura continua limpa?
-* Os componentes estêÂ£o reutilizêÂ¡veis?
-* HêÂ¡ validaêÂ§êÂ£o de entrada?
+* Os componentes estão reutilizáveis?
+* Há validação de entrada?
 * A interface funciona com dados reais?
-* O app nêÂ£o depende apenas de dados mockados?
+* O app não depende apenas de dados mockados?
 * O deploy funciona?
 * A performance foi considerada?
-* Existem riscos de seguranêÂ§a?
+* Existem riscos de segurança?
 * O comportamento foi testado no navegador?
 
-Esse êÂ© um dos pontos mais importantes para um conteêÂºdo premium, porque muitos tutoriais mostram a IA construindo, mas poucos mostram como revisar com seriedade.
+Esse é um dos pontos mais importantes para um conteúdo premium, porque muitos tutoriais mostram a IA construindo, mas poucos mostram como revisar com seriedade.
 
 ---
 
-## 8. Testes e validaêÂ§êÂ£o
+## 8. Testes e validação
 
-Uma tarefa nêÂ£o deve ser considerada finalizada apenas porque o agente terminou de escrever cêÂ³digo.
+Uma tarefa não deve ser considerada finalizada apenas porque o agente terminou de escrever código.
 
-O ciclo correto êÂ©:
+O ciclo correto é:
 
 1. Implementar.
 2. Rodar lint.
 3. Rodar testes.
 4. Rodar build.
-5. Abrir a aplicaêÂ§êÂ£o.
-6. Testar como usuêÂ¡rio.
+5. Abrir a aplicação.
+6. Testar como usuário.
 7. Verificar erros no console.
 8. Corrigir falhas.
 9. Explicar o que foi feito.
-10. Listar pendêÂªncias.
+10. Listar pendências.
 
-Prompt êÂºtil:
+Prompt útil:
 
 ```Antes de finalizar, confirme que:
-1. VocêÂª entendeu a tarefa.
-2. Implementou apenas o necessêÂ¡rio.
+1. Você entendeu a tarefa.
+2. Implementou apenas o necessário.
 3. Rodou lint.
 4. Rodou testes.
 5. Rodou build.
-6. Testou no navegador quando aplicêÂ¡vel.
+6. Testou no navegador quando aplicável.
 7. Explicou os arquivos alterados.
-8. Listou riscos ou pendêÂªncias.```
+8. Listou riscos ou pendências.```
 
-Esse tipo de comando forêÂ§a o agente a trabalhar como um desenvolvedor mais responsêÂ¡vel.
+Esse tipo de comando força o agente a trabalhar como um desenvolvedor mais responsável.
 
 ---
 
 ## 9. Do prompt improvisado ao processo profissional
 
-Um erro comum êÂ© pedir algo muito genêÂ©rico:
+Um erro comum é pedir algo muito genérico:
 
 ```Crie uma tela de dashboard.```
 
@@ -465,7 +465,7 @@ Um pedido melhor seria:
 
 1. Analise a estrutura atual do projeto.
 2. Proponha um plano curto.
-3. Identifique componentes reutilizêÂ¡veis.
+3. Identifique componentes reutilizáveis.
 4. Implemente a interface.
 5. Garanta responsividade.
 6. Trate estados de carregamento e erro.
@@ -473,174 +473,174 @@ Um pedido melhor seria:
 8. Teste visualmente no navegador.
 9. Entregue um resumo do que foi alterado.```
 
-A diferenêÂ§a êÂ© enorme. O primeiro prompt pede uma entrega. O segundo define um processo.
+A diferença é enorme. O primeiro prompt pede uma entrega. O segundo define um processo.
 
-Com agentes de IA, processo êÂ© mais importante que inspiraêÂ§êÂ£o.
+Com agentes de IA, processo é mais importante que inspiração.
 
 ---
 
 ## 10. Automations: agentes trabalhando em ciclos
 
-As automaêÂ§êÂµes permitem que agentes executem tarefas recorrentes.
+As automações permitem que agentes executem tarefas recorrentes.
 
 Exemplos para desenvolvimento:
 
 * Revisar commits diariamente.
 * Procurar bugs recentes.
-* Verificar dependêÂªncias desatualizadas.
+* Verificar dependências desatualizadas.
 * Rodar testes em ciclos.
-* Procurar cêÂ³digo morto.
+* Procurar código morto.
 * Gerar changelog semanal.
 * Revisar performance.
 * Monitorar erros.
-* Criar relatêÂ³rio de progresso.
+* Criar relatório de progresso.
 * Sugerir melhorias no backlog.
 
-Exemplos para negêÂ³cios:
+Exemplos para negócios:
 
 * Monitorar concorrentes.
-* Gerar ideias de conteêÂºdo.
+* Gerar ideias de conteúdo.
 * Preparar posts semanais.
-* Revisar feedbacks de usuêÂ¡rios.
-* Atualizar documentaêÂ§êÂ£o.
-* Gerar relatêÂ³rios de mercado.
-* Criar roteiros de lanêÂ§amento.
+* Revisar feedbacks de usuários.
+* Atualizar documentação.
+* Gerar relatórios de mercado.
+* Criar roteiros de lançamento.
 * Organizar tarefas da semana.
 
-A automaêÂ§êÂ£o muda o papel da IA: ela deixa de ser apenas uma ferramenta acionada manualmente e passa a funcionar como um sistema recorrente de apoio.
+A automação muda o papel da IA: ela deixa de ser apenas uma ferramenta acionada manualmente e passa a funcionar como um sistema recorrente de apoio.
 
 ---
 
-## 11. Marketing e lanêÂ§amento do produto
+## 11. Marketing e lançamento do produto
 
-Um produto feito com IA nêÂ£o termina no cêÂ³digo.
+Um produto feito com IA não termina no código.
 
-A masterclass tambêÂ©m pode ensinar como criar o pacote de lanêÂ§amento:
+A masterclass também pode ensinar como criar o pacote de lançamento:
 
 * Nome do produto.
 * Posicionamento.
 * Landing page.
-* VêÂ­deo de apresentaêÂ§êÂ£o.
+* Vídeo de apresentação.
 * Posts para redes sociais.
-* E-mails de lanêÂ§amento.
-* DemonstraêÂ§êÂ£o interativa.
+* E-mails de lançamento.
+* Demonstração interativa.
 * Onboarding.
-* DocumentaêÂ§êÂ£o para usuêÂ¡rios.
-* PêÂ¡gina de preêÂ§os.
+* Documentação para usuários.
+* Página de preços.
 * FAQ.
-* Roadmap pêÂºblico.
+* Roadmap público.
 
-Esse êÂ© um diferencial forte porque conecta desenvolvimento com resultado de negêÂ³cio.
+Esse é um diferencial forte porque conecta desenvolvimento com resultado de negócio.
 
-O objetivo nêÂ£o êÂ© apenas criar um app. êâ° criar algo apresentêÂ¡vel, publicêÂ¡vel e vendêÂ¡vel.
+O objetivo não é apenas criar um app. É criar algo apresentável, publicável e vendável.
 
 ---
 
 ## 12. Estrutura completa de uma masterclass
 
-Uma formaêÂ§êÂ£o completa poderia ter estes mêÂ³dulos:
+Uma formação completa poderia ter estes módulos:
 
-### MêÂ³dulo 1 ê¢â¬â Fundamentos
+### Módulo 1 — Fundamentos
 
-* O que êÂ© desenvolvimento com agentes.
-* DiferenêÂ§a entre chat, IDE, terminal e cloud.
+* O que é desenvolvimento com agentes.
+* Diferença entre chat, IDE, terminal e cloud.
 * Como pensar como diretor de agentes.
 * Como dividir tarefas.
 
-### MêÂ³dulo 2 ê¢â¬â Setup profissional
+### Módulo 2 — Setup profissional
 
 * Estrutura do projeto.
 * GitHub.
-* VariêÂ¡veis de ambiente.
+* Variáveis de ambiente.
 * Comandos de teste.
-* InstruêÂ§êÂµes do projeto.
-* PermissêÂµes e seguranêÂ§a.
+* Instruções do projeto.
+* Permissões e segurança.
 
-### MêÂ³dulo 3 ê¢â¬â Design com IA
+### Módulo 3 — Design com IA
 
-* GeraêÂ§êÂ£o de interfaces.
+* Geração de interfaces.
 * Escolha de identidade visual.
-* ComponentizaêÂ§êÂ£o.
+* Componentização.
 * Responsividade.
 * Dark mode.
 * Layouts de dashboard.
 
-### MêÂ³dulo 4 ê¢â¬â ConstruêÂ§êÂ£o full-stack
+### Módulo 4 — Construção full-stack
 
 *
 
 ---
 
-**ARCKHÉ** êÂ· 2026-05-14
+**ARCKHÉ AI** · 2026-05-14
 
 s e hierarquia.
-5. Criar variaêÂ§êÂµes para desktop e mobile.
+5. Criar variações para desktop e mobile.
 6. Transformar o design em componentes reais.
 7. Ajustar a interface com feedback visual.
 
-Esse mêÂ©todo evita que o projeto comece como um amontoado de telas improvisadas. Primeiro se define a experiêÂªncia, depois se constrêÂ³i o cêÂ³digo.
+Esse método evita que o projeto comece como um amontoado de telas improvisadas. Primeiro se define a experiência, depois se constrói o código.
 
 ---
 
-### MêÂ³dulo 4 ê¢â¬â ConstruêÂ§êÂ£o full-stack
+### Módulo 4 — Construção full-stack
 
-Depois do design, vem a construêÂ§êÂ£o completa do produto.
+Depois do design, vem a construção completa do produto.
 
 A masterclass deve ensinar como criar:
 
 * Frontend.
 * Backend.
 * Banco de dados.
-* AutenticaêÂ§êÂ£o.
-* Sistema de usuêÂ¡rios.
-* PainêÂ©is internos.
-* IntegraêÂ§êÂ£o com APIs.
-* PersistêÂªncia de dados.
+* Autenticação.
+* Sistema de usuários.
+* Painéis internos.
+* Integração com APIs.
+* Persistência de dados.
 * Tratamento de erros.
 * Estados de carregamento.
-* ValidaêÂ§êÂ£o de formulêÂ¡rios.
+* Validação de formulários.
 * Deploy final.
 
-Aqui o foco êÂ© mostrar que o Codex nêÂ£o serve apenas para criar uma tela bonita. Ele pode ajudar em toda a estrutura de um produto real.
+Aqui o foco é mostrar que o Codex não serve apenas para criar uma tela bonita. Ele pode ajudar em toda a estrutura de um produto real.
 
 ---
 
-## 4. Trabalhando com vêÂ¡rios agentes ao mesmo tempo
+## 4. Trabalhando com vários agentes ao mesmo tempo
 
-Uma das partes mais poderosas do processo êÂ© usar mêÂºltiplos agentes em paralelo.
+Uma das partes mais poderosas do processo é usar múltiplos agentes em paralelo.
 
-Em vez de pedir tudo para um êÂºnico agente, vocêÂª pode dividir o trabalho:
+Em vez de pedir tudo para um único agente, você pode dividir o trabalho:
 
 * Um agente cria o frontend.
 * Outro estrutura o banco de dados.
 * Outro pesquisa APIs.
-* Outro escreve a documentaêÂ§êÂ£o.
-* Outro testa a aplicaêÂ§êÂ£o.
+* Outro escreve a documentação.
+* Outro testa a aplicação.
 * Outro cria a landing page.
-* Outro prepara conteêÂºdo de lanêÂ§amento.
+* Outro prepara conteúdo de lançamento.
 
-Isso acelera muito o desenvolvimento, mas exige organizaêÂ§êÂ£o.
+Isso acelera muito o desenvolvimento, mas exige organização.
 
-Boas prêÂ¡ticas:
+Boas práticas:
 
-* DêÂª uma tarefa clara para cada agente.
+* Dê uma tarefa clara para cada agente.
 * Evite que dois agentes mexam no mesmo arquivo ao mesmo tempo.
-* Use branches separadas quando possêÂ­vel.
-* PeêÂ§a um plano antes da implementaêÂ§êÂ£o.
+* Use branches separadas quando possível.
+* Peça um plano antes da implementação.
 * Exija resumo do que foi alterado.
-* Rode testes antes de aceitar mudanêÂ§as.
-* Revise o cêÂ³digo antes de consolidar.
-* Tenha um agente coordenador ou uma pessoa responsêÂ¡vel pela integraêÂ§êÂ£o final.
+* Rode testes antes de aceitar mudanças.
+* Revise o código antes de consolidar.
+* Tenha um agente coordenador ou uma pessoa responsável pela integração final.
 
-A lêÂ³gica êÂ© simples:
+A lógica é simples:
 
-> Agentes paralelos aumentam velocidade, mas sem coordenaêÂ§êÂ£o podem gerar caos.
+> Agentes paralelos aumentam velocidade, mas sem coordenação podem gerar caos.
 
 ---
 
-## 5. O arquivo de instruêÂ§êÂµes do projeto
+## 5. O arquivo de instruções do projeto
 
-Todo projeto sêÂ©rio com IA precisa de um manual interno de comportamento.
+Todo projeto sério com IA precisa de um manual interno de comportamento.
 
 Esse arquivo deve explicar ao agente como trabalhar naquele projeto.
 
@@ -648,7 +648,7 @@ Exemplo:
 
 ```# Objetivo do projeto
 
-Este projeto êÂ© um app financeiro para acompanhar investimentos, carteira de ativos, grêÂ¡ficos, notêÂ­cias e anêÂ¡lise de empresas.
+Este projeto é um app financeiro para acompanhar investimentos, carteira de ativos, gráficos, notícias e análise de empresas.
 
 # Stack
 
@@ -658,13 +658,13 @@ Este projeto êÂ© um app financeiro para acompanhar investimentos, carteira 
 - Banco de dados
 - API externa de mercado financeiro
 
-# Regras de cêÂ³digo
+# Regras de código
 
 - Use componentes pequenos.
-- Evite lêÂ³gica complexa dentro dos componentes visuais.
-- NêÂ£o altere arquivos sem necessidade.
+- Evite lógica complexa dentro dos componentes visuais.
+- Não altere arquivos sem necessidade.
 - Mantenha nomes claros.
-- Escreva cêÂ³digo legêÂ­vel.
+- Escreva código legível.
 - Sempre trate erros de API.
 - Nunca exponha chaves secretas no frontend.
 
@@ -675,77 +675,77 @@ Este projeto êÂ© um app financeiro para acompanhar investimentos, carteira 
 - npm run test
 - npm run build
 
-# CritêÂ©rio de pronto
+# Critério de pronto
 
-Uma tarefa sêÂ³ estêÂ¡ pronta quando:
+Uma tarefa só está pronta quando:
 
-1. O cêÂ³digo compila.
+1. O código compila.
 2. Os testes passam.
 3. A interface foi verificada.
 4. O comportamento foi testado.
 5. O diff foi explicado.
 6. Os riscos foram listados.```
 
-Esse tipo de instruêÂ§êÂ£o transforma prompts soltos em processo. O agente deixa de adivinhar como deve trabalhar e passa a seguir regras claras.
+Esse tipo de instrução transforma prompts soltos em processo. O agente deixa de adivinhar como deve trabalhar e passa a seguir regras claras.
 
 ---
 
-## 6. Skills: workflows reutilizêÂ¡veis
+## 6. Skills: workflows reutilizáveis
 
-Outro tema essencial êÂ© transformar tarefas repetitivas em skills.
+Outro tema essencial é transformar tarefas repetitivas em skills.
 
-Uma skill êÂ© um conjunto de instruêÂ§êÂµes, arquivos e processos reutilizêÂ¡veis para executar um tipo especêÂ­fico de trabalho.
+Uma skill é um conjunto de instruções, arquivos e processos reutilizáveis para executar um tipo específico de trabalho.
 
-Exemplos de skills êÂºteis:
+Exemplos de skills úteis:
 
 * Skill de landing page.
-* Skill de vêÂ­deo de lanêÂ§amento.
-* Skill de revisêÂ£o de cêÂ³digo.
-* Skill de documentaêÂ§êÂ£o.
-* Skill de migraêÂ§êÂ£o de banco.
-* Skill de criaêÂ§êÂ£o de dashboard.
+* Skill de vídeo de lançamento.
+* Skill de revisão de código.
+* Skill de documentação.
+* Skill de migração de banco.
+* Skill de criação de dashboard.
 * Skill de testes visuais.
-* Skill de anêÂ¡lise de concorrentes.
-* Skill de publicaêÂ§êÂ£o em produêÂ§êÂ£o.
-* Skill de criaêÂ§êÂ£o de posts para redes sociais.
-* Skill de checklist de seguranêÂ§a.
+* Skill de análise de concorrentes.
+* Skill de publicação em produção.
+* Skill de criação de posts para redes sociais.
+* Skill de checklist de segurança.
 * Skill de auditoria de projeto.
 
-A grande vantagem êÂ© parar de repetir prompts longos. VocêÂª transforma um processo bom em um recurso reutilizêÂ¡vel.
+A grande vantagem é parar de repetir prompts longos. Você transforma um processo bom em um recurso reutilizável.
 
-A mentalidade correta êÂ©:
+A mentalidade correta é:
 
-> NêÂ£o ensine apenas prompts. Ensine processos reutilizêÂ¡veis.
+> Não ensine apenas prompts. Ensine processos reutilizáveis.
 
 ---
 
-## 7. RevisêÂ£o de cêÂ³digo com IA
+## 7. Revisão de código com IA
 
-CêÂ³digo feito por IA precisa ser revisado.
+Código feito por IA precisa ser revisado.
 
-Mesmo quando a entrega parece funcionar, êÂ© necessêÂ¡rio verificar qualidade, seguranêÂ§a e manutenêÂ§êÂ£o.
+Mesmo quando a entrega parece funcionar, é necessário verificar qualidade, segurança e manutenção.
 
-Checklist de revisêÂ£o:
+Checklist de revisão:
 
-* O cêÂ³digo compila?
+* O código compila?
 * Os testes passam?
-* O diff êÂ© pequeno e co
+* O diff é pequeno e co
 
 ---
 
-**ARCKHÉ** êÂ· 2026-05-14
+**ARCKHÉ AI** · 2026-05-14
 
 # Codex Masterclass: Como Construir Produtos Completos com Agentes de IA
 
-O tema central nêÂ£o êÂ© apenas usar IA para programar. A verdadeira mudanêÂ§a estêÂ¡ em usar o Codex como um ambiente completo de criaêÂ§êÂ£o de software, onde agentes inteligentes ajudam a planejar, desenhar, programar, testar, revisar, documentar, publicar e melhorar produtos digitais.
+O tema central não é apenas usar IA para programar. A verdadeira mudança está em usar o Codex como um ambiente completo de criação de software, onde agentes inteligentes ajudam a planejar, desenhar, programar, testar, revisar, documentar, publicar e melhorar produtos digitais.
 
-A programaêÂ§êÂ£o com IA deixou de ser apenas uma conversa onde o usuêÂ¡rio pede trechos de cêÂ³digo. Agora, o processo se aproxima de uma operaêÂ§êÂ£o completa de desenvolvimento, em que a IA entende o projeto, modifica arquivos, executa comandos, testa funcionalidades, navega pela aplicaêÂ§êÂ£o, identifica erros e trabalha em paralelo em diferentes frentes.
+A programação com IA deixou de ser apenas uma conversa onde o usuário pede trechos de código. Agora, o processo se aproxima de uma operação completa de desenvolvimento, em que a IA entende o projeto, modifica arquivos, executa comandos, testa funcionalidades, navega pela aplicação, identifica erros e trabalha em paralelo em diferentes frentes.
 
-A grande virada êÂ© esta:
+A grande virada é esta:
 
-> O criador deixa de ser apenas alguêÂ©m que escreve cêÂ³digo e passa a ser o diretor de uma equipe de agentes especializados.
+> O criador deixa de ser apenas alguém que escreve código e passa a ser o diretor de uma equipe de agentes especializados.
 
-Essa êÂ© a base de uma masterclass realmente profunda sobre Codex e desenvolvimento com IA.
+Essa é a base de uma masterclass realmente profunda sobre Codex e desenvolvimento com IA.
 
 ---
 
@@ -756,19 +756,19 @@ O Codex pode ser entendido como um sistema operacional para desenvolvimento de p
 Ele permite transformar uma ideia em um produto funcional por meio de um fluxo completo:
 
 1. Planejamento do produto.
-2. CriaêÂ§êÂ£o da interface.
+2. Criação da interface.
 3. Desenvolvimento do frontend.
 4. Desenvolvimento do backend.
-5. IntegraêÂ§êÂ£o com banco de dados.
-6. ConexêÂ£o com APIs externas.
+5. Integração com banco de dados.
+6. Conexão com APIs externas.
 7. Testes automatizados.
-8. RevisêÂ£o de cêÂ³digo.
-9. DocumentaêÂ§êÂ£o.
-10. Marketing e lanêÂ§amento.
-11. PublicaêÂ§êÂ£o online.
-12. ManutenêÂ§êÂ£o e automaêÂ§êÂµes.
+8. Revisão de código.
+9. Documentação.
+10. Marketing e lançamento.
+11. Publicação online.
+12. Manutenção e automações.
 
-A ideia principal êÂ© sair do improviso e criar um mêÂ©todo. Em vez de apenas pedir ê¢â¬ÅfaêÂ§a um appê¢â¬Â, o usuêÂ¡rio aprende a comandar agentes para construir um produto de verdade.
+A ideia principal é sair do improviso e criar um método. Em vez de apenas pedir “faça um app”, o usuário aprende a comandar agentes para construir um produto de verdade.
 
 ---
 
@@ -776,17 +776,17 @@ A ideia principal êÂ© sair do improviso e criar um mêÂ©todo. Em vez de
 
 O desenvolvimento com agentes funciona como uma equipe digital.
 
-Cada agente pode assumir uma funêÂ§êÂ£o especêÂ­fica dentro do projeto:
+Cada agente pode assumir uma função específica dentro do projeto:
 
 * Agente arquiteto: pensa na estrutura do sistema.
-* Agente frontend: constrêÂ³i telas e componentes.
-* Agente backend: cria lêÂ³gica, APIs e integraêÂ§êÂµes.
-* Agente de banco de dados: organiza persistêÂªncia e modelos.
-* Agente de QA: testa, encontra bugs e sugere correêÂ§êÂµes.
-* Agente de documentaêÂ§êÂ£o: cria guias, README e instruêÂ§êÂµes.
-* Agente de marketing: cria landing pages, vêÂ­deos, copy e posts.
-* Agente de pesquisa: busca informaêÂ§êÂµes, concorrentes e referêÂªncias.
-* Agente de seguranêÂ§a: revisa riscos, permissêÂµes e dados sensêÂ­veis.
+* Agente frontend: constrói telas e componentes.
+* Agente backend: cria lógica, APIs e integrações.
+* Agente de banco de dados: organiza persistência e modelos.
+* Agente de QA: testa, encontra bugs e sugere correções.
+* Agente de documentação: cria guias, README e instruções.
+* Agente de marketing: cria landing pages, vídeos, copy e posts.
+* Agente de pesquisa: busca informações, concorrentes e referências.
+* Agente de segurança: revisa riscos, permissões e dados sensíveis.
 
 O criador passa a atuar como coordenador. Ele define o objetivo, distribui tarefas, revisa entregas e decide o que entra no produto final.
 
@@ -794,35 +794,35 @@ O criador passa a atuar como coordenador. Ele define o objetivo, distribui taref
 
 ## 3. Masterclass principal: construir um SaaS completo com Codex
 
-Uma masterclass forte sobre esse assunto deve mostrar a criaêÂ§êÂ£o de um produto do zero atêÂ© a publicaêÂ§êÂ£o.
+Uma masterclass forte sobre esse assunto deve mostrar a criação de um produto do zero até a publicação.
 
 A estrutura ideal seria:
 
-### MêÂ³dulo 1 ê¢â¬â Setup do ambiente
+### Módulo 1 — Setup do ambiente
 
-Antes de construir, êÂ© preciso preparar o ambiente de trabalho.
+Antes de construir, é preciso preparar o ambiente de trabalho.
 
-ConteêÂºdos:
+Conteúdos:
 
-* ConfiguraêÂ§êÂ£o do Codex.
-* IntegraêÂ§êÂ£o com editor de cêÂ³digo.
+* Configuração do Codex.
+* Integração com editor de código.
 * Uso de terminal.
-* ConexêÂ£o com GitHub.
-* OrganizaêÂ§êÂ£o de pastas.
-* CriaêÂ§êÂ£o de repositêÂ³rio.
-* ConfiguraêÂ§êÂ£o de variêÂ¡veis de ambiente.
-* DefiniêÂ§êÂ£o de comandos de teste.
-* CriaêÂ§êÂ£o de instruêÂ§êÂµes internas para o projeto.
+* Conexão com GitHub.
+* Organização de pastas.
+* Criação de repositório.
+* Configuração de variáveis de ambiente.
+* Definição de comandos de teste.
+* Criação de instruções internas para o projeto.
 
-O objetivo desse mêÂ³dulo êÂ© deixar o projeto pronto para que a IA consiga entender, modificar e testar o sistema com seguranêÂ§a.
+O objetivo desse módulo é deixar o projeto pronto para que a IA consiga entender, modificar e testar o sistema com segurança.
 
 ---
 
-### MêÂ³dulo 2 ê¢â¬â Escolha do produto
+### Módulo 2 — Escolha do produto
 
-O prêÂ³ximo passo êÂ© escolher um produto real para construir.
+O próximo passo é escolher um produto real para construir.
 
-Exemplos possêÂ­veis:
+Exemplos possíveis:
 
 * App de investimentos.
 * CRM simples.
@@ -831,63 +831,63 @@ Exemplos possêÂ­veis:
 * Gerenciador de tarefas.
 * Plataforma de cursos.
 * App interno para empresas.
-* Ferramenta de anêÂ¡lise de dados.
+* Ferramenta de análise de dados.
 * Sistema de atendimento.
-* Micro-SaaS para nichos especêÂ­ficos.
+* Micro-SaaS para nichos específicos.
 
-A escolha do produto êÂ© importante porque todo o fluxo da masterclass precisa ter aplicaêÂ§êÂ£o prêÂ¡tica. O aluno deve sair com algo funcional, nêÂ£o apenas com teoria.
+A escolha do produto é importante porque todo o fluxo da masterclass precisa ter aplicação prática. O aluno deve sair com algo funcional, não apenas com teoria.
 
 ---
 
-### MêÂ³dulo 3 ê¢â¬â Design antes do cêÂ³digo
+### Módulo 3 — Design antes do código
 
-Um dos grandes diferenciais do fluxo com IA êÂ© comeêÂ§ar pelo visual antes de programar.
+Um dos grandes diferenciais do fluxo com IA é começar pelo visual antes de programar.
 
 O processo pode ser:
 
-1. Definir o objetivo da aplicaêÂ§êÂ£o.
-2. Gerar opêÂ§êÂµes de interface.
-3. Escolher uma direêÂ§êÂ£o visual.
+1. Definir o objetivo da aplicação.
+2. Gerar opções de interface.
+3. Escolher uma direção visual.
 4. Refinar layout, cores e
 
 ---
 
-**ARCKHÉ** êÂ· 2026-05-14
+**ARCKHÉ AI** · 2026-05-14
 
-**êâ° praticamente uma masterclass/tutorial completo**
+**É praticamente uma masterclass/tutorial completo**
 
-Fluxo inteiro de criaêÂ§êÂ£o de app com IA:
+Fluxo inteiro de criação de app com IA:
 
-1. **Ideia do produto**: app de investimentos em aêÂ§êÂµes.
-2. **Design da interface** com geraêÂ§êÂ£o de imagens.
-3. **ConstruêÂ§êÂ£o do frontend**.
+1. **Ideia do produto**: app de investimentos em ações.
+2. **Design da interface** com geração de imagens.
+3. **Construção do frontend**.
 4. **Banco de dados** com Convex.
 5. **Dados reais de mercado** via API.
-6. **PortfêÂ³lio persistente** com aêÂ§êÂµes e quantidades.
+6. **Portfólio persistente** com ações e quantidades.
 7. **Multitarefa com agentes**: dev, marketing e pesquisa ao mesmo tempo.
-8. **CriaêÂ§êÂ£o de vêÂ­deo de lanêÂ§amento** com Remotion.
+8. **Criação de vídeo de lançamento** com Remotion.
 9. **Uso de browser/computer use** para pesquisa externa.
-10. **Testes automêÂ¡ticos e ajustes pela interface**.
-11. **AutomaêÂ§êÂµes** para revisar cêÂ³digo/commits.
-12. **PrêÂ³ximos passos para publicar o app**.
+10. **Testes automáticos e ajustes pela interface**.
+11. **Automações** para revisar código/commits.
+12. **Próximos passos para publicar o app**.
 
 ---
 
-**ARCKHÉ** êÂ· 2026-05-14
+**ARCKHÉ AI** · 2026-05-14
 
-O ChatGPT 5.5 Codex como uma ferramenta de programaêÂ§êÂ£o com IA muito forte para criar aplicativos completos, mesmo para quem nêÂ£o sabe programar. O exemplo central êÂ© a construêÂ§êÂ£o de um app de investimentos em aêÂ§êÂµes, com interface, banco de dados, dados reais de mercado, portfêÂ³lio salvo e material de marketing.
+O ChatGPT 5.5 Codex como uma ferramenta de programação com IA muito forte para criar aplicativos completos, mesmo para quem não sabe programar. O exemplo central é a construção de um app de investimentos em ações, com interface, banco de dados, dados reais de mercado, portfólio salvo e material de marketing.
 
-Um fluxo de trabalho em que o Codex gera opêÂ§êÂµes visuais da interface usando image generation, escolhe um layout, cria o frontend e conecta um banco de dados Convex para armazenar aêÂ§êÂµes do portfêÂ³lio. Depois, adiciona dados reais de preêÂ§os e grêÂ¡ficos usando uma API gratuita, como Alpha Vantage.
+Um fluxo de trabalho em que o Codex gera opções visuais da interface usando image generation, escolhe um layout, cria o frontend e conecta um banco de dados Convex para armazenar ações do portfólio. Depois, adiciona dados reais de preços e gráficos usando uma API gratuita, como Alpha Vantage.
 
-Um dos pontos mais enfatizados êÂ© o multitasking: o usuêÂ¡rio pode rodar vêÂ¡rios agentes ao mesmo tempo. Enquanto um constrêÂ³i o app, outro cria um vêÂ­deo de lanêÂ§amento com Remotion, e outro pesquisa aêÂ§êÂµes de IA no navegador usando computer use. A ideia êÂ© tratar o Codex como uma equipe de agentes trabalhando em paralelo.
+Um dos pontos mais enfatizados é o multitasking: o usuário pode rodar vários agentes ao mesmo tempo. Enquanto um constrói o app, outro cria um vídeo de lançamento com Remotion, e outro pesquisa ações de IA no navegador usando computer use. A ideia é tratar o Codex como uma equipe de agentes trabalhando em paralelo.
 
-TambêÂ©m destaca recursos como navegador embutido, ediêÂ§êÂ£o por anotaêÂ§êÂ£o visual, testes automêÂ¡ticos feitos pelo prêÂ³prio agente, automaêÂ§êÂµes para revisar commits no GitHub e sugestêÂµes de prêÂ³ximos passos por ê¢â¬Åreverse promptingê¢â¬Â, ou seja, perguntar êÂ  IA o que ela acha que deve ser feito em seguida.
+Também destaca recursos como navegador embutido, edição por anotação visual, testes automáticos feitos pelo próprio agente, automações para revisar commits no GitHub e sugestões de próximos passos por “reverse prompting”, ou seja, perguntar à IA o que ela acha que deve ser feito em seguida.
 
-No final, o app jêÂ¡ consegue salvar aêÂ§êÂµes, registrar quantidade de cotas, calcular valor do portfêÂ³lio com preêÂ§o ao vivo e manter os dados persistentes no banco. A mensagem principal êÂ© que o Codex permite criar, testar, melhorar, divulgar e atêÂ© publicar aplicativos de forma muito rêÂ¡pida, com pouca ou nenhuma experiêÂªncia prêÂ©via em programaêÂ§êÂ£o.
+No final, o app já consegue salvar ações, registrar quantidade de cotas, calcular valor do portfólio com preço ao vivo e manter os dados persistentes no banco. A mensagem principal é que o Codex permite criar, testar, melhorar, divulgar e até publicar aplicativos de forma muito rápida, com pouca ou nenhuma experiência prévia em programação.
 
 ---
 
-**ARCKHÉ** êÂ· 2026-05-14
+**ARCKHÉ AI** · 2026-05-14
 
 https://chatgpt.com/c/69f498b4-a660-832a-b0d7-66c853224a61
 Midia: MessageMediaWebPage

@@ -1,130 +1,130 @@
 # GPT-5.1-Codex-Max
 
-> TêÂ³pico 287 êÂ· 3 mensagens êÂºteis de 9 totais
+> Tópico 287 · 3 mensagens úteis de 9 totais
 
 ---
 
-**ARCKHÉ** êÂ· 2025-11-20
+**ARCKHÉ AI** · 2025-11-20
 
-modelo que realmente pode substituir um dev jêÂºnior por um dia inteiroê¢â¬Â.
+modelo que realmente pode substituir um dev júnior por um dia inteiro”.
 
 ---
 
-### ê°Å¸ÂªÅ¸ Windows Finalmente Funciona
+### 🪟 Windows Finalmente Funciona
 
 Primeiro modelo da OpenAI com **suporte completo ao CLI e ferramentas do Windows**. Sem mais falhas de path, problemas com PowerShell ou casos extremos no registro.
 
 ---
 
-### ê°Å¸âÂ° DisponêÂ­vel Agora, Sem Custo Extra
+### 💰 Disponível Agora, Sem Custo Extra
 
-JêÂ¡ estêÂ¡ ativo como substituto direto no CLI, extensêÂ£o do VS Code e painel na nuvem.
+Já está ativo como substituto direto no CLI, extensão do VS Code e painel na nuvem.
 Incluso nas assinaturas ChatGPT Plus, Pro, Team e Enterprise **sem custo adicional**.
 
-A melhoria de 30% em eficiêÂªncia de tokens = **25ê¢â¬â40% de economia real** de custo e latêÂªncia em longas sessêÂµes de programaêÂ§êÂ£o.
+A melhoria de 30% em eficiência de tokens = **25–40% de economia real** de custo e latência em longas sessões de programação.
 
 ---
 
-**A guerra das IAs para programaêÂ§êÂ£o acaba de entrar em uma nova fase.**
+**A guerra das IAs para programação acaba de entrar em uma nova fase.**
 
 ---
 
-**ARCKHÉ** êÂ· 2025-11-20
+**ARCKHÉ AI** · 2025-11-20
 
-**A OpenAI Acabou de LanêÂ§ar o GPT-5.1-Codex-Max 24 Horas Depois de o Gemini 3 Reivindicar a VitêÂ³ria ê°Å¸Å¡Â¨**
+**A OpenAI Acabou de Lançar o GPT-5.1-Codex-Max 24 Horas Depois de o Gemini 3 Reivindicar a Vitória 🚨**
 
-Menos de um dia apêÂ³s o Gemini 3 Pro afirmar liderar em programaêÂ§êÂ£o, a OpenAI lanêÂ§ou o GPT-5.1-Codex-Max com **77,9% no SWE-Bench Verified** e capacidade de programar de forma autêÂ´noma por **24+ horas**.
+Menos de um dia após o Gemini 3 Pro afirmar liderar em programação, a OpenAI lançou o GPT-5.1-Codex-Max com **77,9% no SWE-Bench Verified** e capacidade de programar de forma autônoma por **24+ horas**.
 
 Veja o que acabou de acontecer:
 
 ---
 
-### ê°Å¸Â§Â  O AvanêÂ§o da CompactaêÂ§êÂ£o
+### 🧠 O Avanço da Compactação
 
-O GPT-5.1-Codex-Max êÂ© o primeiro modelo de IA treinado para **compactar automaticamente o histêÂ³rico da sessêÂ£o** quando o contexto fica cheio. TraduêÂ§êÂ£o: ele consegue programar por 24+ horas sem perder os objetivos do projeto ou se desviar da tarefa.
+O GPT-5.1-Codex-Max é o primeiro modelo de IA treinado para **compactar automaticamente o histórico da sessão** quando o contexto fica cheio. Tradução: ele consegue programar por 24+ horas sem perder os objetivos do projeto ou se desviar da tarefa.
 
-Modelos anteriores esqueciam contexto crêÂ­tico no meio da sessêÂ£o. Este mantêÂ©m **coerêÂªncia em sessêÂµes de milhêÂµes de tokens**, algo que quebra todos os concorrentes.
+Modelos anteriores esqueciam contexto crítico no meio da sessão. Este mantém **coerência em sessões de milhões de tokens**, algo que quebra todos os concorrentes.
 
 ---
 
-### ê°Å¸âÅ  DomêÂ­nio dos Benchmarks
+### 📊 Domínio dos Benchmarks
 
-ê¢â¬Â¢ **SWE-Bench Verified:** 77,9% (supera Claude: 77,2% e Gemini: 76,2%)
-ê¢â¬Â¢ **SWE-Lancer interno:** 79,9% (+13,6 pontos sobre a versêÂ£o anterior)
-ê¢â¬Â¢ **Terminal-Bench 2.0:** 58,1%
-ê¢â¬Â¢ **EficiêÂªncia de tokens:** 30% menos tokens de raciocêÂ­nio com qualidade igual ou melhor
+• **SWE-Bench Verified:** 77,9% (supera Claude: 77,2% e Gemini: 76,2%)
+• **SWE-Lancer interno:** 79,9% (+13,6 pontos sobre a versão anterior)
+• **Terminal-Bench 2.0:** 58,1%
+• **Eficiência de tokens:** 30% menos tokens de raciocínio com qualidade igual ou melhor
 
 Impacto real: desenvolvedores relatam corrigir bugs em minutos que deixaram Claude e Gemini travados por dias.
 
 ---
 
-### ê¢Å¡Â¡ Desempenho no Mundo Real
+### ⚡ Desempenho no Mundo Real
 
-UsuêÂ¡rios iniciais estêÂ£o executando **refatoraêÂ§êÂµes autêÂ´nomas de 2 a 4 horas** sem intervenêÂ§êÂ£o humana. Um desenvolvedor concluiu uma sessêÂ£o de **2h42min** perfeitamente.
+Usuários iniciais estão executando **refatorações autônomas de 2 a 4 horas** sem intervenção humana. Um desenvolvedor concluiu uma sessão de **2h42min** perfeitamente.
 
-O modelo foi treinado com *pull requests* reais do GitHub, revisêÂµes de cêÂ³digo e fluxos full-stack completos ê¢â¬â nêÂ£o apenas desafios de programaêÂ§êÂ£o. UsuêÂ¡rios dizem que ê¢â¬Åparece o primeiro modelo que realmente pode substituir um dev jêÂºnior por um dia inteiroê¢â¬Â.
+O modelo foi treinado com *pull requests* reais do GitHub, revisões de código e fluxos full-stack completos — não apenas desafios de programação. Usuários dizem que “parece o primeiro modelo que realmente pode substituir um dev júnior por um dia inteiro”.
 
 ---
 
-### ê°Å¸ÂªÅ¸ Windows Finalmente Funciona
+### 🪟 Windows Finalmente Funciona
 
 Primeiro modelo da OpenAI com **suporte completo ao CLI e ferramentas do Windows**. Sem mais falhas de path, problemas com PowerShell ou casos extremos no registro.
 
 ---
 
-### ê°Å¸âÂ° DisponêÂ­vel Agora, Sem Custo Extra
+### 💰 Disponível Agora, Sem Custo Extra
 
-JêÂ¡ estêÂ¡ ativo como substituto direto no CLI, extensêÂ£o do VS Code e painel na nuvem.
+Já está ativo como substituto direto no CLI, extensão do VS Code e painel na nuvem.
 Incluso nas assinaturas ChatGPT Plus, Pro, Team e Enterprise **sem custo adicional**.
 
-A melhoria de 30% em eficiêÂªncia de tokens = **25ê¢â¬â40% de economia real** de custo e latêÂªncia em longas sessêÂµes de programaêÂ§êÂ£o.
+A melhoria de 30% em eficiência de tokens = **25–40% de economia real** de custo e latência em longas sessões de programação.
 
 ---
 
-**A guerra das IAs para programaêÂ§êÂ£o acaba de entrar em uma nova fase.**
+**A guerra das IAs para programação acaba de entrar em uma nova fase.**
 
 ---
 
-Se quiser, posso tambêÂ©m **resumir**, **adaptar para estilo jornalêÂ­stico**, **transformar em postagem LinkedIn**, ou **explicar tecnicamente**.Aqui estêÂ¡ a traduêÂ§êÂ£o para o **portuguêÂªs**:
+Se quiser, posso também **resumir**, **adaptar para estilo jornalístico**, **transformar em postagem LinkedIn**, ou **explicar tecnicamente**.Aqui está a tradução para o **português**:
 
 ---
 
-**A OpenAI Acabou de LanêÂ§ar o GPT-5.1-Codex-Max 24 Horas Depois de o Gemini 3 Reivindicar a VitêÂ³ria ê°Å¸Å¡Â¨**
+**A OpenAI Acabou de Lançar o GPT-5.1-Codex-Max 24 Horas Depois de o Gemini 3 Reivindicar a Vitória 🚨**
 
-Menos de um dia apêÂ³s o Gemini 3 Pro afirmar liderar em programaêÂ§êÂ£o, a OpenAI lanêÂ§ou o GPT-5.1-Codex-Max com **77,9% no SWE-Bench Verified** e capacidade de programar de forma autêÂ´noma por **24+ horas**.
+Menos de um dia após o Gemini 3 Pro afirmar liderar em programação, a OpenAI lançou o GPT-5.1-Codex-Max com **77,9% no SWE-Bench Verified** e capacidade de programar de forma autônoma por **24+ horas**.
 
 Veja o que acabou de acontecer:
 
 ---
 
-### ê°Å¸Â§Â  O AvanêÂ§o da CompactaêÂ§êÂ£o
+### 🧠 O Avanço da Compactação
 
-O GPT-5.1-Codex-Max êÂ© o primeiro modelo de IA treinado para **compactar automaticamente o histêÂ³rico da sessêÂ£o** quando o contexto fica cheio. TraduêÂ§êÂ£o: ele consegue programar por 24+ horas sem perder os objetivos do projeto ou se desviar da tarefa.
+O GPT-5.1-Codex-Max é o primeiro modelo de IA treinado para **compactar automaticamente o histórico da sessão** quando o contexto fica cheio. Tradução: ele consegue programar por 24+ horas sem perder os objetivos do projeto ou se desviar da tarefa.
 
-Modelos anteriores esqueciam contexto crêÂ­tico no meio da sessêÂ£o. Este mantêÂ©m **coerêÂªncia em sessêÂµes de milhêÂµes de tokens**, algo que quebra todos os concorrentes.
+Modelos anteriores esqueciam contexto crítico no meio da sessão. Este mantém **coerência em sessões de milhões de tokens**, algo que quebra todos os concorrentes.
 
 ---
 
-### ê°Å¸âÅ  DomêÂ­nio dos Benchmarks
+### 📊 Domínio dos Benchmarks
 
-ê¢â¬Â¢ **SWE-Bench Verified:** 77,9% (supera Claude: 77,2% e Gemini: 76,2%)
-ê¢â¬Â¢ **SWE-Lancer interno:** 79,9% (+13,6 pontos sobre a versêÂ£o anterior)
-ê¢â¬Â¢ **Terminal-Bench 2.0:** 58,1%
-ê¢â¬Â¢ **EficiêÂªncia de tokens:** 30% menos tokens de raciocêÂ­nio com qualidade igual ou melhor
+• **SWE-Bench Verified:** 77,9% (supera Claude: 77,2% e Gemini: 76,2%)
+• **SWE-Lancer interno:** 79,9% (+13,6 pontos sobre a versão anterior)
+• **Terminal-Bench 2.0:** 58,1%
+• **Eficiência de tokens:** 30% menos tokens de raciocínio com qualidade igual ou melhor
 
 Impacto real: desenvolvedores relatam corrigir bugs em minutos que deixaram Claude e Gemini travados por dias.
 
 ---
 
-### ê¢Å¡Â¡ Desempenho no Mundo Real
+### ⚡ Desempenho no Mundo Real
 
-UsuêÂ¡rios iniciais estêÂ£o executando **refatoraêÂ§êÂµes autêÂ´nomas de 2 a 4 horas** sem intervenêÂ§êÂ£o humana. Um desenvolvedor concluiu uma sessêÂ£o de **2h42min** perfeitamente.
+Usuários iniciais estão executando **refatorações autônomas de 2 a 4 horas** sem intervenção humana. Um desenvolvedor concluiu uma sessão de **2h42min** perfeitamente.
 
-O modelo foi treinado com *pull requests* reais do GitHub, revisêÂµes de cêÂ³digo e fluxos full-stack completos ê¢â¬â nêÂ£o apenas desafios de programaêÂ§êÂ£o. UsuêÂ¡rios dizem que ê¢â¬Åparece o primeiro
+O modelo foi treinado com *pull requests* reais do GitHub, revisões de código e fluxos full-stack completos — não apenas desafios de programação. Usuários dizem que “parece o primeiro
 
 ---
 
-**ARCKHÉ** êÂ· 2025-11-20
+**ARCKHÉ AI** · 2025-11-20
 
 https://chatgpt.com/c/691eb19d-9e58-8004-9a01-da33f1d23451
 Midia: MessageMediaWebPage
